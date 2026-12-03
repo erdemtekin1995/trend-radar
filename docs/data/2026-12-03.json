@@ -1,0 +1,1778 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-04T02:28+08:00",
+ "snapshots": 1,
+ "countries": [
+  {
+   "geo": "US",
+   "name": "ABD",
+   "flag": "🇺🇸",
+   "trends": [
+    {
+     "term": "houston weather",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "Houston weather: Severe Thunderstorms possible on Thursday, FOX 26 Storm Alert in effect",
+       "url": "https://www.fox26houston.com/weather/houston-weather-severe-thunderstorms-possible-thursday-fox-26-storm-alert-effect",
+       "source": "FOX 26 Houston"
+      },
+      {
+       "title": "Houston faces the threat of storms Thursday ahead of an unusually warm weekend",
+       "url": "https://spacecityweather.com/houston-faces-the-threat-of-storms-thursday-ahead-of-an-unusually-warm-weekend/",
+       "source": "Space City Weather"
+      },
+      {
+       "title": "Weather Impact Alert: Heavy downpours could disrupt Houston-area commutes Thursday | What to expect",
+       "url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+       "source": "KHOU"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=houston%20weather&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYhTB3Pp7VtI8ehYJ-bFH40MHQOiB6PkiGXFGuZVFZNzqrwSnqFonX2kKoJF0",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "recruiting rankings",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "Miami has top-ranked recruiting class for first time since 2008",
+       "url": "https://www.espn.com/college-football/story/_/id/50669667/miami-top-ranked-recruiting-class-first-2008",
+       "source": "ESPN"
+      },
+      {
+       "title": "National Signing Day: Miami locks up No. 1 recruiting class in 2027 with 6 5-star recruits",
+       "url": "https://www.cbssports.com/college-football/news/national-signing-day-miami-no-1-recruiting-class-2027/",
+       "source": "CBS Sports"
+      },
+      {
+       "title": "Miami and Notre Dame are No. 1 and No. 2 in college football recruiting. The gap is closer than it looks - The Athletic",
+       "url": "https://www.nytimes.com/athletic/7825593/2026/12/01/college-football-recruiting-signing-day-updates-news-rumors/",
+       "source": "The New York Times"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=recruiting%20rankings&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlerPZy-UlQ_RZjt5mcBieo4ahUmxSM3sZn-SUaULqVBo8is8xtptlFNCluEM",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "doodle",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "Made by ON brings interactive experience to Apple’s Christmas tree projection at Battersea Power Station for 2026",
+       "url": "https://roastbrief.us/made-by-on-brings-interactive-experience-to-apples-christmas-tree-projection-at-battersea-power-station-for-2026/",
+       "source": "Roastbrief US"
+      },
+      {
+       "title": "Apple wants to turn your iPad doodles into ornaments on its 350-foot Christmas ‘trees’",
+       "url": "https://www.macworld.com/article/3303975/apple-wants-to-turn-your-ipad-doodles-into-ornaments-on-its-350-foot-christmas-trees.html",
+       "source": "Macworld"
+      },
+      {
+       "title": "Apple’s Baubles On Battersea 2026: Dates, Times, And How To Submit Your iPad Design",
+       "url": "https://www.forbes.com/sites/davidphelan/2026/12/01/apples-baubles-on-battersea-2026-dates-times-and-how-to-submit-your-ipad-design/",
+       "source": "Forbes"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=doodle&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjyrCcVIVu2LO1poopew9yr6d0vM_XqKjXM0-C5kPhyjVDhO8IUOT1As5-GYU",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "xrp price",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "ChatGPT, Claude and Gemini Neon Vote on Whether XRP Is a Buy Under $1",
+       "url": "https://finance.yahoo.com/markets/crypto/articles/chatgpt-claude-gemini-neon-vote-170942594.html",
+       "source": "Yahoo Finance"
+      },
+      {
+       "title": "XRP Price Falls To $0.94 On Federal Reserve Rate Hike Bets",
+       "url": "https://dmarketforces.com/xrp-price-falls-to-0-94-on-federal-reserve-rate-hike-bets/",
+       "source": "MarketForces Africa"
+      },
+      {
+       "title": "XRP Price Prediction: Exchange Inflows Anticipate Big Drop Ahead for XRP",
+       "url": "https://www.fxempire.com/forecasts/article/xrp-price-prediction-exchange-inflows-anticipate-big-drop-ahead-for-xrp-1649331",
+       "source": "FXEmpire"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=xrp%20price&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6l50LU6DspGpNCHfljMbk7ovqpGc5jL52pbE9KgStVIxaK2uxStpqZVcJ80Y",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "dallas weather",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "Dallas Weather: Rain heading to North Texas on Thursday after mild, windy Wednesday",
+       "url": "https://www.fox4news.com/weather/dallas-weather-rain-heading-north-texas-thursday-after-mild-windy-wednesday",
+       "source": "FOX 4 News Dallas-Fort Worth"
+      },
+      {
+       "title": "Timeline: Storms could bring rain, isolated severe weather to D-FW Thursday",
+       "url": "https://www.dallasnews.com/news/community-news/news/weather/article/dallas-weather-rain-possible-severe-storms-22556794.php",
+       "source": "Dallas News"
+      },
+      {
+       "title": "WFAA Weather Impact Alert: Scattered rain and thunderstorms expected Thursday and Saturday.",
+       "url": "https://www.wfaa.com/article/weather/weather-impact/wfaa-weather-impact-alert-scattered-rain-and-thunderstorms-expected-thursday/287-3da544df-cc21-435d-bd8a-bac17f112777",
+       "source": "WFAA"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=dallas%20weather&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8lcxDuXxVMqZpDP0s1F6wiaeBvNEe2aTHwaEo9c2o91Irbc8vY_6QY-7V3aQ",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "thc ban",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "THC ban starts in 9 days, but NC law tells different story. How it could affect you",
+       "url": "https://www.charlotteobserver.com/news/local/article318344228.html",
+       "source": "Charlotte Observer"
+      },
+      {
+       "title": "Waco smoke shop owner weighs impact of Texas hemp-derived THC restrictions",
+       "url": "https://www.kcentv.com/article/money/business/small-business/waco-smoke-shop-impact-texas-hemp-thc-restrictions/500-8ab29beb-00ba-41bb-add7-ee41bb50930a",
+       "source": "kcentv.com"
+      },
+      {
+       "title": "US Senator Still Plans to Allow States to ‘Opt Out’ of Federal Hemp Product Ban",
+       "url": "https://www.cannabisbusinesstimes.com/hemp/news/16579607/us-senator-still-plans-to-allow-states-to-opt-out-of-federal-hemp-product-ban",
+       "source": "Cannabis Business Times"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=thc%20ban&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ79wTozZ6O6pSu-7yphDm45f_eJRngf0dNfyERXXpbz49-lmkRCvXZWC8vfyY",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "adam schefter",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "Patriots Injury Update: Reported Timeline for QB Drake Maye Return Revealed",
+       "url": "https://sports.yahoo.com/nfl/articles/patriots-injury-reported-timeline-qb-072322889.html",
+       "source": "Yahoo Sports"
+      },
+      {
+       "title": "NFL Insider Offers Drake Maye Timeline That Brings Patriots QB Back Before Playoffs",
+       "url": "https://nesn.com/new-england-patriots/news/nfl-insider-drake-maye-return-timeline-patriots-playoffs/33acd977a978511a42e5f80c",
+       "source": "NESN"
+      },
+      {
+       "title": "Adam Schefter believes Drake Maye will return this season for Patriots",
+       "url": "https://www.boston.com/sports/new-england-patriots/2026/12/02/adam-schefter-drake-maye-injury-update-nfl-football-fibula-espn-tommy-devito/",
+       "source": "Boston.com"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=adam%20schefter&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTup8z7qfo2fSBFnFViyCIihXfb8tFVsbq19Rf2q0P8tYLfPMOYCmcAjqeWdDY",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "new york lottery",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "NY Lottery Win 4, Take 5, Numbers winning numbers for Monday, Nov. 30",
+       "url": "https://www.lohud.com/story/news/local/2026/11/30/new-york-lottery-results-monday-november-30-2026/93028040007/",
+       "source": "The Journal News | lohud.com"
+      },
+      {
+       "title": "N.Y. Lottery: Brooklyn woman wins $1 million Powerball prize",
+       "url": "https://www.silive.com/lottery/2026/12/ny-lottery-brooklyn-woman-wins-1-million-powerball-prize.html",
+       "source": "SILive.com"
+      },
+      {
+       "title": "Winning Mega Millions numbers for the $700 million jackpot on Tuesday, Dec. 1, 2026: See all the prizes hit in Ohio",
+       "url": "https://www.wkyc.com/article/news/lottery/winning-mega-millions-numbers-700-million-jackpot-tuesday-december-1-ohio-lottery-winners/95-ee60843b-1dc4-416a-acff-153f0a1f84b5",
+       "source": "WKYC"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=new%20york%20lottery&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUZRqg5O4VF3fL_KyQjcg1BJRshqGi3ItQyK7m6DPpwW6oAnEPJWWH153L6dg",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "chad lowe",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "Exclusive | Chad Lowe’s daughter Fiona’s heartbreaking postmortem details revealed",
+       "url": "https://pagesix.com/2026/12/02/celebrity-news/chad-lowes-daughter-fionas-heartbreaking-postmortem-details-revealed/",
+       "source": "Page Six"
+      },
+      {
+       "title": "Chad Lowe Shares Fundraiser Honoring ‘Beautiful’ Daughter Fiona Following Her Death at 13",
+       "url": "https://people.com/chad-lowe-shares-fundraiser-for-late-daughter-fiona-12294631",
+       "source": "People.com"
+      },
+      {
+       "title": "Fiona Lowe Had Water Cremation, Death Certificate Confirms",
+       "url": "https://extratv.com/2026/12/02/fiona-lowe-had-water-cremation-death-certificate-confirms/",
+       "source": "Extra"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=chad%20lowe&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRILWngKMhsgJZEmGxkl_TpVqcAJyWMN0TYZN5MLhHyGC9E89rINw4aL5esXas",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "mstr",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't.",
+       "url": "https://finance.yahoo.com/markets/crypto/articles/ai-encryption-rumor-faded-fast-005802555.html",
+       "source": "Yahoo Finance"
+      },
+      {
+       "title": "P=NP Conjecture Sparks Panic; Experts: Quantum Computing Is the Real Threat",
+       "url": "https://www.moomoo.com/news/post/1006113073/p-np-conjecture-sparks-panic-experts-quantum-computing-is-the",
+       "source": "Moomoo"
+      },
+      {
+       "title": "AI math breakthroughs revive Bitcoin security fears, but practical threat remains unproven: K33",
+       "url": "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549",
+       "source": "The Block"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=mstr&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKPhDnqO1s3RiHBwMNve2trsc4AOxiu35zj93s6xWtUiyHdWTyg-FCGhxl44M",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  },
+  {
+   "geo": "DE",
+   "name": "Almanya",
+   "flag": "🇩🇪",
+   "trends": [
+    {
+     "term": "kältewelle",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 20000,
+     "traffic_label": "20000+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "Bis minus 15 Grad: Massive Kältewelle könnte Deutschland treffen",
+       "url": "https://www.bild.de/news/wetter/bis-minus-15-grad-massive-kaeltewelle-koennte-deutschland-treffen-6b0ffbbe39eb86163fa36b9a",
+       "source": "BILD"
+      },
+      {
+       "title": "Kälteeinbruch trifft Balkan: Behörden warnen vor bis zu Minus 20 Grad",
+       "url": "https://de.euronews.com/2026/12/02/sibirische-kaelte-balkan-minus-20-grad",
+       "source": "Euronews.com"
+      },
+      {
+       "title": "Fast minus 46 Grad: Riesiger Kältesee im Osten – jetzt entscheidet sich, ob er uns vor Weihnachten erreicht",
+       "url": "https://www.berliner-zeitung.de/article/fast-minus-46-grad-riesiger-kaeltesee-im-osten-jetzt-entscheidet-sich-ob-er-uns-vor-weihnachten-erreicht-10660203",
+       "source": "Berliner Zeitung"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=k%C3%A4ltewelle&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6YZvb-4mVi2_RZkwAB-JX-GOniWzFr28lcdmzb2vsvW2DoGZWV8gZ80hY3do",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "2. fußball-bundesliga",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "DFB-Pokal: SC Freiburg kämpft sich gegen Kaiserslautern ins Viertelfinale",
+       "url": "https://www.sportschau.de/regional/swr/swr-freiburg-joker-matanovic-beendet-lauterns-pokaltraeume-100.html",
+       "source": "sportschau.de"
+      },
+      {
+       "title": "2. Fußball-Bundesliga - Lob vom Trainer nach Pokal-Aus - Sport - SZ.de",
+       "url": "https://www.sueddeutsche.de/sport/2-fussball-bundesliga-lob-vom-trainer-nach-pokal-aus-dpa.urn-newsml-dpa-com-20090101-261203-930-90066",
+       "source": "SZ.de"
+      },
+      {
+       "title": "\"Schick ihn einfach tief\": Suzukis großer Trumpf sticht auf dem Betze",
+       "url": "https://www.kicker.de/schick-ihn-einfach-tief-suzukis-grosser-trumpf-sticht-auf-dem-betze-1277305/artikel",
+       "source": "Kicker"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=2.%20fu%C3%9Fball-bundesliga&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTxFscyyEjRqC-UqlInYoIhFaiH_JV4lnxR3XzHFWmbu2nOKiBF5mkqt9bqNQ",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "strompreis",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "Strompreis steigt auf Rekordhoch",
+       "url": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html",
+       "source": "tagesschau.de"
+      },
+      {
+       "title": "Dunkelflaute: Preissprung bei Strom erwartet",
+       "url": "https://www.golem.de/news/dunkelflaute-preissprung-bei-strom-erwartet-2612-215965.html",
+       "source": "Golem.de"
+      },
+      {
+       "title": "Energie ohne Wind und Sonne: Dunkelflaute treibt Börsenstrompreis auf historisches Hoch",
+       "url": "https://www.n-tv.de/wirtschaft/Dunkelflaute-treibt-Boersenstrompreis-auf-historisches-Hoch-id31605800.html",
+       "source": "n-tv.de"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=strompreis&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrWi3c2qocYSZ-Rd3U3w2dr1twUFjuw94KrpBR-hulUQsayQjKqbLJfc5JVLY",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "plauen",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "Lagerhalle und mehrere Autos brennen in Plauen",
+       "url": "https://www.welt.de/regionales/sachsen/article6b113b725dd56e60f2c8b27b/lagerhalle-und-mehrere-autos-brennen-in-plauen.html",
+       "source": "WELT"
+      },
+      {
+       "title": "Plauen: Großbrand in Gewerbehalle erfasst auch Fahrzeuge",
+       "url": "https://www.blick.de/vogtland/grossbrand-in-plauen-feuerwehr-loescht-feuer-in-gewerbehalle-artikel14506751",
+       "source": "BLICK.de"
+      },
+      {
+       "title": "Feuerwehr-Großeinsatz: Fahrzeughalle und mehrere Autos bei Brand zerstört",
+       "url": "https://www.tag24.de/thema/feuerwehreinsatz-heute/feuerwehr-grosseinsatz-fahrzeughalle-und-mehrere-autos-bei-brand-zerstoert-3554526",
+       "source": "TAG24"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=plauen&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxs2tnLHVv2-iHwDpsGDa15a05Pbc-FTGsA6SZMOQ0dkMnM2Iw8dSrJOYpeTk",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "penny",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "Penny am Kemptener Schumacherring hat wieder geöffnet",
+       "url": "https://www.allgaeuer-zeitung.de/kempten/penny-filiale-im-kemptener-osten-nach-modernisierung-wieder-geoeffnet-115810476",
+       "source": "Allgäuer Zeitung"
+      },
+      {
+       "title": "Nach Rewe-Aus: Zieht Penny-Filiale ins Ortszentrum? – „stark interessiert“",
+       "url": "https://www.merkur.de/lokales/fuerstenfeldbruck/groebenzell-ort28765/groebenzell-nach-rewe-aus-zieht-penny-filiale-ins-ortszentrum-kirchenstrasse-stark-interessiert-94619489.html",
+       "source": "Merkur"
+      },
+      {
+       "title": "Rückruf-Ticker: Vor diesen Produkten und Lebensmitteln wird aktuell gewarnt",
+       "url": "https://www.ruhrnachrichten.de/service/rueckruf-aktuell-ticker-lebensmittel-produkt-warnungen-gesundheitsgefahren-3-dezember-2026-w1246296-2002227025/",
+       "source": "Ruhr Nachrichten"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=penny&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEkKDcGHJazY0WbuiJVmqZDqCevkFu24xMJMTgwdzapbd7BS5Zfefqgmu_4mg",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "pflegebedürftigkeit",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "Rheinland-Pfalz: Eigenanteil in Pflegeheimen steigt in RLP weiter - Das sind die Gründe",
+       "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/swr-eigenanteil-in-pflegeheimen-steigt-in-rlp-weiter-das-sind-die-gruende-100.html",
+       "source": "tagesschau.de"
+      },
+      {
+       "title": "Bis zu 5300 Euro im Monat im Pflegeheim – „Eigenanteile kann sich praktisch niemand mehr leisten“",
+       "url": "https://www.welt.de/politik/deutschland/article6b0fc80a39eb86163fa32e02/bis-zu-5300-euro-im-monat-im-pflegeheim-eigenanteile-kann-sich-praktisch-niemand-mehr-leisten.html",
+       "source": "WELT"
+      },
+      {
+       "title": "Pflege-Notstand in Deutschland: Barmer warnt vor dem Kollaps",
+       "url": "https://www.bild.de/politik/inland/pflege-notstand-in-deutschland-barmer-warnt-vor-dem-kollaps-6b0eafff741a4ef9478562fb",
+       "source": "BILD"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=pflegebed%C3%BCrftigkeit&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRL3Tlq8WYIQOt8gj_X41_3U2rfXNZ5wGRkOMmNzF9dwVY6ZHegq8Oourf-YAU",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "anleger",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "Marktbericht: US-Geldpolitik steht im Fokus der Anleger",
+       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
+       "source": "tagesschau.de"
+      },
+      {
+       "title": "Was heute an der Börse wichtig ist",
+       "url": "https://www.finanzen.net/nachricht/aktien/10-vor-9-boerse-im-blickpunkt-10-fakten-fuer-den-handelstag-16092914",
+       "source": "Finanzen.net"
+      },
+      {
+       "title": "Dax im Aufwärtstrend",
+       "url": "https://www.welt.de/finanzen/boerse/article6b106042406e8c051a3bda92/dax-im-aufwaertstrend.html",
+       "source": "WELT"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=anleger&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgz0buxMDAF94LETyHfvlmBS7Oa71oNGNhvLKxfWxAfeC4yTPFjFq7HJd-K9o",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "literatur",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "Literatur-Newsletter: Welches sind die tollsten Bibliotheken der Welt? Sie haben entschieden",
+       "url": "https://www.spiegel.de/kultur/literatur/unsere-leser-haben-entschieden-welches-sind-die-tollsten-bibliotheken-der-welt-a-ff19b5f6-487b-4051-be34-f55f3122a27c",
+       "source": "Spiegel"
+      },
+      {
+       "title": "Literatur: Irrfahrt über dem Vulkan",
+       "url": "https://www.jungewelt.de/artikel/534341.irrfahrt-%C3%BCber-dem-vulkan.html",
+       "source": "junge Welt"
+      },
+      {
+       "title": "KI – Chance oder Jobvernichter für junge Absolventen?",
+       "url": "https://www.3sat.de/kultur/kulturzeit/ki-chance-oder-jobvernichter-fuer-junge-absolventen-sendung-vom-01-12-2026-100.html",
+       "source": "3sat-Mediathek"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=literatur&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy05z-6vRjlHr8Sbd6VEhPL4Gvsgfcimi4iHMywsuaUS4jOoDG9-q6l6E6naE",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "nicole eggert",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "\"Baywatch\"-Star ist 54: Nicole Eggert startet mit OnlyFans",
+       "url": "https://www.t-online.de/unterhaltung/stars/id_101559450/-baywatch-star-ist-54-nicole-eggert-startet-mit-onlyfans.html",
+       "source": "T-Online"
+      },
+      {
+       "title": "Nicole Eggert wagt mit 54 Jahren einen Neustart bei OnlyFans",
+       "url": "https://www.promiflash.de/news/2026/12/02/nicole-eggert-wagt-mit-54-jahren-einen-neustart-bei-onlyfans.html",
+       "source": "Promiflash"
+      },
+      {
+       "title": "Nicole Eggert: Nächster \"Baywatch\"-Star geht zu OnlyFans",
+       "url": "https://www.gala.de/stars/news/nicole-eggert--naechster--baywatch--star-geht-zu-onlyfans-24729504.html",
+       "source": "GALA.de"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=nicole%20eggert&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfELJt4wdoylt3e_KcOFdh9gj-46UUT22Pr_bGkZsgFBR2OO8pSFTJcr7z1eg",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "теневой флот россии",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "Глава федеральной полиции ФРГ тайно посетил Москву для переговоров о российском \"теневом флоте\"",
+       "url": "https://www.dw.com/ru/sef-federalnoj-policii-frg-tajno-ezdil-v-rf-izza-tenevogo-flota/a-80126042",
+       "source": "DW.com"
+      },
+      {
+       "title": "Глава полиции Германии тайно ездил в Москву для обсуждения действий РФ на Балтике и \"теневого флота\" – СМИ",
+       "url": "https://www.pravda.com.ua/rus/news/2026/12/03/8065781/",
+       "source": "Українська правда"
+      },
+      {
+       "title": "Шеф немецкой полиции тайно ездил в Москву успокаивать россиян, - СМИ",
+       "url": "https://www.rbc.ua/ukr/news/shef-nimetskoyi-politsiyi-taemno-yizdiv-moskvi-1796285444.html",
+       "source": "РБК-Україна"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%D1%82%D0%B5%D0%BD%D0%B5%D0%B2%D0%BE%D0%B9%20%D1%84%D0%BB%D0%BE%D1%82%20%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B8&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrMT2WWeE2L1lz9t12NcpAbLF3lLerQsmeXcGiokYcIVKrdBQmQm3LPrPE3OQ",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  },
+  {
+   "geo": "TR",
+   "name": "Türkiye",
+   "flag": "🇹🇷",
+   "trends": [
+    {
+     "term": "doğa koruma ve milli parklar genel müdürlüğü personel alımı 2026",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "DKMP'ye 406 sözleşmeli personel alacak",
+       "url": "https://www.trthaber.com/haber/ekonomi/dkmpye-406-sozlesmeli-personel-alacak-965333.html",
+       "source": "TRT Haber"
+      },
+      {
+       "title": "DKMP 406 sözleşmeli personel alımında kadrolar belli oldu",
+       "url": "https://www.memurlar.net/haber/1186014/dkmp-406-sozlesmeli-personel-aliminda-kadrolar-belli-oldu.html",
+       "source": "Memurlar.Net"
+      },
+      {
+       "title": "Kamuda 500 kişilik istihdam fırsatı: Gözler başvuru ilanında",
+       "url": "https://www.bitlishaber13.net/kamuda-500-kisilik-istihdam-firsati-gozler-basvuru-ilaninda",
+       "source": "Bitlis Haber"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=do%C4%9Fa%20koruma%20ve%20milli%20parklar%20genel%20m%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC%20personel%20al%C4%B1m%C4%B1%202026&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKRWt2JUPvOotrE4IL23VSwr0x1Pp29GxQ-fptXbNxgbovp0M5Uv51wIfVLNY",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "toronto raptors",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "Wemby realizes Harper could be Olympics foe: “Hasn’t crossed my mind”",
+       "url": "https://www.eurohoops.net/en/olympic-games/2043997/victor-wembanyama-talks-dylan-harper-san-antonio-spurs-olympic-games/",
+       "source": "Eurohoops"
+      },
+      {
+       "title": "Watch San Antonio Spurs vs Toronto Raptors NBA game: Live streams and TV channels",
+       "url": "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-san-antonio-spurs-v-toronto-raptors/blt494762472a957363",
+       "source": "Goal.com"
+      },
+      {
+       "title": "Victor Wembanyama News: Drops 34 points in win",
+       "url": "https://www.rotowire.com/basketball/headlines/victor-wembanyama-news-drops-34-points-in-win-542197",
+       "source": "RotoWire"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=toronto%20raptors&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl4_ButRcHyNx_eaSe8zTG_In0syD53ghX9A9EeC35novPep69Wj6Z4FfuaP4",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "bitcoin",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "Bitcoin'de güvenlik endişeleri sert düşüş getirdi",
+       "url": "https://www.bloomberght.com/bitcoin-de-guvenlik-endiseleri-sert-dusus-getirdi-3796422",
+       "source": "Bloomberght"
+      },
+      {
+       "title": "Kripto para piyasasında işler tersine döndü! Gözler Fed'in faiz kararında",
+       "url": "https://www.dunya.com/finans/haberler/kripto-para-piyasasinda-isler-tersine-dondu-gozler-fedin-faiz-kararinda-haberi-849770",
+       "source": "Dünya Gazetesi"
+      },
+      {
+       "title": "Bitcoin, Anthropic’in kriptografi endişelerinin ardından 60.000 doların üzerine çıktı",
+       "url": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-anthropicin-kriptografi-endiselerinin-ardndan-60000-dolarn-uzerine-ckt-4176870",
+       "source": "Investing.com Türkiye"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=bitcoin&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnryHUUVpBUqH-_aJvw9D9B_2lYIz_W2J3S6EQKa6jrrd9gUigcR-2KmL3KWQ",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "koronavirüs",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "ABD'de yeni COVID-19 varyantı vakaları artırıyor",
+       "url": "https://www.trthaber.com/haber/dunya/abdde-yeni-covid-19-varyanti-vakalari-artiriyor-965275.html",
+       "source": "TRT Haber"
+      },
+      {
+       "title": "ABD'de hızla yayılan \"Perijove\" denilen Kovid-19 varyantı vaka sayılarının artmasına neden oluyor",
+       "url": "https://aa.com.tr/tr/dunya/abdde-hizla-yayilan-perijove-denilen-kovid-19-varyanti-vaka-sayilarinin-artmasina-neden-oluyor/4146301",
+       "source": "Anadolu Ajansı"
+      },
+      {
+       "title": "Kovid-19 vakaları yeniden artıyor. Yeni varyant hakkında neler biliniyor?",
+       "url": "https://www.ntv.com.tr/dunya/kovid-19-vakalari-yeniden-artiyor-yeni-varyant-hakkinda-neler-biliniyor-1753725",
+       "source": "NTV Haber"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=koronavir%C3%BCs&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyScdZ_gk4ZEKYRbkuLlCJ4PERl0WEQokhfVhgV597QYNcJw-F0iTVojr0NFc",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "togg aralık 2026 kampanyası",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "Togg Aralık 2026 Sıfır Araç Fiyat Listesi",
+       "url": "https://www.webtekno.com/togg-aralik-2026-fiyat-listesi-h229819.html",
+       "source": "Webtekno"
+      },
+      {
+       "title": "Aralık 2026 elektrikli otomobil fiyatları: TOGG, Tesla, BYD ve tüm markaların güncel fiyat listesi",
+       "url": "https://www.gzt.com/ekonomi/sifir-elektrikli-araba-fiyatlari-aralik-2026-en-ucuz-elektrikli-araba-hangisi-togg-tesla-byd-elektrikli-otomobil-fiyat-listesi-4285227",
+       "source": "GZT"
+      },
+      {
+       "title": "Aralık ayına özel TOGG kampanyası! 700 bin TL'yi duyan daha fazla istiyor",
+       "url": "https://www.merhabahaber.com/aralik-ayina-ozel-togg-kampanyasi-700-bin-tlyi-duyan-daha-fazla-istiyor-1955155h.htm",
+       "source": "Merhaba Gazetesi"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=togg%20aral%C4%B1k%202026%20kampanyas%C4%B1&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA3_pcBtxAYT18SxtTbYNO-Cz-p_8VsslyvaTbgRQHzEak8td4nBIHOe6a52c",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "ozan ergün",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "Süper Lig'de 14. haftanın hakemleri açıklandı",
+       "url": "https://www.hurriyet.com.tr/sporarena/super-ligde-14-haftanin-hakemleri-aciklandi-43399811",
+       "source": "Hürriyet"
+      },
+      {
+       "title": "Maça Doğru | Galatasaray - Çaykur Rizespor",
+       "url": "https://www.galatasaray.org/haber/futbol/maca-dogru-galatasaray-caykur-rizespor/61528",
+       "source": "GALATASARAY.ORG"
+      },
+      {
+       "title": "İstanbul Başakşehir maçının hakemi; Gürcan Hasova",
+       "url": "https://www.fenerbahce.org/haberler/futbol/2026/12/istanbul-basaksehir-macinin-hakemi-gurcan-hasova",
+       "source": "Fenerbahce.org"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=ozan%20erg%C3%BCn&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShj-bdGsHUEUOm3EV4K6ZAk1k9e1ojSec2COOW9rl55r_OJyKo57fo2Klblis",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "roland sallai",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "Osimhen Beşiktaş maçında oynayacak mı? 3 maçı kaçırmıştı: Derbide sürpriz ihtimal",
+       "url": "https://istanbulticaretgazetesi.com/osimhen-besiktas-macinda-oynayacak-mi-3-maci-kacirmisti-derbide-surpriz-ihtimal",
+       "source": "İstanbul Ticaret Gazetesi"
+      },
+      {
+       "title": "Osimhen'den dönüş açıklaması",
+       "url": "https://halktv.com.tr/spor/osimhen-okan-buruku-yikan-kararini-acikladi-1062403h",
+       "source": "Halk TV"
+      },
+      {
+       "title": "Osimhen'in dönüş tarihi netleşti: O maçta sahada olacak",
+       "url": "https://www.habergundemim.com/osimhenin-donus-tarihi-netlesti-o-macta-sahada-olacak-5440219",
+       "source": "Haber Gündemim"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=roland%20sallai&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlNDPP43BvmOqzXfitAWOOr44qzmu5KjyE6wC0FaysMbEsA95IXTfiQZ8XJ-M",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "ademola lookman",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "Fenerbahçe'ye Ademola Lookman önerisi! Yönetimin kararı belli oldu",
+       "url": "https://www.hurriyet.com.tr/sporarena/fenerbahceye-ademola-lookman-onerisi-yonetimin-karari-belli-oldu-43399352",
+       "source": "Hürriyet"
+      },
+      {
+       "title": "Fenerbahçe'de Lookman aşkı depreşti: Önünde iki engel var",
+       "url": "https://www.sozcu.com.tr/fenerbahcede-lookman-aski-depresti-onunde-iki-engel-var-p386348",
+       "source": "Sözcü Gazetesi"
+      },
+      {
+       "title": "Fenerbahçe’de Ademola Lookman Sesleri: Sarı-Lacivertliler Yeniden Devrede! - A Spor",
+       "url": "https://www.aspor.com.tr/video/program/aspor/fenerbahcede-ademola-lookman-sesleri-sari-lacivertliler-yeniden-devrede",
+       "source": "A Spor"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=ademola%20lookman&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK_dZrDd1DpSyZy3qxVHP5OsPmHMhC9r0xZZwjOHjFR3qylUrtl-XVeKf2l3Y",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "bitcoin usd",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "BTC/USD Signal 03/12: Bearish Pennant Nears Key Confluence",
+       "url": "https://menafn.com/1112059503/BTCUSD-Signal-0312-Bearish-Pennant-Nears-Key-Confluence",
+       "source": "menafn"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=bitcoin%20usd&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTelu66y_gbYswpbcwzXRnaFGtghkP6RxO-y0p7aGB8fSpVf_fuXUz41gOmqOI",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "yaşar güler",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "Türkiye’nin ABD’den F-35 tedarikine ilişkin gelişmeler Atina'da endişe yarattı",
+       "url": "https://aa.com.tr/tr/dunya/turkiye-nin-abd-den-f-35-tedarikine-iliskin-gelismeler-atinada-endise-yaratti/4146545",
+       "source": "Anadolu Ajansı"
+      },
+      {
+       "title": "MSB: F-35 programı için temaslarımız sürecek",
+       "url": "https://www.trthaber.com/haber/gundem/msb-f-35-programi-icin-temaslarimiz-surecek-965313.html",
+       "source": "TRT Haber"
+      },
+      {
+       "title": "Devlet Bahçeli'den F-35 mesajı. \"Meselenin çözülmesi her iki ülkenin de menfaatine\"",
+       "url": "https://www.ntv.com.tr/turkiye/devlet-bahceliden-f-35-mesaji-meselenin-cozulmesi-her-iki-ulkenin-de-menfaatine-1753611",
+       "source": "NTV Haber"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=ya%C5%9Far%20g%C3%BCler&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoDxgou6d7ZuaDEHfRpgRCp6kNIhOCIzxBo_wF6Fe6JC7v0hWCwqENegko4Ao",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  },
+  {
+   "geo": "KR",
+   "name": "Güney Kore",
+   "flag": "🇰🇷",
+   "trends": [
+    {
+     "term": "비트코인",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "바이낸스 \"비트코인·이더리움 당장 위협 없어\"",
+       "url": "https://www.digitalasset.works/news/articleView.html?idxno=44778",
+       "source": "디지털애셋"
+      },
+      {
+       "title": "양자 컴퓨팅 위협, 암호화폐 시장도 날로 ‘위기감’",
+       "url": "http://www.apple-economy.com/news/articleView.html?idxno=80713",
+       "source": "애플경제"
+      },
+      {
+       "title": "양자내성 전문가 \"사토시 지갑 내 비트코인 동결해야…양자컴퓨터 공격 취약\"",
+       "url": "https://www.blockmedia.co.kr/archives/1173139",
+       "source": "블록미디어"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW0mTUVy_VZx2xYTkP5MWJFDGf0vNX-taq8QIgicx_uJmheOpSHQlSPYdzeJU",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "고양 소노 대 서울 sk",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "[사진]권민규-강건우-정우주, '뜨거운 농구 열기를 함께'",
+       "url": "https://www.chosun.com/sports/sports_photo/2026/12/03/MM4DCNTDMRQTKNZWMNTDQMJYGI/",
+       "source": "조선일보"
+      },
+      {
+       "title": "[사진]힉스 '역전 만드는 투핸드 덩크'",
+       "url": "https://biz.chosun.com/sports/sports_photo/2026/12/03/G5RDQZJXGJSTCOJTGQ2GEOBTG4/",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "[사진]장지민 '내가 가져갈게'",
+       "url": "https://www.mt.co.kr/sports/2026/12/03/202612031951771074O",
+       "source": "머니투데이"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8%20%EB%8C%80%20%EC%84%9C%EC%9A%B8%20sk&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhf3etnZeWVfnNsLeTUM5dlM-We-oe66WQi-PbwsJo1zUXkqqRKKfQe9ddv8k",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "창원 lg 대 안양 정관장",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "[사진] 리드, 반박자 빠른 슛",
+       "url": "https://www.chosun.com/sports/sports_photo/2026/12/03/GQYDIOJWGUYDSNLFGM3GEYZTG4/",
+       "source": "조선일보"
+      },
+      {
+       "title": "'부상 병동' 한숨 내쉰 조상현 LG 감독 \"휴식기에도 회복 실패... 8명서 훈련했다\" [창원 현장]",
+       "url": "https://www.mt.co.kr/sports/2026/12/03/2026120317340999613",
+       "source": "머니투데이"
+      },
+      {
+       "title": "[핌in창원] 적지에서 7연승 도전, 정관장 유도훈 감독 \"변준형 출전, 아반도는 아직\"",
+       "url": "https://www.newspim.com/news/view/20261203001377",
+       "source": "뉴스핌"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%B0%BD%EC%9B%90%20lg%20%EB%8C%80%20%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSLnVo1DCE1fpFbzyBpaMa914ousewlKIXXLTrXei-O_sCfuuznxWmzuW5C1o",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "agf",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "Smilegate Hope Studio to Hold Charity Event for Underfed Children at AGF 2026",
+       "url": "https://www.invenglobal.com/articles/29448/smilegate-hope-studio-to-hold-charity-event-for-underfed-children-at-agf-2026",
+       "source": "Inven Global"
+      },
+      {
+       "title": "[AGF 26] Smilegate Hope Studio announces donation event for children facing food insecurity",
+       "url": "https://www.gamemeca.com/en/view.php?gid=1784722",
+       "source": "게임메카"
+      },
+      {
+       "title": "Smilegate Unveils Booth Program for AGF 2026",
+       "url": "https://www.invenglobal.com/articles/29483/smilegate-unveils-booth-program-for-agf-2026",
+       "source": "Inven Global"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=agf&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2Ds2lTEUpFYtTcr1-tvjRAfo6dF476hswJaZ9CDrKTtOjs8FtCeJluqlkkLQ",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "황정민",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "황정민·염정아부터 윤경호·임성재…'크로스 2' 개성 만점 캐릭터 총출동",
+       "url": "https://www.newspim.com/news/view/20261203001063",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "황정민 염정아, ‘크로스2’ 캐릭터 스틸 보니",
+       "url": "https://www.mk.co.kr/news/hot-issues/12224867",
+       "source": "매일경제"
+      },
+      {
+       "title": "황정민, '크로스 2' 공개 계기로 언론에 모습 드러낼까?",
+       "url": "https://www.mediapen.com/news/view/1142108",
+       "source": "미디어펜"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%ED%99%A9%EC%A0%95%EB%AF%BC&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvJoMnq2FwnOPzPsYzeYueTbnqgbVJPtMAm326K7dYMx6pwpu9ZYHryRNhSZQ",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "업비트",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "[게시판] 업비트, 유튜브서 슈카·박정호 교수의 '박슈랩업' 첫 공개",
+       "url": "https://www.yna.co.kr/view/AKR20261203060500002",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "업비트에 '슈카' 뜬다…코인 넘어 경제·금융 콘텐츠로 외연 확장",
+       "url": "https://www.newsis.com/view/NISX20261203_0003893720",
+       "source": "뉴시스"
+      },
+      {
+       "title": "업비트, 슈카·박정호 교수와 경제 토크쇼 선보여",
+       "url": "https://www.lawissue.co.kr/view.php?ud=202612031420248697204ead0791_12",
+       "source": "로이슈"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%97%85%EB%B9%84%ED%8A%B8&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBIIIVOKvx02moBz2AOJPIKeWmLWH1yhdYtqbIG4MvvwM1zeeeFIPPmGS3DK8",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "코인니스",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "매일 콜라 5캔, 단 음식에 소금 팍팍 뿌린 버핏…96세까지 산 비결은",
+       "url": "https://www.mt.co.kr/world/2026/12/03/2026120308044428670",
+       "source": "머니투데이"
+      },
+      {
+       "title": "1.8조원 부자 NBA스타 르브론... \"버핏 덕분에 자산 포트폴리오 구축\"",
+       "url": "https://www.chosun.com/sports/sports_general/2026/12/03/FOB4GIUGR5GYXFYSPUJIAQEPCI/",
+       "source": "조선일보"
+      },
+      {
+       "title": "“공짜인데 복리처럼 불어나”…버핏이 전한 마지막 투자 철학? [지금뉴스]",
+       "url": "https://news.kbs.co.kr/news/view.do?ncd=8728851",
+       "source": "KBS 뉴스"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%BD%94%EC%9D%B8%EB%8B%88%EC%8A%A4&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2Epv_NC06z3rdisXZNqLuxSQEZQUiepwIoeoKiiRTNoAiTWU2wuBOIUOMm5c",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "서인영",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "서인영, 2000만원 드레스 입다가 터져...\"사고야, 사고\" 비명",
+       "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120306240928524",
+       "source": "머니투데이"
+      },
+      {
+       "title": "서인영 몸 본 필라테스 원장 \"완전 콜라병…비율 끝장\"",
+       "url": "https://www.newsis.com/view/NISX20261202_0003893294",
+       "source": "뉴시스"
+      },
+      {
+       "title": "서인영, 장원영에 유튜브 섭외 \"회사에 물어본댔는데···너무 간절\"('개과천선')",
+       "url": "https://www.chosun.com/entertainments/broadcast/2026/12/02/GBSGMMLEGFQTCM3CGMZDIOBUGI/",
+       "source": "조선일보"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%84%9C%EC%9D%B8%EC%98%81&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgj96jUVos_XASEOg1OKHzf3SUu-FSagoV6JZLtBYEAgX-8KjFMAKQoKLCLWQ",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "코인판",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 8,
+     "news": [],
+     "url": "https://trends.google.com/trends/explore?q=%EC%BD%94%EC%9D%B8%ED%8C%90&geo=KR&date=now%207-d",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "빗썸",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "빗썸, 전사 AI 내재화 속도…‘AI-Native 기업’ 도약 본격화",
+       "url": "https://www.electimes.com/news/articleView.html?idxno=375669",
+       "source": "전기신문"
+      },
+      {
+       "title": "빗썸, 내년 '1인 1 AI 에이전트' 시대 연다…일하는 방식부터 거래 환경까지 혁신",
+       "url": "https://www.newsis.com/view/NISX20261203_0003893565",
+       "source": "뉴시스"
+      },
+      {
+       "title": "빗썸, AI 전면 도입 추진…고객 서비스부터 이상거래 탐지까지",
+       "url": "https://www.yna.co.kr/view/AKR20261203067500002",
+       "source": "연합뉴스"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EB%B9%97%EC%8D%B8&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZTxv3jNb7uCMLGP-k2hVGgQoBGHr1dWZtqVMZsT7cK1S2FUzuEKkC1YhxcPI",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  },
+  {
+   "geo": "CN",
+   "name": "Çin (Baidu)",
+   "flag": "🇨🇳",
+   "trends": [
+    {
+     "term": "义务教育教师工资水平不低于公务员",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 1,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E5%B8%88%E5%B7%A5%E8%B5%84%E6%B0%B4%E5%B9%B3%E4%B8%8D%E4%BD%8E%E4%BA%8E%E5%85%AC%E5%8A%A1%E5%91%98&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "一住宅楼30天内无人认领将依法处置",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 2,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E4%B8%80%E4%BD%8F%E5%AE%85%E6%A5%BC30%E5%A4%A9%E5%86%85%E6%97%A0%E4%BA%BA%E8%AE%A4%E9%A2%86%E5%B0%86%E4%BE%9D%E6%B3%95%E5%A4%84%E7%BD%AE&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "让世界看见中国人“好好吃饭”",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 3,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E8%AE%A9%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81%E4%B8%AD%E5%9B%BD%E4%BA%BA%E2%80%9C%E5%A5%BD%E5%A5%BD%E5%90%83%E9%A5%AD%E2%80%9D&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "“最美大众”正式停产",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 4,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%9C%80%E7%BE%8E%E5%A4%A7%E4%BC%97%E2%80%9D%E6%AD%A3%E5%BC%8F%E5%81%9C%E4%BA%A7&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "中央部署探索延长义务教育年限",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 5,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E9%83%A8%E7%BD%B2%E6%8E%A2%E7%B4%A2%E5%BB%B6%E9%95%BF%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E5%B9%B4%E9%99%90&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "父子拟投500万在胖东来附近开金店",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 6,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E7%88%B6%E5%AD%90%E6%8B%9F%E6%8A%95500%E4%B8%87%E5%9C%A8%E8%83%96%E4%B8%9C%E6%9D%A5%E9%99%84%E8%BF%91%E5%BC%80%E9%87%91%E5%BA%97&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "日媒：中国军方罕见点名日本",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 7,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E6%97%A5%E5%AA%92%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%86%9B%E6%96%B9%E7%BD%95%E8%A7%81%E7%82%B9%E5%90%8D%E6%97%A5%E6%9C%AC&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "杭州锦江集团被立案调查",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 8,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E%E9%94%A6%E6%B1%9F%E9%9B%86%E5%9B%A2%E8%A2%AB%E7%AB%8B%E6%A1%88%E8%B0%83%E6%9F%A5&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "大比例100式坦克模型亮相中国航展",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 9,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%A4%A7%E6%AF%94%E4%BE%8B100%E5%BC%8F%E5%9D%A6%E5%85%8B%E6%A8%A1%E5%9E%8B%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "为什么吃完蒜后人会变臭",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 10,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%90%83%E5%AE%8C%E8%92%9C%E5%90%8E%E4%BA%BA%E4%BC%9A%E5%8F%98%E8%87%AD&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "河南一地猪瘟致大量生猪死亡？不实",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": "辟谣",
+     "best_rank": 11,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E6%B2%B3%E5%8D%97%E4%B8%80%E5%9C%B0%E7%8C%AA%E7%98%9F%E8%87%B4%E5%A4%A7%E9%87%8F%E7%94%9F%E7%8C%AA%E6%AD%BB%E4%BA%A1%EF%BC%9F%E4%B8%8D%E5%AE%9E&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "“天使面孔”女孩已10岁智力仅1岁",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 12,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%A4%A9%E4%BD%BF%E9%9D%A2%E5%AD%94%E2%80%9D%E5%A5%B3%E5%AD%A9%E5%B7%B210%E5%B2%81%E6%99%BA%E5%8A%9B%E4%BB%851%E5%B2%81&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "金正恩与夫人逛天津提走一袋特产麻花",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": "热",
+     "best_rank": 13,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%8E%E5%A4%AB%E4%BA%BA%E9%80%9B%E5%A4%A9%E6%B4%A5%E6%8F%90%E8%B5%B0%E4%B8%80%E8%A2%8B%E7%89%B9%E4%BA%A7%E9%BA%BB%E8%8A%B1&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "播音统考高颜值女生被擦妆7次",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 14,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E6%92%AD%E9%9F%B3%E7%BB%9F%E8%80%83%E9%AB%98%E9%A2%9C%E5%80%BC%E5%A5%B3%E7%94%9F%E8%A2%AB%E6%93%A6%E5%A6%867%E6%AC%A1&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "巩俐大粉脱粉",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": "热贴",
+     "best_rank": 15,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%B7%A9%E4%BF%90%E5%A4%A7%E7%B2%89%E8%84%B1%E7%B2%89&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "巩俐张艺谋被指忘了初心",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 16,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%B7%A9%E4%BF%90%E5%BC%A0%E8%89%BA%E8%B0%8B%E8%A2%AB%E6%8C%87%E5%BF%98%E4%BA%86%E5%88%9D%E5%BF%83&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "谁在炒作“羊字辈”",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 17,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E8%B0%81%E5%9C%A8%E7%82%92%E4%BD%9C%E2%80%9C%E7%BE%8A%E5%AD%97%E8%BE%88%E2%80%9D&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "珠海航展抢票难度堪比周杰伦演唱会",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 18,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E6%8A%A2%E7%A5%A8%E9%9A%BE%E5%BA%A6%E5%A0%AA%E6%AF%94%E5%91%A8%E6%9D%B0%E4%BC%A6%E6%BC%94%E5%94%B1%E4%BC%9A&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "女子5万元买老破小靠拆迁赚了60万",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 19,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%905%E4%B8%87%E5%85%83%E4%B9%B0%E8%80%81%E7%A0%B4%E5%B0%8F%E9%9D%A0%E6%8B%86%E8%BF%81%E8%B5%9A%E4%BA%8660%E4%B8%87&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "奶茶大战又要来了吗",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 20,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%A5%B6%E8%8C%B6%E5%A4%A7%E6%88%98%E5%8F%88%E8%A6%81%E6%9D%A5%E4%BA%86%E5%90%97&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "未拴绳小狗拦路被过路男子一脚踢死",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 21,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E6%9C%AA%E6%8B%B4%E7%BB%B3%E5%B0%8F%E7%8B%97%E6%8B%A6%E8%B7%AF%E8%A2%AB%E8%BF%87%E8%B7%AF%E7%94%B7%E5%AD%90%E4%B8%80%E8%84%9A%E8%B8%A2%E6%AD%BB&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "Prada集团更名为1913集团",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 22,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=Prada%E9%9B%86%E5%9B%A2%E6%9B%B4%E5%90%8D%E4%B8%BA1913%E9%9B%86%E5%9B%A2&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "1米9艺考生考完24小时吃了6顿",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": "热",
+     "best_rank": 23,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=1%E7%B1%B39%E8%89%BA%E8%80%83%E7%94%9F%E8%80%83%E5%AE%8C24%E5%B0%8F%E6%97%B6%E5%90%83%E4%BA%866%E9%A1%BF&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "全面推行中小学教师交流轮岗",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": "热议",
+     "best_rank": 24,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%85%A8%E9%9D%A2%E6%8E%A8%E8%A1%8C%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%95%99%E5%B8%88%E4%BA%A4%E6%B5%81%E8%BD%AE%E5%B2%97&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "存款150万买车该不该一步到位",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": "热贴",
+     "best_rank": 25,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%AD%98%E6%AC%BE150%E4%B8%87%E4%B9%B0%E8%BD%A6%E8%AF%A5%E4%B8%8D%E8%AF%A5%E4%B8%80%E6%AD%A5%E5%88%B0%E4%BD%8D&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "日方应停止一切侵权挑衅举动",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 26,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E6%97%A5%E6%96%B9%E5%BA%94%E5%81%9C%E6%AD%A2%E4%B8%80%E5%88%87%E4%BE%B5%E6%9D%83%E6%8C%91%E8%A1%85%E4%B8%BE%E5%8A%A8&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "又一家新央企成立 带有“特”字",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 27,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%8F%88%E4%B8%80%E5%AE%B6%E6%96%B0%E5%A4%AE%E4%BC%81%E6%88%90%E7%AB%8B+%E5%B8%A6%E6%9C%89%E2%80%9C%E7%89%B9%E2%80%9D%E5%AD%97&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "陕西反强拆致人死亡案当事人发声",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 28,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E9%99%95%E8%A5%BF%E5%8F%8D%E5%BC%BA%E6%8B%86%E8%87%B4%E4%BA%BA%E6%AD%BB%E4%BA%A1%E6%A1%88%E5%BD%93%E4%BA%8B%E4%BA%BA%E5%8F%91%E5%A3%B0&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "在中国航展甚至可以看到海军陆战队",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": "新",
+     "best_rank": 29,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E7%94%9A%E8%87%B3%E5%8F%AF%E4%BB%A5%E7%9C%8B%E5%88%B0%E6%B5%B7%E5%86%9B%E9%99%86%E6%88%98%E9%98%9F&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "再也不相信芒果剪辑了",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-03T11:31:20+00:00",
+     "last_seen": "2026-12-03T11:31:20+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 30,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%86%8D%E4%B9%9F%E4%B8%8D%E7%9B%B8%E4%BF%A1%E8%8A%92%E6%9E%9C%E5%89%AA%E8%BE%91%E4%BA%86&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  }
+ ],
+ "ai": null,
+ "ai_error": "Claude API hatası 401: invalid x-api-key"
+}
