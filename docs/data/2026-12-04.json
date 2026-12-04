@@ -1,0 +1,1788 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-05T07:31+08:00",
+ "snapshots": 1,
+ "countries": [
+  {
+   "geo": "US",
+   "name": "ABD",
+   "flag": "🇺🇸",
+   "trends": [
+    {
+     "term": "cryptography",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 10000,
+     "traffic_label": "10000+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+       "source": "National Security Agency (NSA) (.gov)"
+      },
+      {
+       "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+       "url": "https://finance.yahoo.com/technology/ai/articles/01-quantum-says-quantum-safe-045800244.html",
+       "source": "Yahoo Finance"
+      },
+      {
+       "title": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow",
+       "url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+       "source": "The New York Times"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=cryptography&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKuWoDqADyZVNM9xU28VMhg_qYf34GFD2pDI6dFV3wmfOlYm161_qddS0lLqk",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "dispatch season 2",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "AdHoc Studio announces Dispatch Season 2, and the script gets top billing",
+       "url": "https://digg.com/gaming/lg4kiz2g",
+       "source": "Digg"
+      },
+      {
+       "title": "Dispatch Season 2 announced",
+       "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
+       "source": "Gematsu"
+      },
+      {
+       "title": "Dispatch Season 2: Aaron Paul says it is in development",
+       "url": "https://twaslnews1.twaslnews.com/8806537/",
+       "source": "شبكة تواصل الإخبارية"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=dispatch%20season%202&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj1C_L9Rj5HH77DtTyOswv0gXy7Qh1o-CCEpBa__1F9c5BCha-uJqYg-V0zhE",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "mario kart world patch notes",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "Mario Kart World Has Been Updated To Version 1.9.1, Here Are The Full Patch Notes",
+       "url": "https://www.nintendolife.com/news/2026/12/mario-kart-world-has-been-updated-to-version-1-9-1-here-are-the-full-patch-notes",
+       "source": "Nintendo Life"
+      },
+      {
+       "title": "Mario Kart World update adds 8 courses and more",
+       "url": "https://www.nintendo.com/us/whatsnew/mario-kart-world-update-adds-eight-courses-and-more/",
+       "source": "Nintendo"
+      },
+      {
+       "title": "Mario Kart World 1.9.0 update out now, patch notes",
+       "url": "https://nintendoeverything.com/mario-kart-world-1-9-0-update-out-now-patch-notes/",
+       "source": "Nintendo Everything"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=mario%20kart%20world%20patch%20notes&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAe2-FJMVPCsTRIpd7JAlQqp3sEsvLUkmWqPMN8e1L2mOOxloFSO2cj9s429k",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "chris evans",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "Monopoly Go! Turns Scarlett Johansson and Chris Evans Into Frenemies",
+       "url": "https://www.adweek.com/creativity/monopoly-go-turns-scarlett-johansson-and-chris-evans-into-frenemies/",
+       "source": "ADWEEK"
+      },
+      {
+       "title": "Chris Evans and Scarlett Johansson reunite for new Monopoly Go! campaign",
+       "url": "https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/",
+       "source": "PocketGamer.biz"
+      },
+      {
+       "title": "Scarlett Johansson & Chris Evans Reunite for New Project Ahead of Avengers: Doomsday, Watch Video",
+       "url": "https://www.yahoo.com/entertainment/celebrity/articles/scarlett-johansson-chris-evans-reunite-202509813.html",
+       "source": "Yahoo"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=chris%20evans&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV9huJynGtL9yQQOvIeUirt_7lNL75GL0pq6CVa4pCxXJFOMjsHdm060eRCpw",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "paris hilton",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "Paris Hilton’s Next Act: Building Her Own Hotel Empire",
+       "url": "https://www.wsj.com/style/fashion/paris-hilton-hotel-company-human-in-kind-edf29796",
+       "source": "WSJ"
+      },
+      {
+       "title": "Paris Hilton Is Turning Her L.A. Mansion Into a Testing Ground for a Hotel Empire",
+       "url": "https://www.realtor.com/news/celebrity-real-estate/paris-hilton-turning-los-angeles-home-into-hotel/",
+       "source": "Realtor.com"
+      },
+      {
+       "title": "Paris Hilton has over $1 million worth of wellness tech in her basement",
+       "url": "https://nypost.com/2026/12/03/health/paris-hilton-has-over-1-million-worth-of-wellness-tech-in-her-basement/",
+       "source": "New York Post"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=paris%20hilton&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3JYjmlgw2O4QmGGNGAxZ-T7b7mmGaGf60pgaruQnqK9-TfF2y6Epwn5pRpHs",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "hilary duff",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "Hilary Duff’s Holiday Gift Guide Has So Many Good Ideas for the Hard-to-Shop-For People on Your List",
+       "url": "https://www.cosmopolitan.com/style-beauty/a74579536/hilary-duff-gift-guide/",
+       "source": "Cosmopolitan"
+      },
+      {
+       "title": "Hilary Duff’s ‘favorite things’ include a rose quartz crystal mask that’s ‘so soothing’",
+       "url": "https://pagesix.com/2026/12/03/style/hilary-duff-gift-guide-is-filled-with-her-favorite-things/",
+       "source": "Page Six"
+      },
+      {
+       "title": "I Went to Hilary Duff’s Gift Guide for Ideas and Left with a Wish List of My Own — Shop Dreamy Picks from $18",
+       "url": "https://people.com/hilary-duff-gift-guide-december-2026-12266242",
+       "source": "People.com"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=hilary%20duff&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWySAPrZ0T9lshSZz7PuVz9iFe8s6KBvb-mqKo8Jthqubz4osaVW3Sb7K1amE",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "snowfall",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "Pittsburgh could have a December with no measurable snow for the first time on record",
+       "url": "https://www.cbsnews.com/pittsburgh/news/pittsburgh-could-have-a-december-with-no-measurable-snow-for-the-first-time-on-record/",
+       "source": "CBS News"
+      },
+      {
+       "title": "El Niño Delays First Measurable Snowfall in US Cities",
+       "url": "https://suaragarut.id/en/el-nino-delays-us-snowfall",
+       "source": "SuaraGarut.ID"
+      },
+      {
+       "title": "4 Snowiest U.S. Cities Face Historic Snow Records as First Measurable Snow Still Hasn't Arrived",
+       "url": "https://www.mensjournal.com/news/4-snowiest-u-s-cities-face-historic-snow-records-as-first-measurable-snow-still-hasnt-arrived",
+       "source": "Men's Journal"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=snowfall&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSstkRynAr1sx_3pW6QkQkgL86IILub19rcJyj9PGJ2YllVIjRv5OTCAvJhMo",
+     "hours": 1,
+     "is_new": false,
+     "days_seen_7d": 2
+    },
+    {
+     "term": "kate winslet",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "Idris Elba Reveals Which Oscar-Winning Actress Was His Best On-Screen Kiss",
+       "url": "https://people.com/idris-elba-reveals-which-oscar-winning-actress-was-his-best-on-screen-kiss-12323629",
+       "source": "People.com"
+      },
+      {
+       "title": "Idris Elba reveals his favorite onscreen kiss: ‘I’m not saying Beyoncé’",
+       "url": "https://ew.com/idris-elba-names-oscar-winning-actress-as-favorite-onscreen-kiss-12325274",
+       "source": "Entertainment Weekly"
+      },
+      {
+       "title": "A-Lister Snubs Beyoncé While Naming Best On-Screen Kiss",
+       "url": "https://www.thedailybeast.com/obsessed/idris-elba-snubs-beyonce-while-naming-favorite-on-screen-kiss",
+       "source": "The Daily Beast"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=kate%20winslet&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYc09ARDcOQko3Os9pTOxJCbeDHjzRqEtgHTREGn3lN5mC5MwrIBvLqrplMFQ",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "black panther",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "David Jonsson And Paul Dano To Star In Psychological Horror Pic ‘I Am The River’; Jonsson To Also Produce",
+       "url": "https://deadline.com/2026/12/david-jonsson-paul-dano-i-am-the-river-1237238733/",
+       "source": "Deadline"
+      },
+      {
+       "title": "Scarlett Johansson Officially Sets Up (Very) R-Rated Adaptation of Acclaimed Military Thriller",
+       "url": "https://movieweb.com/i-am-the-river-scarlett-johansson-movie/",
+       "source": "MovieWeb"
+      },
+      {
+       "title": "New ‘Black Panther’ Actor David Jonsson Finds Next Movie Role, Will Star In New Horror Film with Paul Dano",
+       "url": "https://www.yahoo.com/entertainment/movies/articles/black-panther-actor-david-jonsson-014432714.html",
+       "source": "Yahoo"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=black%20panther&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTa2iatjfRIIzNf5uzZBNnEl7X-_8aNUjFTam3z9CCn0yCmC71JZhUlvHSE3Iw",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "salli newman",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "‘The Hunting Wives’ Dedicates Season 2 Finale Episode to Salli Newman",
+       "url": "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135",
+       "source": "People.com"
+      },
+      {
+       "title": "Netflix star dies mid-shoot as show pays devastating tribute",
+       "url": "https://www.express.co.uk/celebrity-news/2270065/netflix-hunting-wives-salli-newman-dead",
+       "source": "Daily Express"
+      },
+      {
+       "title": "Salli Newman was a vice president of Lionsgate, producer of The Hunting Wives. She died of a heart attack on December 8, 2025. \n\nRead more below.",
+       "url": "https://www.facebook.com/deadline/posts/salli-newman-was-a-vice-president-of-lionsgate-producer-of-the-hunting-wives-she/1505322734801395/",
+       "source": "Facebook"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=salli%20newman&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZdVkbtPWC0eT3dEXNuYX6nIyO_Dp7schpOtfaK-hDHHxPCcVRnW1W5PDRew",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  },
+  {
+   "geo": "DE",
+   "name": "Almanya",
+   "flag": "🇩🇪",
+   "trends": [
+    {
+     "term": "ministerpräsidentenwahl sachsen anhalt",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "Sachsen-Anhalt: CDU-Politiker kritisieren Gegenkandidatin von SPD und Grünen",
+       "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-petra-grimm-benne-gegenkandidatin-kritik-cdu",
+       "source": "DIE ZEIT"
+      },
+      {
+       "title": "Henryk M. Broder über SPD-Protest gegen AfD in Magdeburg",
+       "url": "https://www.welt.de/politik/deutschland/video6b11b17eda8687562b8504ac/henryk-m-broder-ueber-spd-protest-gegen-afd-in-magdeburg.html",
+       "source": "WELT"
+      },
+      {
+       "title": "Sachsen-Anhalt – Grüne klagen: Können zu Siegmund nicht „Nein“ sagen",
+       "url": "https://www.bild.de/politik/inland/sachsen-anhalt-gruene-klagen-koennen-zu-siegmund-nicht-nein-sagen-6b1171b85dd56e60f2c8bb29",
+       "source": "BILD"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=ministerpr%C3%A4sidentenwahl%20sachsen%20anhalt&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgt5NOO5_ubjVzp662j0MwthlqVd7FI2CDcBb7IZ6EZ0PNVGjrCa7I5slcKc0",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "zimt",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "Verbraucherschützer: Zimt teils mit Schwermetallen belastet",
+       "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b113e41da8687562b84f5db/verbraucherschuetzer-zimt-teils-mit-schwermetallen-belastet.html",
+       "source": "WELT"
+      },
+      {
+       "title": "Bundesamt warnt: Blei und Quecksilber in Zimt entdeckt",
+       "url": "https://www.bild.de/leben-wissen/mein-recht-verbraucherportal/bundesamt-warnt-blei-und-quecksilber-in-zimt-entdeckt-6b1159f35dd56e60f2c8b775",
+       "source": "BILD"
+      },
+      {
+       "title": "Gesundheit - Bundesamt: Gemahlener Zimt teils mit Schwermetallen belastet",
+       "url": "https://www.deutschlandfunk.de/bundesamt-gemahlener-zimt-teils-mit-schwermetallen-belastet-100.html",
+       "source": "Deutschlandfunk"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=zimt&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTW82e4rF-10MgjFPEoY5Tr7sKfwV1iipvue7FgHfN-mO30UYKUQGRxAPCqiAA",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "katastrophe",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "Nepal erklärt Tausende Vermisste nach Flutkatastrophe im August für tot",
+       "url": "https://www.tagesschau.de/ausland/asien/nepal-sturzflut-vermisste-fuer-tot-erklaert-100.html",
+       "source": "tagesschau.de"
+      },
+      {
+       "title": "Himalaja: Nepal erklärt drei Monate nach Sturzflut fast 4000 Vermisste für tot",
+       "url": "https://www.spiegel.de/ausland/himalaja-nepal-erklaert-drei-monate-nach-sturzflut-fast-4000-vermisste-fuer-tot-a-b36ca9a9-ba13-4183-b208-1d2c7dee35fc",
+       "source": "Spiegel"
+      },
+      {
+       "title": "Sturzflut im Himalaya: Nepal erklärt fast 4.000 Vermisste für tot",
+       "url": "https://taz.de/Sturzflut-im-Himalaya/!6235759/",
+       "source": "taz.de"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=katastrophe&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFBQ6k962FyIRlJwdX87arjBuiYbDPBOGvqrkknL1JpppIlwMPndnHE37U-3E",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "hof",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "Remembering '27 HOF candidates as prospects",
+       "url": "https://www.mlb.com/news/2027-hall-of-fame-candidates-as-prospects",
+       "source": "MLB.com"
+      },
+      {
+       "title": "A 2027 Hall of Fame Ballot of Your Own – and a Schedule of Profiles",
+       "url": "https://blogs.fangraphs.com/a-2027-hall-of-fame-ballot-of-your-own-and-a-schedule-of-profiles/",
+       "source": "FanGraphs"
+      },
+      {
+       "title": "JAWS and the 2027 Hall of Fame Ballot: Bobby Abreu",
+       "url": "https://blogs.fangraphs.com/jaws-and-the-2027-hall-of-fame-ballot-bobby-abreu/",
+       "source": "FanGraphs"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=hof&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREfp-oJwdpkHTgMRskNUh1e0oJWN_DR6OUd7AXMEktDE7pI6eNeui6iIWgsqw",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "heiligenhafen",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "Beachclub-Pläne für Heiligenhafen nehmen Form an, Jetskis auf Binnensee bleiben tabu",
+       "url": "https://www.fehmarn24.de/heiligenhafen/an-die-stadt-heiligenhafen-ist-bereits-vor-fuenf-jahren-ein-investor-herangetreten-der-im-nordoestlichen-bereich-am-binnensee-eine-location-fuer-94621679.html",
+       "source": "Fehmarnsches Tageblatt"
+      },
+      {
+       "title": "Feuerwehr im Großeinsatz: Schuppenbrand greift auf Wohnhaus in Heiligenhafen über",
+       "url": "https://www.ndr.de/nachrichten/schleswig-holstein/luebeck_herzogtum-lauenburg_ostholstein/heiligenhafen-feuer-reihenhaus,regionluebecknews-3464.html",
+       "source": "NDR.de"
+      },
+      {
+       "title": "Polizei-News Lübeck, 01.12.26: Heiligenhafen/Ostholstein Anbau eines Einfamilienhauses in Brand geraten",
+       "url": "https://www.aol.de/articles/polizei-news-l%C3%BCbeck-01-12-124302000.html",
+       "source": "AOL.de"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=heiligenhafen&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVcwnQhgodACq_LRllgkT_bPvt5gHbWEKqna3DLdpSteJMFlWoHGdiUEnHosg",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "chris columbus",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "Emma Watson Makes Rare Public Appearance to Honor Original ‘Harry Potter’ Director and Fights Back Tears: ‘I Am Who I Am as an Actor Because of You’",
+       "url": "https://variety.com/2026/film/news/emma-watson-harry-potter-director-walk-of-fame-ceremony-1236964369/",
+       "source": "Variety"
+      },
+      {
+       "title": "Licensable picture: Filmaker Chris Columbus unveils his star on the Hollywood Walk of Fame in Los Angeles",
+       "url": "https://www.reutersconnect.com/item/filmaker-chris-columbus-unveils-his-star-on-the-hollywood-walk-of-fame-in-los-angeles/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkswUEEzNjVWQQ",
+       "source": "Reuters Connect"
+      },
+      {
+       "title": "Marsha Garces Williams Praises Chris Columbus",
+       "url": "https://wisevoter.com/world/us/2026/12/04/marsha-garces-williams-praises-chris-columbus",
+       "source": "Wisevoter"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=chris%20columbus&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp2blWzIUf2VgQEQGLdw-fAlC3xS3XZU5Gu2ENjImzcZDPZ7TGbXDQX5IjTvk",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "kronach",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "Fall im Landkreis Kronach: Das ergeben die Ermittlungen gegen den Ex-Revierleiter",
+       "url": "https://www.np-coburg.de/inhalt.fall-im-landkreis-kronach-das-ergeben-die-ermittlungen-gegen-den-ex-revierleiter.c8ba200e-e815-43af-9f50-d19a75809afc.html",
+       "source": "Neue Presse Coburg"
+      },
+      {
+       "title": "B173 bei Kronach: Baustelle fertig – Schilder werden abgebaut",
+       "url": "https://www.radio-plassenburg.de/b173-bei-kronach-baustelle-fertig-schilder-werden-abgebaut-11863358/",
+       "source": "Radio Plassenburg"
+      },
+      {
+       "title": "Kurzfristige Vollsperrung am Kronacher Südkreisel",
+       "url": "https://oberfranken.radiogalaxy.de/kurzfristige-vollsperrung-am-kronacher-suedkreisel-974735/",
+       "source": "Radio Galaxy – Oberfranken"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=kronach&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQr8DBzdB6MaFuJGsRq-hT4r8a_D1CpygDXJC6ytEKyyvykjocQBrJ2O_47z1k",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "вакцинация",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "Вакцинацию от ВПЧ назвали оптимальной в возрасте от 9 до 10 лет",
+       "url": "https://nplus1.ru/news/2026/12/03/earlier-better",
+       "source": "N+1"
+      },
+      {
+       "title": "Вакцинация против ВПЧ с 9–10 лет помогла большему числу детей завершить курс",
+       "url": "https://guberniya.tv/meditsina/346830",
+       "source": "Брянская Губерния"
+      },
+      {
+       "title": "В России предложили вакцинировать мальчиков от ВПЧ",
+       "url": "https://ndn.info/novosti/594508-v-rossii-predlozhili-vakczinirovat-malchikov-ot-vpch/",
+       "source": "НДН.Инфо"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%D0%B2%D0%B0%D0%BA%D1%86%D0%B8%D0%BD%D0%B0%D1%86%D0%B8%D1%8F&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-NISxxpyUPjbx8DZ4EwEqXY6thWlzV-FPEW7m8LIYn0BHSPb7FbC-wtb1jIU",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "sülfeld",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "50.000 Euro Drogenfund bei Sülfeld: Spaziergänger entdeckt sechs Kilo Haschisch im Gebüsch",
+       "url": "https://www.kn-online.de/lokales/segeberg/50-000-euro-drogenfund-bei-suelfeld-spaziergaenger-entdeckt-sechs-kilo-haschisch-im-gebuesch-BTPMHDIWCVF2ZNMAIS3NACLTEI.html",
+       "source": "Kieler Nachrichten"
+      },
+      {
+       "title": "Über 50.000 Euro Verkaufswert: Spaziergänger findet sechs Kilo Haschisch",
+       "url": "https://www.abendblatt.de/schleswig-holstein/norderstedt/article413851724/ueber-50000-euro-verkaufswert-spaziergaenger-findet-sechs-kilo-haschisch.html",
+       "source": "Hamburger Abendblatt"
+      },
+      {
+       "title": "Schleswig-Holstein aktuell: Die wichtigsten Nachrichten im Überblick",
+       "url": "https://www.ndr.de/nachrichten/schleswig-holstein/Schleswig-Holstein-aktuell-Nachrichten-im-Ueberblick,news-1194.html",
+       "source": "NDR.de"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=s%C3%BClfeld&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcHuc5cDTlMNoRn8PFXlnVwDOmaB7bGZLa0KVssiehzCxT9DQRi2I808D8fFo",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "4. dezember",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "Sepak Takraw live in der Halle – 14:00 Uhr, 4. Dezember | Nationale Sportspiele 2026",
+       "url": "https://www.vietnam.vn/de/truc-tiep-cau-may-trong-nha-14g-ngay-4-12-dai-hoi-the-thao-toan-quoc-2026",
+       "source": "Vietnam.vn"
+      },
+      {
+       "title": "Der Sepak-Takraw-Wettbewerb in der Halle bei den Nationalen Sportspielen 2026 wird 15 Disziplinen umfassen.",
+       "url": "https://www.vietnam.vn/de/mon-cau-may-trong-nha-dai-hoi-the-thao-toan-quoc-2026-thi-dau-15-noi-dung",
+       "source": "Vietnam.vn"
+      },
+      {
+       "title": "10. Nationale Sportspiele: Sepak Takraw in der Halle startet mit großer Begeisterung.",
+       "url": "https://www.vietnam.vn/de/dai-hoi-the-thao-toan-quoc-lan-thu-x-mon-cau-may-trong-nha-khoi-dau-soi-noi",
+       "source": "Vietnam.vn"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=4.%20dezember&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI5SOb8EOZbCDNuoG8S8zzWncSlC5q8y4X3_3xmBFjOX8WJLbDZmlMsOt7iCk",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  },
+  {
+   "geo": "TR",
+   "name": "Türkiye",
+   "flag": "🇹🇷",
+   "trends": [
+    {
+     "term": "atv canlı",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "Müge Anlı’da aranan Sevda Ayhan dosyasında çelişkili açıklamalar!",
+       "url": "https://www.atv.com.tr/muge-anli-ile-tatli-sert/galeri/muge-anlida-aranan-sevda-ayhan-dosyasinda-esinin-celiskili-aciklamalar",
+       "source": "ATV"
+      },
+      {
+       "title": "2011'de başka konuştu, bugün başka! Müge Anlı'da gizli tanıktan cinayet iddiası",
+       "url": "https://www.ahaber.com.tr/galeri/magazin/muge-anlida-sevda-ayhan-sorusturmasina-iliskin-yeni-iddia",
+       "source": "A Haber"
+      },
+      {
+       "title": "Sakarya’da 15 yıllık kayıp Sevda Ayhan’ın sır dosyası! Canlı yayında kan donduran iddialar! Traktörle yaylaya götürdüler…",
+       "url": "https://www.sabah.com.tr/galeri/yasam/sakaryada-15-yillik-kayip-sevda-ayhanin-sir-dosyasi-canli-yayinda-kan-donduran-iddialar-traktorle-yaylaya-goturduler",
+       "source": "Sabah"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=atv%20canl%C4%B1&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTju3rV8W1ZMDA75FSNrGXaxd81E10LjZIsquzBGsBu79BRg1dLoFDuABTDT0M",
+     "hours": 1,
+     "is_new": false,
+     "days_seen_7d": 2
+    },
+    {
+     "term": "hatay deprem",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "Hatay'da deprem! AFAD ilk verileri duyurdu",
+       "url": "https://www.sozcu.com.tr/hatay-da-deprem-afad-ilk-verileri-paylasti-p386637",
+       "source": "Sözcü Gazetesi"
+      },
+      {
+       "title": "Son Dakika Deprem... AFAD duyurdu: Hatay'da 4 büyüklüğünde deprem!",
+       "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-deprem-afad-duyurdu-hatay-da-4-buyuklugunde-deprem-2561846",
+       "source": "Cumhuriyet"
+      },
+      {
+       "title": "Sevgi ve Farkındalık Günü etkinliği",
+       "url": "https://www.dha.com.tr/yerel-haberler/afyonkarahisar/cay/sevgi-ve-farkindalik-gunu-etkinligi-2993813",
+       "source": "DHA | Demirören Haber Ajansı"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=hatay%20deprem&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpawA8XquX33d2s4UKbYcxPu7p9LtB5WO8QAlBS7qPC7RcCjUaY0D5rJUg62A",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "denizli belediyesi",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 1,
+     "news": [],
+     "url": "https://trends.google.com/trends/explore?q=denizli%20belediyesi&geo=TR&date=now%207-d",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "dacia striker fiyat",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "Bursa’da üretilen Dacia Striker için resmi Türkiye fiyatları açıklandı",
+       "url": "https://www.log.com.tr/bursada-uretilen-dacia-striker-icin-resmi-turkiye-fiyatlari-aciklandi/",
+       "source": "Teknoloji haberleri - LOG"
+      },
+      {
+       "title": "Bursalı Dacia Striker'ın fiyatı belli oldu! Dünyada ilk kez Türkiye'de satışa sunuldu",
+       "url": "https://www.haberturk.com/ekonomi/dacia-striker-fiyati-belli-oldu-iste-yerli-dacia-striker-in-fiyati-ve-ozellikleri-3932224",
+       "source": "Habertürk"
+      },
+      {
+       "title": "Dacia Striker dünyada ilk Türkiye’de satışta İhlas Haber Ajansı",
+       "url": "https://www.iha.com.tr/istanbul-haberleri/dacia-striker-dunyada-ilk-turkiyede-satista-526113959",
+       "source": "İhlas Haber Ajansı"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=dacia%20striker%20fiyat&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbPQUgOPC5XkoBzNKy_anRou674NAHja2XpW4CXqVgb68j0o3eGT6OHpvGXys",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "lisa bonet",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "Jason Momoa Appears with His Whole Family at ‘Dune: Part Three’ World Premiere",
+       "url": "https://people.com/jason-momoa-and-family-at-dune-part-three-premiere-12322489",
+       "source": "People.com"
+      },
+      {
+       "title": "Jason Momoa Details Emotional Moment He Watched His Son Acting in ‘Dune: Part 3’",
+       "url": "https://www.siriusxm.com/blog/jason-momoa-details-emotional-moment-he-watched-his-son-acting-in-dune-part-3",
+       "source": "SiriusXM"
+      },
+      {
+       "title": "80s sitcom star, 59, makes rare red carpet appearance",
+       "url": "https://www.independent.co.uk/arts-entertainment/films/news/lisa-bonet-dune-premiere-red-carpet-b3096276.html",
+       "source": "The Independent"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=lisa%20bonet&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv8_P2SgYM06s4CQWYpm8oT21K3ymOzjyqIK5ScrvsZ3Wet8yroUJjjxlzl5Y",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "hafsanur sancaktutan",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "19 ünlü hakkında 5 yıl denetim kararı",
+       "url": "https://www.sozcu.com.tr/19-unlu-hakkinda-5-yil-denetim-karari-p386601",
+       "source": "Sözcü Gazetesi"
+      },
+      {
+       "title": "Uyuşturucu testi pozitif çıkan ünlüler hakkında karar",
+       "url": "https://www.ntv.com.tr/turkiye/galeri-uyusturucu-testi-pozitif-cikan-unluler-hakkinda-karar-1753854",
+       "source": "NTV Haber"
+      },
+      {
+       "title": "Uyuşturucu testleri pozitif çıktı, kritik karar verildi! İşte 5 yıl denetim alan 19 ünlü isim...",
+       "url": "https://www.sabah.com.tr/trend/galeri/magazin/uyusturucu-testleri-pozitif-cikti-kritik-karar-verildi-iste-5-yil-denetim-alan-19-unlu-isim",
+       "source": "Sabah"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=hafsanur%20sancaktutan&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrsAIpN-5Y6q1WGD4EBRmUq34oh-ZBcDxkaO75t5tuhQMmx9ud7tKm_5WjTCk",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "suriye deniz kuvvetleri",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "Kaza mı, saldırı mı? Suriyeli komutanlar Suudi Arabistan’da hayatını kaybetti",
+       "url": "https://www.hurriyet.com.tr/dunya/kaza-mi-saldiri-mi-suriyeli-komutanlar-suudi-arabistanda-hayatini-kaybetti-43400742",
+       "source": "Hürriyet"
+      },
+      {
+       "title": "Suriye Savunma Bakanı, Suriye Deniz Kuvvetleri Komutanı dahil 4 subayın Suudi Arabistan'da öldüğünü doğruladı",
+       "url": "https://www.trthaber.com/haber/dunya/suriye-savunma-bakani-suriye-deniz-kuvvetleri-komutani-dahil-4-subayin-suudi-arabistanda-oldugunu-dogruladi-965367.html",
+       "source": "TRT Haber"
+      },
+      {
+       "title": "MSB, Suudi Arabistan'daki kazada hayatını kaybeden Suriyeli askeri personel için başsağlığı diledi",
+       "url": "https://aa.com.tr/tr/gundem/msb-suudi-arabistandaki-kazada-hayatini-kaybeden-suriyeli-askeri-personel-icin-bassagligi-diledi/4147315",
+       "source": "Anadolu Ajansı"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=suriye%20deniz%20kuvvetleri&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPob2ufg07PTG9j5jaEHzBIgcOoPZdnzAa1jybQuUYub_2vLPVm1yyTijVLU8",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "halife hafter",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "Ankara'daki görüşmeden 5 gün sonra... Doğu Akdeniz'de dikkat çeken hamle: Hafter donanmasına Türk imzası",
+       "url": "https://www.hurriyet.com.tr/dunya/ankaradaki-gorusmeden-5-gun-sonra-dogu-akdenizde-dikkat-ceken-hamle-hafter-donanmasina-turk-imzasi-43398995",
+       "source": "Hürriyet"
+      },
+      {
+       "title": "Nijerya İçin Üretilen Türk Savaş Gemileri Hafter’e Gitti",
+       "url": "https://www.savunmasanayist.com/nijerya-icin-uretilen-turk-savas-gemileri-haftere-gitti/",
+       "source": "SavunmaSanayiST"
+      },
+      {
+       "title": "Nijerya’ya niyet, Libya’ya kısmet",
+       "url": "https://www.haberdenizde.com/denizde-gundem/nijeryaya-niyet-libyaya-kismet/",
+       "source": "Haber Denizde"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=halife%20hafter&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVuohv9RHyJM4MxjTym5OHAVGQIq0LGJHIhKuXMdrINCtu7QfVo0bkjDBpijc",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "ali ağaoğlu",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "Ali Ağaoğlu 72 yaşında altıncı kez baba oluyor: Eşi doğum için ABD'ye gitti",
+       "url": "https://www.sozcu.com.tr/ali-agaoglu-72-yasinda-altinci-kez-baba-oluyor-esi-dogum-icin-abd-ye-gitti-p386614",
+       "source": "Sözcü Gazetesi"
+      },
+      {
+       "title": "Jr. Ağa, ABD vatandaşı olacak",
+       "url": "https://www.sabah.com.tr/yazarlar/gunaydin/cankurt/2026/12/04/jr-aga-abd-vatandasi-olacak",
+       "source": "Sabah"
+      },
+      {
+       "title": "72 yaşındaki Ali Ağaoğlu 36 yaşındaki sevgilisinden bebek bekliyor",
+       "url": "https://www.nefes.com.tr/72-yasindaki-ali-agaoglu-36-yasindaki-sevgilisinden-bebek-bekliyor-168714",
+       "source": "Nefes Gazetesi"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=ali%20a%C4%9Fao%C4%9Flu&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSt215xBZQSSGqbIfl5PkkrUFziW6a6amEv4yGLL4elaCd7OiW3tpcqYFWkmps",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "robot",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "China unveils life-size humanoid combat support robot",
+       "url": "https://www.scmp.com/news/china/military/article/3376760/chinese-military-unveils-life-size-humanoid-combat-support-robot",
+       "source": "South China Morning Post"
+      },
+      {
+       "title": "China unveils humanoid robotic soldier, showcases human-machine combat integration",
+       "url": "https://www.globaltimes.cn/page/202612/1375547.shtml",
+       "source": "Global Times"
+      },
+      {
+       "title": "China’s Robot Soldiers Are Moving Beyond the Laboratory",
+       "url": "https://vocal.media/serve/chinas-robot-soldiers-are-moving-beyond-the-laboratory",
+       "source": "Vocal"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=robot&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRtMY-TZwYotk0CYc2yjTpYLS7O0ToMW1-NvHrNHVFjnR6WIjaIJVrrkJaK3E",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  },
+  {
+   "geo": "KR",
+   "name": "Güney Kore",
+   "flag": "🇰🇷",
+   "trends": [
+    {
+     "term": "하이마트",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "아이폰·갤럭시를 10원에 판다고?…10년 만에 '역대급 세일'",
+       "url": "https://www.hankyung.com/article/202612037928g",
+       "source": "한국경제"
+      },
+      {
+       "title": "롯데하이마트, 10년 만에 '모바일 대전'…400억원 물량 할인",
+       "url": "https://www.yna.co.kr/view/AKR20261203157500030",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "롯데하이마트, 10년 만에 '모바일 대전' 연다…갤럭시 S26 최대 26만원 혜택",
+       "url": "https://www.etnews.com/20261203000425",
+       "source": "전자신문"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEEZnw2Vz2w7qG7MKnuY-9dCxf7yCbKPAgMBttkZiO4O9on-zYDLbzLxUSses",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "단타",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "SK하이닉스로 '14억' 날린 뒤 깨달았다…올해 63억 번 고수의 단타 비결",
+       "url": "https://www.fnnews.com/news/202612040612074267",
+       "source": "파이낸셜뉴스"
+      },
+      {
+       "title": "\"수익 나면 '이것'부터 뺀다\"…올해만 63억 번 베테랑의 생존법",
+       "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04716646645674912",
+       "source": "마켓인"
+      },
+      {
+       "title": "올해만 60억 번 단타 고수의 타이밍…“주식 매매, 오전 '이 시간' 치고 빠져라”",
+       "url": "https://www.etnews.com/20261203000510",
+       "source": "전자신문"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EB%8B%A8%ED%83%80&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTm6NfWWeMoX_Db7bBjhRvprYmMQQoaleIWJuetc_MCT86c_o_QzTXN7UVRIzE",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "판결",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "서울버스 통상임금 기준 ‘209시간’ 인정…기사 1인당 2776만원 추가지급",
+       "url": "https://news.jtbc.co.kr/article/NB12331335",
+       "source": "JTBC"
+      },
+      {
+       "title": "법원 \"서울버스 통상임금 기준 209시간\"…주휴수당은 기각",
+       "url": "https://www.yonhapnewstv.co.kr/news/AKR20261204094907keL",
+       "source": "연합뉴스TV"
+      },
+      {
+       "title": "서울버스 통상임금 첫 판결‥버스 기사들 일부 승소",
+       "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6870968_36967.html",
+       "source": "MBC 뉴스"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%ED%8C%90%EA%B2%B0&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVa2tMllLjQxVXSCkUDrmpAIIfFJFgF-f3Q0Cwg9SMUg8ob_VNaIFB3oqqSU4",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "유수호",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "하일성과 야구 중계 콤비…유수호 전 KBS 캐스터 별세",
+       "url": "https://www.khan.co.kr/article/202612041346001",
+       "source": "경향신문"
+      },
+      {
+       "title": "'스포츠 중계의 전설' 유수호 前 KBS 캐스터 별세…향년 79세",
+       "url": "https://www.newspim.com/news/view/20261204000715",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "하일성과 야구, 오관영과 배구…유수호 前 KBS 스포츠캐스터 별세",
+       "url": "https://www.yna.co.kr/view/AKR20261204023800505",
+       "source": "연합뉴스"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%9C%A0%EC%88%98%ED%98%B8&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDcjBQVKLOGdEj5vAEQVMNNuFUMc5Ofj2cgQU83PwoL0564HJe-hjYRG-rh-s",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "번개",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "최대 120㎜...주말 전국에 겨울비 쏟아진다",
+       "url": "https://www.chosun.com/national/transport-environment/2026/12/04/UVNP2DQSARGG3IH73RQGX6RAAU/",
+       "source": "조선일보"
+      },
+      {
+       "title": "주말부터 사흘간 전국에 많은 비",
+       "url": "https://www.ytn.co.kr/_ln/0108_202612041149150087",
+       "source": "YTN"
+      },
+      {
+       "title": "주말 전국에 돌풍·번개 동반한 강한 비…평년 3배 쏟아질 듯",
+       "url": "https://www.donga.com/news/Society/article/all/20261204/135142489/1",
+       "source": "동아일보"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EB%B2%88%EA%B0%9C&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1HQkue-vNi3wIMPirbmf3dlJ-LxdaHhSrmveVNOb0dxLNuSDDebXasqg8sCc",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "반품",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "반품 택배 속 ’가출 냥이’…965km 여정의 결말은",
+       "url": "https://www.yonhapnewstv.co.kr/news/AKR20261203114051jF2",
+       "source": "연합뉴스TV"
+      },
+      {
+       "title": "반품 택배상자에 숨은 반려묘…900여㎞ 떠돌다가 무사 귀가",
+       "url": "https://www.donga.com/news/Inter/article/all/20261204/135143240/2",
+       "source": "동아일보"
+      },
+      {
+       "title": "주인도 모르게 반품 택배 상자타고 960km 이동한 고양이 [잇슈 SNS]",
+       "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729917",
+       "source": "KBS 뉴스"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EB%B0%98%ED%92%88&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR827OfK1bjX8Su3OicZYnigELVzbkS2WFOlXyaoi0T7TJf6bABnTI-YDC1gE4",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "lg전자",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "[단독]LG전자, TV사업 재편…中업체에 중저가 모델 넘긴다",
+       "url": "https://www.mt.co.kr/industry/2026/12/03/2026120313490312921",
+       "source": "머니투데이"
+      },
+      {
+       "title": "[초점] LG전자 최고위 “TV 사업 매각·일부 양도 검토한 적도 없어”…확인 빠진 ‘中 양도설’ 일축",
+       "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=201610",
+       "source": "알파경제"
+      },
+      {
+       "title": "[THE COMPASS] 특허 출원으로 본 LG전자 TV사업 매각설",
+       "url": "https://www.fntimes.com/html/view.php?ud=202612031709219566a837df6494_18",
+       "source": "한국금융신문"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=lg%EC%A0%84%EC%9E%90&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8Q77ySoL7CA1hyHe-s-ZBYoUa5DSrTJGM59J5FDEVwNLQOe0_YY9b2z6CKHw",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "인도네시아 대통령",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "인니 대통령 \"지난달 2000억 달러 희토류 발견\"",
+       "url": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120323094727888c1ed9d56c_1",
+       "source": "글로벌이코노믹"
+      },
+      {
+       "title": "인니 위기설 일축 프라보워 대통령 \"광물·금융으로 도약\"",
+       "url": "https://www.fnnews.com/news/202612041223506363",
+       "source": "파이낸셜뉴스"
+      },
+      {
+       "title": "인니 대통령 \"2000억 달러 규모 희토류 발견\"…中 중심 공급망에 변수 부상",
+       "url": "https://www.theguru.co.kr/news/article.html?no=110625",
+       "source": "더구루"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%9D%B8%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84%20%EB%8C%80%ED%86%B5%EB%A0%B9&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTpmw09dMwXeigJHA9qZMKQeJ0wmeVM9JWjOk96QzFNNsa0DIs4ir3cbtZQX8",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "kma",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "Iowa gas price freefall continues",
+       "url": "https://www.kmaland.com/news/iowa-gas-price-freefall-continues/article_fbfb4d35-d002-4dee-9ce4-514f1ebd8eed.html",
+       "source": "KMAland.com"
+      },
+      {
+       "title": "WEEKLY FUEL REPORT",
+       "url": "https://kboeradio.com/weekly-fuel-report-88/",
+       "source": "KBOE Radio"
+      },
+      {
+       "title": "Gas prices averaged $3.12 in Iowa the week of Dec. 2",
+       "url": "https://siouxcityjournal.com/news/local/business/article_a2063a65-8e55-4346-aa86-209638a0b066.html",
+       "source": "Sioux City Journal"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=kma&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvCOA02SACSDuhWzXCdiBuX4U0FY782Kn56VN7Ww-87JXkrtzHP-9zaCPm3bQ",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "오픈ai 매출",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "오픈AI, 연환산 매출 목표치 20% 밑돌아…IPO 앞두고 '빨간불'",
+       "url": "https://www.newsis.com/view/NISX20261204_0003895931",
+       "source": "뉴시스"
+      },
+      {
+       "title": "오픈AI, 매출둔화·적자확대 '재무 빨간불'…내년 IPO도 차질",
+       "url": "https://www.mt.co.kr/world/2026/12/04/2026120415034645410",
+       "source": "머니투데이"
+      },
+      {
+       "title": "WSJ \"오픈AI 매출 두 달째 제자리…4분기 내부 목표 20% 미달\"",
+       "url": "https://www.hankyung.com/article/202612049983i",
+       "source": "한국경제"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%98%A4%ED%94%88ai%20%EB%A7%A4%EC%B6%9C&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAGK0ZVIF0DwG252wpJujllYFNIPLiiKfS9H2RI_ziPuyr7CIp_dx55JWPO6k",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  },
+  {
+   "geo": "CN",
+   "name": "Çin (Baidu)",
+   "flag": "🇨🇳",
+   "trends": [
+    {
+     "term": "官方回应卖个人闲置品要交税",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 1,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94%E5%8D%96%E4%B8%AA%E4%BA%BA%E9%97%B2%E7%BD%AE%E5%93%81%E8%A6%81%E4%BA%A4%E7%A8%8E&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "微信明确：禁止账号多开",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 2,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%BE%AE%E4%BF%A1%E6%98%8E%E7%A1%AE%EF%BC%9A%E7%A6%81%E6%AD%A2%E8%B4%A6%E5%8F%B7%E5%A4%9A%E5%BC%80&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "中国的三张“身份牌”亮了",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 3,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B8%89%E5%BC%A0%E2%80%9C%E8%BA%AB%E4%BB%BD%E7%89%8C%E2%80%9D%E4%BA%AE%E4%BA%86&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "许家印案 进入候选名单",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 4,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E8%AE%B8%E5%AE%B6%E5%8D%B0%E6%A1%88+%E8%BF%9B%E5%85%A5%E5%80%99%E9%80%89%E5%90%8D%E5%8D%95&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "明年 我们会没有电影看吗",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 5,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E6%98%8E%E5%B9%B4+%E6%88%91%E4%BB%AC%E4%BC%9A%E6%B2%A1%E6%9C%89%E7%94%B5%E5%BD%B1%E7%9C%8B%E5%90%97&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "特朗普：中国4年建11座 美国40年1座",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": "热",
+     "best_rank": 6,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%AD%E5%9B%BD4%E5%B9%B4%E5%BB%BA11%E5%BA%A7+%E7%BE%8E%E5%9B%BD40%E5%B9%B41%E5%BA%A7&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "张恒被押1023天无罪后申请国赔",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 7,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%BC%A0%E6%81%92%E8%A2%AB%E6%8A%BC1023%E5%A4%A9%E6%97%A0%E7%BD%AA%E5%90%8E%E7%94%B3%E8%AF%B7%E5%9B%BD%E8%B5%94&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "诗人江一苇因病逝世 终年45岁",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 8,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E8%AF%97%E4%BA%BA%E6%B1%9F%E4%B8%80%E8%8B%87%E5%9B%A0%E7%97%85%E9%80%9D%E4%B8%96+%E7%BB%88%E5%B9%B445%E5%B2%81&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "A股收评：创业板指跌4.48%",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": "新",
+     "best_rank": 9,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=A%E8%82%A1%E6%94%B6%E8%AF%84%EF%BC%9A%E5%88%9B%E4%B8%9A%E6%9D%BF%E6%8C%87%E8%B7%8C4.48%25&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "“敌人看到它得多绝望啊”",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 10,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%95%8C%E4%BA%BA%E7%9C%8B%E5%88%B0%E5%AE%83%E5%BE%97%E5%A4%9A%E7%BB%9D%E6%9C%9B%E5%95%8A%E2%80%9D&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "开水烫一下餐具能杀菌？谣言",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": "辟谣",
+     "best_rank": 11,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%BC%80%E6%B0%B4%E7%83%AB%E4%B8%80%E4%B8%8B%E9%A4%90%E5%85%B7%E8%83%BD%E6%9D%80%E8%8F%8C%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "不停服了！旅行青蛙将继续“旅行”",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": "新",
+     "best_rank": 12,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E4%B8%8D%E5%81%9C%E6%9C%8D%E4%BA%86%EF%BC%81%E6%97%85%E8%A1%8C%E9%9D%92%E8%9B%99%E5%B0%86%E7%BB%A7%E7%BB%AD%E2%80%9C%E6%97%85%E8%A1%8C%E2%80%9D&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "马斯克要烧毁1000颗卫星",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": "新",
+     "best_rank": 13,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%E8%A6%81%E7%83%A7%E6%AF%811000%E9%A2%97%E5%8D%AB%E6%98%9F&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "株洲征集文旅口号 虽远必株",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": "新",
+     "best_rank": 14,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E6%A0%AA%E6%B4%B2%E5%BE%81%E9%9B%86%E6%96%87%E6%97%85%E5%8F%A3%E5%8F%B7+%E8%99%BD%E8%BF%9C%E5%BF%85%E6%A0%AA&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "现场感受歼-35A战机的轰鸣",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 15,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E7%8E%B0%E5%9C%BA%E6%84%9F%E5%8F%97%E6%AD%BC-35A%E6%88%98%E6%9C%BA%E7%9A%84%E8%BD%B0%E9%B8%A3&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "中国中小学幼儿园教师1577万人",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": "新",
+     "best_rank": 16,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E6%95%99%E5%B8%881577%E4%B8%87%E4%BA%BA&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "美议员说“阿里阿巴”黄仁勋一脸问号",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 17,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E7%BE%8E%E8%AE%AE%E5%91%98%E8%AF%B4%E2%80%9C%E9%98%BF%E9%87%8C%E9%98%BF%E5%B7%B4%E2%80%9D%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%80%E8%84%B8%E9%97%AE%E5%8F%B7&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "蔡天凤案宣判！前夫家3人判终身监禁",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 18,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E5%AE%A3%E5%88%A4%EF%BC%81%E5%89%8D%E5%A4%AB%E5%AE%B63%E4%BA%BA%E5%88%A4%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "男子对AI扬言“炸掉你总部”被AI举报",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 19,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E5%AF%B9AI%E6%89%AC%E8%A8%80%E2%80%9C%E7%82%B8%E6%8E%89%E4%BD%A0%E6%80%BB%E9%83%A8%E2%80%9D%E8%A2%ABAI%E4%B8%BE%E6%8A%A5&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "AI引爆“千年虫2.0”",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 20,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=AI%E5%BC%95%E7%88%86%E2%80%9C%E5%8D%83%E5%B9%B4%E8%99%AB2.0%E2%80%9D&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "全国中小学幼儿园在校生2.2亿人",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 21,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%85%A8%E5%9B%BD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%9C%A8%E6%A0%A1%E7%94%9F2.2%E4%BA%BF%E4%BA%BA&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "币圈“量子末日”有多危险",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 22,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%B8%81%E5%9C%88%E2%80%9C%E9%87%8F%E5%AD%90%E6%9C%AB%E6%97%A5%E2%80%9D%E6%9C%89%E5%A4%9A%E5%8D%B1%E9%99%A9&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "燃油车少卖300万辆 消费者都去哪了",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 23,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E7%87%83%E6%B2%B9%E8%BD%A6%E5%B0%91%E5%8D%96300%E4%B8%87%E8%BE%86+%E6%B6%88%E8%B4%B9%E8%80%85%E9%83%BD%E5%8E%BB%E5%93%AA%E4%BA%86&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "对黄仁勋的修理 拉开序幕了",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": "热",
+     "best_rank": 24,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%AF%B9%E9%BB%84%E4%BB%81%E5%8B%8B%E7%9A%84%E4%BF%AE%E7%90%86+%E6%8B%89%E5%BC%80%E5%BA%8F%E5%B9%95%E4%BA%86&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "演员刘诗诗在《人民日报》发文",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 25,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E6%BC%94%E5%91%98%E5%88%98%E8%AF%97%E8%AF%97%E5%9C%A8%E3%80%8A%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E3%80%8B%E5%8F%91%E6%96%87&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "男子凌晨赤裸上身躺在小区后离世",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 26,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E5%87%8C%E6%99%A8%E8%B5%A4%E8%A3%B8%E4%B8%8A%E8%BA%AB%E8%BA%BA%E5%9C%A8%E5%B0%8F%E5%8C%BA%E5%90%8E%E7%A6%BB%E4%B8%96&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "天气稳不住了！暴雨暴雪雷暴大风来袭",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 27,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%A4%A9%E6%B0%94%E7%A8%B3%E4%B8%8D%E4%BD%8F%E4%BA%86%EF%BC%81%E6%9A%B4%E9%9B%A8%E6%9A%B4%E9%9B%AA%E9%9B%B7%E6%9A%B4%E5%A4%A7%E9%A3%8E%E6%9D%A5%E8%A2%AD&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "物业费不能单方面涨价！最高法明确",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 28,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E7%89%A9%E4%B8%9A%E8%B4%B9%E4%B8%8D%E8%83%BD%E5%8D%95%E6%96%B9%E9%9D%A2%E6%B6%A8%E4%BB%B7%EF%BC%81%E6%9C%80%E9%AB%98%E6%B3%95%E6%98%8E%E7%A1%AE&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "Viper离队发言让人绷不住",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": "热贴",
+     "best_rank": 29,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=Viper%E7%A6%BB%E9%98%9F%E5%8F%91%E8%A8%80%E8%AE%A9%E4%BA%BA%E7%BB%B7%E4%B8%8D%E4%BD%8F&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "宾利新车型灵感来自马路地砖",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-04T07:53:46+00:00",
+     "last_seen": "2026-12-04T07:53:46+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 30,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%AE%BE%E5%88%A9%E6%96%B0%E8%BD%A6%E5%9E%8B%E7%81%B5%E6%84%9F%E6%9D%A5%E8%87%AA%E9%A9%AC%E8%B7%AF%E5%9C%B0%E7%A0%96&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  }
+ ],
+ "ai": null,
+ "ai_error": "Claude API hatası 401: invalid x-api-key"
+}
