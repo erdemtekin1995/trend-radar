@@ -1,0 +1,4333 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-25T05:31+08:00",
+ "snapshots": 3,
+ "countries": [
+  {
+   "geo": "US",
+   "name": "ABD",
+   "flag": "🇺🇸",
+   "trends": [
+    {
+     "term": "liberty vs new mexico",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "New Mexico, Liberty will play at facility smaller than (nearly) every college football stadium",
+       "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/23/frisco-bowl-location-new-mexico-liberty-football-ford-center-at-the-star/93353585007/",
+       "source": "USA Today"
+      },
+      {
+       "title": "How to watch Liberty vs. New Mexico: Live stream Frisco Bowl, TV channel",
+       "url": "https://sports.yahoo.com/college-football/articles/watch-liberty-vs-mexico-live-010000544.html",
+       "source": "Yahoo Sports"
+      },
+      {
+       "title": "Liberty vs. New Mexico Prediction, Odds and Key Players for College Football Frisco Bowl",
+       "url": "https://www.si.com/betting/liberty-vs-new-mexico-prediction-odds-and-key-players-for-college-football-frisco-bowl-2026",
+       "source": "Sports Illustrated"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=liberty%20vs%20new%20mexico&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSDKPtKNs70tATYdRXj_0OL50aS5zKBci0fEnZkIHFmXhwG9t7a4Z5sXXUSjQ",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "pacers vs suns",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "Indiana Pacers vs Phoenix Suns Prediction, Picks & Odds | NBA Wednesday",
+       "url": "https://www.sportsgambler.com/betting-tips/basketball/indiana-pacers-vs-phoenix-suns-prediction-odds-6019989/",
+       "source": "Sportsgambler"
+      },
+      {
+       "title": "Pacers get (mostly) good news on the injury report ahead of Suns",
+       "url": "https://sports.yahoo.com/nba/articles/pacers-mostly-good-news-injury-010103785.html",
+       "source": "Yahoo Sports"
+      },
+      {
+       "title": "Dillon Brooks (knee) considered week-to-week",
+       "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/dillon-brooks-knee-considered-week-to-week",
+       "source": "NBC Sports"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=pacers%20vs%20suns&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOICuZ34AT_t30YOXeIgnfz1Q6pnZdK95iFuk4QecTQOn-uKLOIGKIHHQ8TxU",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "bowl games",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "The Independence Bowl was a beautiful disaster that proved we simply can not quit bowl season",
+       "url": "https://www.foxnews.com/outkick-sports/independence-bowl-beautiful-disaster-proved-simply-cannot-quit-bowl-season",
+       "source": "Fox News"
+      },
+      {
+       "title": "ESPN Faces Backlash Following College Football Bowl Game Incident",
+       "url": "https://sports.yahoo.com/college-football/articles/espn-faces-backlash-following-college-131524268.html",
+       "source": "Yahoo Sports"
+      },
+      {
+       "title": "Intense Fireworks Smoke Covers Independence Bowl Field on Video After Epic Display",
+       "url": "https://bleacherreport.com/articles/25548454-intense-fireworks-smoke-covers-independence-bowl-field-video-after-epic-display",
+       "source": "Bleacher Report"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=bowl%20games&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDEF-45khsA14FGFD-PBY6nqnKDxVcREA1tcHTE5BSY5x0TQfGqZKm4QCsiU0",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "cooper rush",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "Steelers make multiple roster moves",
+       "url": "https://www.steelers.com/news/steelers-make-multiple-roster-moves-x6112",
+       "source": "Steelers.com"
+      },
+      {
+       "title": "Bucky (ankle/personal) not practicing on Wednesday",
+       "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/bucky-ankle-personal-not-practicing-on-wednesday",
+       "source": "NBC Sports"
+      },
+      {
+       "title": "Steelers sign QB Cooper Rush",
+       "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-roster/180006/steelers-sign-qb-cooper-rush-mason-rudolph-practice-squad-news-rj-maryland",
+       "source": "Behind the Steel Curtain"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=cooper%20rush&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW08J6ld-A2Rly77kpiv0aVPHH4dTLq6XZ42gzLicDqsMbErBQ7y8VMlIYqyY",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "georgetown vs uconn",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "3 keys to the game: UConn men's basketball team vs. Georgetown",
+       "url": "https://www.ctinsider.com/sports/uconn-mens-basketball/article/georgetown-vs-uconn-3-keys-to-the-game-big-east-22594338.php",
+       "source": "CT Insider"
+      },
+      {
+       "title": "Georgetown vs UConn Predictions, Start Time, Odds: NCAAB Picks for Wednesday",
+       "url": "https://www.actionnetwork.com/ncaab/georgetown-hoyas-vs-uconn-huskies-prediction-pick-odds-college-basketball-wednesday-december-23",
+       "source": "Action Network"
+      },
+      {
+       "title": "GAME THREAD: Georgetown at No. 21 Connecticut",
+       "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-georgetown-no-21-165830050.html",
+       "source": "Yahoo Sports"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=georgetown%20vs%20uconn&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpfqUMvaSjxCmJYNdcId0OovesrFI7rlF88xex3cUkQHBK8Ii0PD_OXVMlPE8",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "macaulay culkin",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "Macaulay Culkin ‘Had to’ Memorize His ‘SNL’ Lines as a Kid Rather Than Use Cue Cards ‘Because of My Father’",
+       "url": "https://people.com/macaulay-culkin-hosted-snl-at-age-11-without-cue-cards-12410445",
+       "source": "People.com"
+      },
+      {
+       "title": "Macaulay Culkin reveals why he hosted ‘Saturday Night Live’ at 11 without cue cards",
+       "url": "https://ew.com/macaulay-culkin-recalls-hosting-snl-at-11-without-cue-cards-12411401",
+       "source": "Entertainment Weekly"
+      },
+      {
+       "title": "Macaulay Culkin says his father made him memorize every ‘SNL’ line at 11",
+       "url": "https://digg.com/entertainment/a6u7bx3q",
+       "source": "Digg"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=macaulay%20culkin&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTa4Gdh7lIbTm2rbjiyR_7bj-jcvOb7dgOGRX2lxoHNZOpOfGciOFHTMsv2b6c",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "russo brothers avengers doomsday interview",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut",
+       "url": "https://www.cbr.com/russo-brothers-officially-address-possible-avengers-doomsday-directors-cut/",
+       "source": "Comic Book Resources"
+      },
+      {
+       "title": "Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’",
+       "url": "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/",
+       "source": "Variety"
+      },
+      {
+       "title": "No, ‘Avengers: Doomsday’ Didn’t Cut Any Crucial Scenes",
+       "url": "https://gizmodo.com/no-avengers-doomsday-didnt-cut-any-crucial-scenes-2000856292",
+       "source": "Gizmodo"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=russo%20brothers%20avengers%20doomsday%20interview&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTICxysPcTif_-Ku_9HBhczXr7575GxFFRkywa9XP43KQ-5i0yIdOjQnyz7rG4",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "seton hall basketball",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "Rick Pitino says Big East coaches ‘make a mistake on Seton Hall every year’",
+       "url": "https://www.nj.com/setonhall/2026/12/rick-pitino-says-big-east-coaches-make-a-mistake-on-seton-hall-every-year.html",
+       "source": "NJ.com"
+      },
+      {
+       "title": "St. John's vs. Seton Hall Prediction, Picks & Odds [12/23/2026]",
+       "url": "https://www.dimers.com/cbb/predictions/2026_53_hall_sju",
+       "source": "Dimers"
+      },
+      {
+       "title": "Ian Jackson out for St. John’s crucial Seton Hall showdown in injury blow",
+       "url": "https://nypost.com/2026/12/23/sports/ian-jackson-out-for-st-johns-crucial-seton-hall-showdown-in-injury-blow/",
+       "source": "New York Post"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=seton%20hall%20basketball&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTswoA4tsW2tIxMU9BSylbjl3dj1gdbGsk0GaKIKYJGMT0YplVhiQ-a535jjnk",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "white",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "What we know about the sale of Red Cross headquarters to the Trump library foundation",
+       "url": "https://www.bbc.com/news/articles/c50mm0gknjn0o",
+       "source": "BBC"
+      },
+      {
+       "title": "House Democrat: Trump ‘got caught’ on Red Cross headquarters deal",
+       "url": "https://thehill.com/homenews/house/6298864-house-democrat-jared-moskowitz-donald-trump-red-cross-headquarters-sale/",
+       "source": "The Hill"
+      },
+      {
+       "title": "Incoming Democratic committee chairs call for investigation into Trump's Red Cross building deal",
+       "url": "https://abcnews.com/Politics/incoming-democratic-committee-chairs-call-investigation-trumps-red/story?id=139153602",
+       "source": "ABC News - Breaking News, Latest News and Videos"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=white&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsnxaJEIVU4ZKHOW3Wu_B6MStsE11ALrYofVCcGen5jQsf7eLTPjgPzMsWtrA",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "olympiacos f.c. vs aek athens f.c. standings",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "Olympiakos vs AEK Athens: Greek Super League stats & head-to-head",
+       "url": "https://www.bbc.com/sport/football/live/c9e858gne77gt",
+       "source": "BBC"
+      },
+      {
+       "title": "Olympiacos Gets Major Injury Boost Ahead of Crucial AEK Derby",
+       "url": "https://sports.yahoo.com/soccer/articles/olympiacos-gets-major-injury-boost-120030687.html",
+       "source": "Yahoo Sports"
+      },
+      {
+       "title": "Olympiakos Piraeus: matches, results and players",
+       "url": "https://www.tufutbolero.com/en/team/olympiakos-piraeus",
+       "source": "Tu Futbolero"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=olympiacos%20f.c.%20vs%20aek%20athens%20f.c.%20standings&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "faizon brandon",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "Tennessee WR Travis Smith Jr. plans to enter transfer portal",
+       "url": "https://247sports.com/college/tennessee/article/travis-smith-jr-tennessee-vols-wr-plans-to-enter-transfer-portal-294789438/",
+       "source": "247Sports"
+      },
+      {
+       "title": "Tennessee linebacker Jordan Burns plans to enter the NCAA transfer portal",
+       "url": "https://sports.yahoo.com/college-football/articles/tennessee-linebacker-jordan-burns-plans-200926555.html",
+       "source": "Yahoo Sports"
+      },
+      {
+       "title": "Daevin Hobbs addresses transfer decision: 'Truly gave my all for Tennessee'",
+       "url": "https://www.on3.com/teams/tennessee-volunteers/news/tennessee-vols-football-transfer-portal-daevin-hobbs-statement/",
+       "source": "On3"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=faizon%20brandon&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWkhjF-ln9lAbQE2Qqhakgzyq97uVFRsGX0X8smWBG0vadNV4Qy7Nbq4oju_Q",
+     "hours": 1,
+     "is_new": false,
+     "days_seen_7d": 2
+    },
+    {
+     "term": "top 5 news",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "Top 5 feel-good stories that brought Kansas City together in 2026",
+       "url": "https://www.kshb.com/news/local-news/top-5-feel-good-stories-that-brought-kansas-city-together-in-2026",
+       "source": "KSHB 41 Kansas City"
+      },
+      {
+       "title": "Top 5 Multifamily Transactions in Chicago",
+       "url": "https://www.multihousingnews.com/top-5-multifamily-transactions-in-chicago/",
+       "source": "Multifamily Housing News"
+      },
+      {
+       "title": "The 7 Storylines That Shaped Chicago Real Estate In 2026",
+       "url": "https://www.bisnow.com/news/chicago/commercial-real-estate/chicago-top-stories-of-2026",
+       "source": "Bisnow"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=top%205%20news&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdrvaDnWPH4RvjmxXwKZOhz31IebNVv2KTy3EtzkfWP3WqHaHg_6OHUzpA-o8",
+     "hours": 1,
+     "is_new": false,
+     "days_seen_7d": 2
+    },
+    {
+     "term": "joe brady",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "Joe Brady explains why the Bills are not practicing fully this week",
+       "url": "https://sports.yahoo.com/general/videos/joe-brady-explains-why-bills-234815705.html",
+       "source": "Yahoo Sports"
+      },
+      {
+       "title": "‘Are You Trying To Win a Super Bowl or Not?’ — 2-Time Super Bowl Champ Shuts Down Noise Around Bills’ Josh Allen vs. James Cook Call",
+       "url": "https://sports.yahoo.com/nfl/articles/trying-win-super-bowl-not-003030426.html",
+       "source": "Yahoo Sports"
+      },
+      {
+       "title": "James Cook shuts down questions about Bills controversy in a hurry",
+       "url": "https://www.syracuse.com/buffalo-bills/2026/12/buffalo-bills-james-cook-addresses-frustration-rumors-involving-josh-allen-and-joe-brady.html",
+       "source": "Syracuse.com"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=joe%20brady&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzqRNwkrX-LDEfmZ8UD2xGEpSf5Z8IJn3c8v4NF-avvdTHEFTsma67Ttz0TlE",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "bing crosby",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "We can thank Bing Crosby for recording Game 7 of the 1960 World Series",
+       "url": "https://www.mlb.com/news/bing-crosby-1960-world-series-game-7",
+       "source": "MLB.com"
+      },
+      {
+       "title": "How Bing Crosby saved the broadcast of the Yankees’ 1960 World Series loss",
+       "url": "https://www.fingerlakes1.com/2026/12/23/how-bing-crosby-saved-the-broadcast-of-the-yankees-1960-world-series-loss/",
+       "source": "Fingerlakes1.com"
+      },
+      {
+       "title": "Bing Crosby Preserved the 1960 World Series Game 7 Broadcast",
+       "url": "https://cwibc.co.id/en/bing-crosby-preserved-world-series-broadcast",
+       "source": "cwibc.co.id"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=bing%20crosby&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHOkLnBEsJJZ3Y9W8XPTr8_57z6A4ZSipHkAfJJmEtpqOHyPpiPzVoGlF8C3c",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "bears injury report",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
+       "url": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
+       "source": "ESPN"
+      },
+      {
+       "title": "Chicago Bears safety Dillon Thieneman practices and could play on Christmas against Green Bay Packers",
+       "url": "https://www.chicagotribune.com/2026/12/23/chicago-bears-dillon-thieneman-concussion/",
+       "source": "Chicago Tribune"
+      },
+      {
+       "title": "Packers-Bears Tuesday Injury Report: Player Who Killed Packers in Playoffs Returns",
+       "url": "https://www.si.com/nfl/packers/onsi/packers-bears-tuesday-injury-report-player-who-killed-packers-in-playoffs-returns",
+       "source": "Sports Illustrated"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=bears%20injury%20report&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIn7dSLB0HaB19JEXj0V7czmr2ypKIIy73MgMXIxdWJswarfuwE-_W2Pp0JTE",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "joel huiqui",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "Calendario de Cruz Azul Femenil: los partidos más importantes de La Máquina rumbo al Clausura 2027",
+       "url": "https://www.infobae.com/mexico/deportes/2026/12/23/calendario-de-cruz-azul-femenil-los-partidos-mas-importantes-de-la-maquina-rumbo-al-clausura-2027/",
+       "source": "Infobae"
+      },
+      {
+       "title": "Cruz Azul va por el tricampeonato y cinco títulos más en 2027: ¿cuáles son sus objetivos?",
+       "url": "https://www.soyfutbol.com/noticias/cruz-azul-va-por-el-tricampeonato-y-cinco-titulos-mas-en-2027-cuales-son-sus-objetivos-20261223-0001.html",
+       "source": "Soy Futbol"
+      },
+      {
+       "title": "¡Con eco en la eternidad! Los títulos que buscará Cruz Azul en el 2027 para ampliar su palmarés",
+       "url": "https://www.record.com.mx/historia/con-eco-en-la-eternidad-los-titulos-que-buscara-cruz-azul-en-el-2027-para-ampliar-su-palmares-2026122218121821337",
+       "source": "Récord"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=joel%20huiqui&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFX2a6n3Qe0yQkEVjR8PKlTMPwdfkvtrTSdghg0dIzHNRS92fw966joY7nFjk",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "consumers energy",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "Heavy lake-effect, strong winds: what to expect",
+       "url": "https://www.woodtv.com/weather/severe-thunderstorms-on-wednesday-followed-by-christmas-eve-snow/",
+       "source": "WOODTV.com"
+      },
+      {
+       "title": "Winter Storm Warning issued for parts of Michigan: ‘Significant travel impacts are expected’",
+       "url": "https://www.mlive.com/weather/2026/12/winter-storm-warning-issued-for-parts-of-michigan-significant-travel-impacts-are-expected.html",
+       "source": "MLive.com"
+      },
+      {
+       "title": "FIRST ALERT WEATHER DAYS as snow impacts holiday travel west",
+       "url": "https://www.uppermichiganssource.com/2026/12/23/first-alert-weather-days-snow-impacts-holiday-travel-west/",
+       "source": "Upper Michigan's Source"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=consumers%20energy&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0hbOqytkaJRg5Ng9A6g3LVzfzVUoM0LM_0P01z_nzfSzFt0Lw1Xo92PZuuuw",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "perth wildcats",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "Match preview: Sixers preparing for Christmas Eve cracker against Wildcats",
+       "url": "https://www.adelaide36ers.com/news/match-preview-sixers-preparing-for-christmas-eve-cracker-against-wildcats",
+       "source": "Adelaide 36ers"
+      },
+      {
+       "title": "Wildcats prepare to set the tone early and attack the boards",
+       "url": "https://www.wildcats.com.au/news/wildcats-look-to-set-the-tone-early-and-control-the-boards",
+       "source": "Perth Wildcats"
+      },
+      {
+       "title": "Adelaide 36ers vs. Perth Wildcats",
+       "url": "https://decrypt.co/predict/adelaide-36ers-vs-perth-wildcats--pxs2r",
+       "source": "Decrypt"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=perth%20wildcats&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTusHnnJeNbpumv0yHO72CYByJSj9mNz_AC69DMukVMnMGMIeM4IHrIXbLG6Ro",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "friday",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "NFL Christmas week games: Ranking the 4 weekday games by what's on the line",
+       "url": "https://sports.yahoo.com/nfl/article/nfl-christmas-week-games-ranking-the-4-weekday-games-by-whats-on-the-line-074236128.html",
+       "source": "Yahoo Sports"
+      },
+      {
+       "title": "NFL Christmas slate: Two must-know storylines for each holiday game",
+       "url": "https://www.nfl.com/news/nfl-christmas-slate-two-must-know-storylines-for-each-holiday-game",
+       "source": "NFL.com"
+      },
+      {
+       "title": "NFL Expansion of Christmas Eve Schedule Eyed by NFL EVP",
+       "url": "https://bleacherreport.com/articles/25548449-nfl-expansion-christmas-eve-schedule-eyed-nfl-evp",
+       "source": "Bleacher Report"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=friday&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRotkwoeOR26CXMA4AUU08jawRuiFodfbqcVIW4KSIGKf5cRqeNRPI5x-Z1ano",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "news leak",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "Evacuations, shelter-in-place near First Hill Hospital after subcontractor strikes gas line",
+       "url": "https://www.kiro7.com/news/local/seattle-fire-evacuates-buildings-after-natural-gas-leak-near-first-hill-hospital/5KV7PVP2IZGGJAY5STTIMGRJLY/",
+       "source": "KIRO 7 News Seattle"
+      },
+      {
+       "title": "Firefighters evacuate buildings for reported gas leak in Seattle's First Hill area",
+       "url": "https://komonews.com/news/local/firefighters-evacuate-buildings-for-reported-gas-leak-in-seattles-first-hill-area",
+       "source": "KOMO"
+      },
+      {
+       "title": "Seattle Fire evacuates buildings after natural gas leak near First Hill hospital",
+       "url": "https://www.yahoo.com/news/weather-news/articles/seattle-fire-evacuates-buildings-natural-181432115.html",
+       "source": "Yahoo"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=news%20leak&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm74hCFJJrjOO3MHISxGJ74fk6XFu4ocZZ6zP3KxuHvtu2OjvmJVDBKdhZ43c",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "remodeling",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "Remodeling Expert Ben Murphy Outlines How Design & Construction Shape the Remodeling Timeline",
+       "url": "https://finance.yahoo.com/real-estate/articles/remodeling-expert-ben-murphy-outlines-220400191.html",
+       "source": "Yahoo Finance"
+      },
+      {
+       "title": "Ben Murphy Explains Key Factors Behind Remodeling Timelines",
+       "url": "https://cwibc.co.id/en/home-remodeling-timeline-factors",
+       "source": "cwibc.co.id"
+      },
+      {
+       "title": "Ben Murphy Explains Key Factors That Shape Remodeling Timelines",
+       "url": "https://peradaban.id/en/ben-murphy-remodeling-timeline",
+       "source": "Peradaban.id"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=remodeling&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQflCGPYmMuk1mdnjyTRSP1Gc1LZQDre-k5TQBJCNm5Hxg4oJm1cu61QwM5eM",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "isabel may",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "Isabel May on Her Hollywood Rise, Finding a Mentor in Jennifer Lopez and Embracing Her Inner Underdog (Exclusive)",
+       "url": "https://people.com/isabel-may-on-her-hollywood-rise-and-mentor-jennifer-lopez-exclusive-12382890",
+       "source": "People.com"
+      },
+      {
+       "title": "Isabel May Reveals How Jennifer Lopez Became a Mentor to Her After Filming ‘The Last Mrs. Parrish’ Movie",
+       "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/isabel-may-reveals-jennifer-lopez-003051414.html",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Isabel May, the actress who narrated Yellowstone and now inherits Scream",
+       "url": "https://www.martincid.com/people/isabel-may/",
+       "source": "Martin Cid Magazine"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=isabel%20may&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3QY-gArjAfRz94INvWbZDJKKaYAxDnpTxBv7yAHRiVosE39Sod9ISHXvQIyM",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "missing cash portsmouth east main",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "Police search for ‘large amount of cash’ lost in Portsmouth",
+       "url": "https://www.wpri.com/news/local-news/east-bay/police-search-large-amount-of-cash-lost-portsmouth/",
+       "source": "WPRI.com"
+      },
+      {
+       "title": "Portsmouth police urge people to return cash picked up from roadway",
+       "url": "https://turnto10.com/news/local/portsmouth-police-urge-people-to-return-cash-picked-up-from-roadway-spilled-truck-money-surveillence-footage-witness-december-23-2026",
+       "source": "WJAR"
+      },
+      {
+       "title": "Finders keepers? Not so fast",
+       "url": "https://eastbayri.com/stories/finders-keepers-not-so-fast,144847",
+       "source": "EastBayRI.com"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=missing%20cash%20portsmouth%20east%20main&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZjD658QfmaC3INsBeXbxWuhZ_O8J6meiYQ9iV3vqn5sd-oqnuYhzIbQ-H1_I",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "oregon football",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "Why Oregon's quarterback transfer portal plans are more complicated than you might think",
+       "url": "https://247sports.com/college/oregon/article/why-oregons-quarterback-transfer-portal-plans-are-more-complicated-than-you-might-think-294796964/",
+       "source": "247Sports"
+      },
+      {
+       "title": "Quarterback Transfer Portal Market Puts Dylan Raiola's Oregon Future in Focus",
+       "url": "https://www.si.com/college/oregon/football/quarterback-transfer-portal-market-dylan-raiola-oregon-future-focus",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Oregon Ducks star quarterback Dante Moore makes shocking announcement about NFL future",
+       "url": "https://www.foxnews.com/outkick-sports/oregon-ducks-star-quarterback-dante-moore-shocking-announcement-nfl-future",
+       "source": "Fox News"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=oregon%20football&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2sBAUc_tuwfUe85gTF1Ak4KIlshSFbDVvti3kPmhQxyTR9jM7lSPwYuNX5MM",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "tom dundon",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "Rogue of the Year: Tom Dundon",
+       "url": "https://www.wweek.com/news/2026/12/23/rogue-of-the-year-tom-dundon/",
+       "source": "Willamette Week"
+      },
+      {
+       "title": "A team to love, an owner to question",
+       "url": "https://www.axios.com/local/portland/2026/12/22/trail-blazers-tom-dundon-fans",
+       "source": "Axios"
+      },
+      {
+       "title": "Tom Dundon Faces Portland Backlash Over Blazers Arena Deal",
+       "url": "https://peradaban.id/en/dundon-portland-blazers-arena-dispute",
+       "source": "Peradaban.id"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=tom%20dundon&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRn0c_TKaesSmfP0fkgv-Np9lSRZIurqCohxLYC5W7gBzKAen2sXdSXgfMHiVE",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "jalen suggs",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "Suggs finding another gear offensively",
+       "url": "https://sports.yahoo.com/general/videos/suggs-finding-another-gear-offensively-180027708.html",
+       "source": "Yahoo Sports"
+      },
+      {
+       "title": "The Magic Epiphany: How High Level Complementary Basketball Destroyed LeBron's 76ers",
+       "url": "https://www.si.com/nba/magic/onsi/the-magic-epiphany-how-complementary-basketball-destroyed-lebron-s-76ers-01m9wwt51dn0",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Jalen Suggs flirts with triple-double Monday",
+       "url": "https://www.fantasypros.com/nba/news/626741/jalen-suggs-flirts-with-triple-double-monday.php",
+       "source": "FantasyPros"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=jalen%20suggs&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEaXwleOhmT2ihqbIVCIGzDhlFvR3e5p9EqwVntUHpQSpvlIf5pQrf_fvxwW8",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "costco price reductions tariff refunds",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "Costco uses tariff refunds to discount customer favorites",
+       "url": "https://www.seattletimes.com/business/retail/costco-uses-tariff-refunds-to-discount-customer-favorites/",
+       "source": "The Seattle Times"
+      },
+      {
+       "title": "Costco’s $489 million tariff refund could make your next shopping trip cheaper",
+       "url": "https://www.fastcompany.com/91662452/costcos-489-million-tariff-refund-could-make-your-next-shopping-trip-cheaper",
+       "source": "Fast Company"
+      },
+      {
+       "title": "Costco uses tariff refunds to lower prices on ground beef, toilet paper",
+       "url": "https://finance.yahoo.com/markets/stocks/article/costco-uses-tariff-refunds-to-lower-prices-on-ground-beef-toilet-paper-155015262.html",
+       "source": "Yahoo Finance"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=costco%20price%20reductions%20tariff%20refunds&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPWMg-MwsjvQVbOVp-9pMayHFxuqjeIk0hDjqySfu5sYJJZjt9hBC8oE4j2AU",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "blade",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "‘Your Mother Your Mother Your Mother’ director reveals how Mahershala Ali channels Clint Eastwood, teases never-made ‘Blade’ movie",
+       "url": "https://www.goldderby.com/film/2026/your-mother-marhershala-ali-blade-clint-eastwood-director-interview/",
+       "source": "Gold Derby"
+      },
+      {
+       "title": "Blade Partners with Tropic Ocean Airways Launching Commuter Flights Between Miami and Palm Beach",
+       "url": "https://www.jobyaviation.com/news/blade-partners-with-tropic-ocean-airways-launching-commuter-flights-between-miami-and-palm-beach",
+       "source": "Joby Aviation"
+      },
+      {
+       "title": "Blade launches by-the-seat Teterboro–Aspen flights with Aero using GIV-SP aircraft",
+       "url": "https://avi-go.com/news/articles/1c559290316346d68b02c4038c6b6030",
+       "source": "Avi-Go"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=blade&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDA3ls0ARScsnvce26m-YWviZyJrI0rYHjwnhjXapdYxJUdziNqH4byTfXyjo",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "nicki minaj",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "The Number Ones: Nicki Minaj’s “Super Freaky Girl”",
+       "url": "https://stereogum.com/2534832/the-number-ones-nicki-minajs-super-freaky-girl/columns/the-number-ones",
+       "source": "Stereogum"
+      },
+      {
+       "title": "Alex Bruesewitz to join Trump administration as communications adviser",
+       "url": "https://www.politico.com/news/2026/12/21/alex-bruesewitz-to-join-trump-administration-as-communications-adviser-01222631",
+       "source": "Politico"
+      },
+      {
+       "title": "The latest addition to the White House team helped spearhead the Springfield, Ohio, smear",
+       "url": "https://www.ms.now/rachel-maddow-show/maddowblog/bruesewitz-white-house-communications-trump-vance-springfield",
+       "source": "MS NOW"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=nicki%20minaj&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS58MWb7pJS-sqstS_igr16CtB6PvWEP93IPjTOsIsIqrzJ1HrFng-ee934Hf8",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "elsa pataky",
+     "geo": "US",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "Elsa Pataky shares the rule her family follows when celebrating Christmas in Australia",
+       "url": "https://www.yahoo.com/entertainment/celebrity/articles/elsa-pataky-shares-rule-her-202406247.html",
+       "source": "Yahoo"
+      },
+      {
+       "title": "Elsa Pataky Keeps Christmas Dress Code in Australian Home",
+       "url": "https://cwibc.co.id/en/elsa-pataky-australian-christmas-traditions",
+       "source": "cwibc.co.id"
+      },
+      {
+       "title": "Chris Hemsworth shares glimpse into 'lunatic' kids' rural Australia life",
+       "url": "https://www.hellomagazine.com/us/942592/chris-hemsworth-sons-daredevils/",
+       "source": "HELLO!"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=elsa%20pataky&geo=US&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSTSgLdhDuPXd1yKV3iYhMXFiA5vkc4ZedQ77ITOeiY8cZb_27Zt9ifYH33mA",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  },
+  {
+   "geo": "DE",
+   "name": "Almanya",
+   "flag": "🇩🇪",
+   "trends": [
+    {
+     "term": "heiligabend 2026",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 100000,
+     "traffic_label": "100000+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "WetterTicker: Milder, windiger und nasser Heiligabend",
+       "url": "https://www.wetteronline.de/wetterticker/wetterticker-milder-windiger-und-nasser-heiligabend--c0af59b5-35af-4746-84cd-94be776a6c5c",
+       "source": "WetterOnline"
+      },
+      {
+       "title": "Wetter an Weihnachten: Schnee, Regen und Sturm prallen in Deutschland aufeinander",
+       "url": "https://www.t-online.de/nachrichten/panorama/wetter/id_101591458/wetter-an-weihnachten-sturm-gewitter-und-80-zentimeter-schnee-.html",
+       "source": "T-Online"
+      },
+      {
+       "title": "Viele Wolken und Regen - Trüber Heiligabend in Berlin und Brandenburg - Panorama - SZ.de",
+       "url": "https://www.sueddeutsche.de/panorama/viele-wolken-und-regen-trueber-heiligabend-in-berlin-und-brandenburg-dpa.urn-newsml-dpa-com-20090101-261224-930-196430",
+       "source": "SZ.de"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=heiligabend%202026&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSodskZ0dnnlFv9g1z9Jd8YVZtMG2jI7IOze2L3p0Amk2t3FZZZEq5zwyw2UKM",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "joko & klaas gegen prosieben",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "\"Joko & Klaas gegen ProSieben\": 15 Minuten trotz Niederlage",
+       "url": "https://www.gala.de/lifestyle/film-tv-musik/-joko---klaas-gegen-prosieben---15-minuten-trotz-niederlage-24743462.html",
+       "source": "GALA.de"
+      },
+      {
+       "title": "Weihnachtsshow von Joko & Klaas: Heute beginnt der Kampf um Sendezeit",
+       "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/weihnachtsshow-von-joko-klaas-heute-beginnt-der-kampf-um-sendezeit-6b2a6d5f304ac5b558760253",
+       "source": "BILD"
+      },
+      {
+       "title": "„Joko & Klaas gegen ProSieben“: Diese Strafe an Heiligabend hätte sich das Duo gerne erspart",
+       "url": "https://www.tvdigital.de/aktuelles/joko--klaas-gegen-prosieben-diese-strafe-an-heiligabend-haette-sich-das-duo-gerne-erspart/",
+       "source": "TV Digital"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=joko%20%26%20klaas%20gegen%20prosieben&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTK5QDpOOq2bceaaNDRYzK3pj3PKOVFZp2CzD1P-ISKgFQiWWSayC6gFcZlWYo",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "schiff",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "Kiel: Bundespolizei verweigert russischem Seemann Einreise am NOK",
+       "url": "https://www.kn-online.de/lokales/kiel/kiel-bundespolizei-verweigert-russischem-seemann-einreise-am-nok-QTX7DX3SR5FDXEYOZHN7PMBF24.html",
+       "source": "Kieler Nachrichten"
+      },
+      {
+       "title": "Polizei-News Kiel-Holtenau, 23.12.26: Einreiseverweigerung am Nord-Ostsee-Kanal",
+       "url": "https://www.news.de/lokales/860294533/blaulicht-news-polizei-einsatz-kiel-holtenau-23-12-26-straftatbestand-zu-unerlaubter-einreise-und-aufenthalt-heute/1/",
+       "source": "News.de"
+      },
+      {
+       "title": "eSIM für Kreuzfahrten im Vergleich: Günstiges Internet auf dem Kreuzfahrtschiff",
+       "url": "https://travel-dealz.de/esim/region/kreuzfahrt/",
+       "source": "Travel-Dealz"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=schiff&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ7wipX88yadS1QL1-nliJuSPijjMRdd_mB2h1vKR_AJ6Yk-gLEfseMULpBjI",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "davie selke",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "Stürmersuche! Zweitligist hakt Wechsel von Davie Selke ab",
+       "url": "https://www.bild.de/sport/fussball/stuermersuche-zweitligist-hakt-wechsel-von-davie-selke-ab-6b2a98a75a25007e0a367e66",
+       "source": "BILD"
+      },
+      {
+       "title": "Hannover 96 verkündet Selke-Entscheidung",
+       "url": "https://www.fussballtransfers.com/a4464398695839911253-hannover-verkuendet-selke-entscheidung",
+       "source": "Fussball Transfers"
+      },
+      {
+       "title": "Transfers: Doch Rückkehr von Davie Selke?",
+       "url": "https://www.fussballdaten.de/news/transfers-rueckkehr-davie-selke-hsv-hannover/",
+       "source": "fussballdaten.de"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=davie%20selke&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-AnbKKXpI0kfmeFU2VPiEh_rnUGdt6RBUYS1LAWiMAJvCesMJ3BIZj6cXOIo",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "sprengstoff",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "Serbien: Russische Drohnen könnten Explosion in Munitionsfabrik ausgelöst haben",
+       "url": "https://www.spiegel.de/ausland/explosionskatastrophe-in-serbien-laut-new-york-times-koennten-russische-drohnen-detonation-in-munitionsfabrik-ausgeloest-haben-a-0bf3e86b-5cca-49e2-ae89-f7f6b5e25e7e",
+       "source": "Spiegel"
+      },
+      {
+       "title": "Serbien: 20 Tote bei Explosion in Sprengstofffabrik – Spuren führen offenbar zu russischem Geheimdienst - Video",
+       "url": "https://www.welt.de/politik/ausland/video6b2ba415e9cfd9da2668eb06/serbien-20-tote-bei-explosion-in-sprengstofffabrik-spuren-fuehren-offenbar-zu-russischem-geheimdienst.html",
+       "source": "WELT"
+      },
+      {
+       "title": "Drohnen als Auslöser für Explosionen in Serbien vermutet",
+       "url": "https://www.handelsblatt.com/politik/international/serbien-drohnen-als-ausloeser-fuer-explosionen-in-serbien-vermutet/100279995.html",
+       "source": "Handelsblatt"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=sprengstoff&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQC8fD9yhMVWyAdIFpDLJF2V5ElXgJZv__Ru2ZHXLJs4-IRqz-HprA9QQYELAo",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "solaranlage",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "Neue Solar-Gebühr kommt: Diese Gruppe von PV-Besitzern hat Glück beim Aufschlag",
+       "url": "https://www.t-online.de/finanzen/energie/id_101590074/neue-solargebuehr-kommt-prosumer-aufschlag-aber-nicht-fuer-alle.html",
+       "source": "T-Online"
+      },
+      {
+       "title": "Netzentgelte: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten",
+       "url": "https://www.zeit.de/wirtschaft/2026-12/netzentgelte-stromerzeuger-batteriespeicher-bundesnetzagentur-kosten-gxe",
+       "source": "DIE ZEIT"
+      },
+      {
+       "title": "AgNes: Bundesnetzagentur beschließt bis zu 90% höheren Grundpreis für PV-Anlagen",
+       "url": "https://www.energie-experten.org/news/agnes-bundesnetzagentur-beschliesst-bis-zu-90-hoeheren-grundpreis-fuer-pv-anlagen",
+       "source": "energie-experten"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=solaranlage&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUE3cMpUqoFO8ybn6ukrvwB_O_2DCQx-qA4wg06mSQWvFq6SSicVqqEsgk4Dw",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "dax",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
+       "url": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
+       "source": "tagesschau.de"
+      },
+      {
+       "title": "Knapp 67 Milliarden Euro: Unternehmen aus Dax und MDax lassen kräftig Dividenden sprudeln",
+       "url": "https://www.n-tv.de/wirtschaft/Unternehmen-aus-Dax-und-MDax-lassen-kraeftig-Dividenden-sprudeln-id31674132.html",
+       "source": "n-tv.de"
+      },
+      {
+       "title": "Studie: Dividendenzahlungen der Dax-Unternehmen erreichen 2027 wohl neuen Rekord",
+       "url": "https://de.finance.yahoo.com/nachrichten/studie-dividendenzahlungen-dax-unternehmen-erreichen-114026401.html",
+       "source": "Yahoo! Finanzen Deutschland"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=dax&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRH-kmpJ0sQqazzVyuap1R1rvl1pH39vaaG81B2Gs6UKIqyeLaBWZLL2AkoRys",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "tiktok",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "Michigan AG Nessel alleges TikTok misled parents, children about app's safety in new lawsuit",
+       "url": "https://www.cbsnews.com/detroit/news/michigan-ag-dana-nessel-lawsuit-tiktok/",
+       "source": "CBS News"
+      },
+      {
+       "title": "TikTok accused of enabling child grooming, deceiving parents",
+       "url": "https://www.detroitnews.com/story/tech/2026/12/23/tiktok-accused-of-enabling-child-grooming-deceiving-parents/93366938007/",
+       "source": "The Detroit News"
+      },
+      {
+       "title": "Michigan AG sues TikTok for ‘lying’ to parents about app safety for children",
+       "url": "https://www.clickondetroit.com/news/local/2026/12/23/michigan-ag-sues-tiktok-for-lying-to-parents-about-app-safety-for-children/",
+       "source": "ClickOnDetroit | WDIV Local 4"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=tiktok&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaoBFEdQ7o6B0_MECjp3oZmOsK6wTlOKcTG2nvWd6isM7b-HEpfkl-6beCH4M",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "carsten maschmeyer",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "TSV Havelse: Carsten Maschmeyer rettet Drittligisten vor der Insolvenz",
+       "url": "https://www.bild.de/sport/fussball/klub-drohte-die-insolvenz-carstsen-maschmeyer-rettet-deutschen-drittligisten-6b2c13c85a25007e0a36996c",
+       "source": "BILD"
+      },
+      {
+       "title": "Die Rettung ist nah: TSV Havelse findet viel Unterstützung – unter anderem von Carsten Maschmeyer",
+       "url": "https://www.neuepresse.de/sport/regional/tsv-havelse-vor-rettung-neuer-trikotsponsor-und-hilfe-von-carsten-maschmeyer-FTCDUICF35CXFAG7VU4BQTHND4.html",
+       "source": "Neue Presse"
+      },
+      {
+       "title": "Doch kein Fortuna-Saisonfinale auf dem Sofa? Havelse-Wende nach Finanzproblemen",
+       "url": "https://rp-online.de/sport/fussball/fortuna/fortuna-duesseldorf-wende-nach-havelse-drama-betrifft-auch-f95_aid-160414413",
+       "source": "RP Online"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=carsten%20maschmeyer&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5U7Uo27KOrc4eyUcOVMLEKRvtrTZoHDfx9NuhcpeatqmWGY8CDkDalOM56no",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "ryan searle",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "World Darts Championship: Ryan Searle sports bespoke charity shirt as he discusses playing darts with rare eye condition",
+       "url": "https://www.skysports.com/darts/video/13624135/ryan-searle-sports-bespoke-charity-shirt-as-he-discusses-playing-darts-with-rare-eye-condition",
+       "source": "Sky Sports"
+      },
+      {
+       "title": "Ryan Searle's debilitating health condition that forces him to ask referee if he's won",
+       "url": "https://www.express.co.uk/sport/othersport/2276564/ryan-searle-health-condition-world-darts-championship",
+       "source": "Daily Express"
+      },
+      {
+       "title": "Ryan Searle shares promising news on rare eye condition that could make ‘massive difference’ to his vision",
+       "url": "https://www.sportbible.com/darts/ryan-searle-rare-eye-condition-promising-drug-vision-313967-20261222",
+       "source": "SPORTbible"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=ryan%20searle&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYedM6pXkxBo_KaFPcCI6CEy4f78XQdGh0-9_-w-L06j3HZIrGO4avJ7oQAH4",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "andi und melina bauer sucht frau",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "Verlobung bei RTL-Show „Bauer sucht Frau“: Matthias aus Zehdenick und Sandra feiern Weihnachten",
+       "url": "https://www.maz-online.de/lokales/oberhavel/zehdenick/verlobung-bei-rtl-show-bauer-sucht-frau-matthias-aus-zehdenick-und-sandra-feiern-weihnachten-TW453DTFOJCVBFK622Q5OX3XK4.html",
+       "source": "Märkische Allgemeine Zeitung"
+      },
+      {
+       "title": "Bauer sucht Frau 2026: Partnertausch um Melina, Andi, Sidney und Johanna – wer ist jetzt ein Paar?",
+       "url": "https://www.rtl.de/sendungen/bauer-sucht-frau/bauer-sucht-frau-2026-partnertausch-um-melina-andi-sidney-und-johanna-wer-ist-jetzt-ein-paar-id31662774.html",
+       "source": "RTL.de"
+      },
+      {
+       "title": "„Bauer sucht Frau“: Heimliche Romanze zwischen zwei Landwirten",
+       "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/bauer-sucht-frau-heimliche-romanze-zwischen-zwei-landwirten-6b27948f8046f03a1d38e357",
+       "source": "BILD"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=andi%20und%20melina%20bauer%20sucht%20frau&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIcc9TahO2moBsLhlNLyq3K-G1sF8QdWYkNzwfOX-QfDUuj3bjmAlhv3MyUaU",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "magic – hornets",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "Charlotte Hornets success seemingly fueled by sticker rewards program",
+       "url": "https://www.usatoday.com/story/sports/nba/hornets/2026/12/23/charlotte-hornets-start-sticker-reward-program/93351562007/",
+       "source": "USA Today"
+      },
+      {
+       "title": "CHA starts White, Allen, Miller, Reid, Kalkbrenner",
+       "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/cha-starts-white-allen-miller-reid-kalkbrenner",
+       "source": "NBC Sports"
+      },
+      {
+       "title": "Desmond Bane looks to keep rolling as Magic host Hornets",
+       "url": "https://www.thesportsleader.com/2026/12/22/desmond-bane-looks-to-keep-rolling-as-magic-host-hornets/",
+       "source": "KNBR"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=magic%20%E2%80%93%20hornets&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRprKN-NsKUwXO-slf645lnF-S2G644FCszNIoC0BGojninqzymVWiUSxdQVNk",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "bet365",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "bet365 Casino - Up To 500 Free Spins + Promo Code",
+       "url": "https://www.horseracing.net/online-casinos/bet365-casino",
+       "source": "HorseRacing.net"
+      },
+      {
+       "title": "bet365 Casino bonus code: Win real money casino bonuses with these holiday slots",
+       "url": "https://www.sportsline.com/casinos/bet365-casino-bonus-code-win-real-money-casino-bonuses-with-these-holiday-slots/",
+       "source": "SportsLine"
+      },
+      {
+       "title": "bet365 Michigan bonus code: What happens once you clear the wagering terms",
+       "url": "https://www.mlive.com/online-casinos/2026/12/bet365-michigan-bonus-code-what-happens-once-you-clear-the-wagering-terms.html",
+       "source": "MLive.com"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=bet365&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDYLDK09wmWQBSfGrPQI4ZmjWKw7OEDYu0x0pZnmqMAZRZ470J2yo5bUYcUxI",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "tim bradford",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "‘The Rookie’ showrunner previews season 9’s new faces and Chenford’s road to the altar (exclusive)",
+       "url": "https://ew.com/the-rookie-showrunner-previews-season-9-chenford-wedding-new-faces-exclusive-12378615",
+       "source": "Entertainment Weekly"
+      },
+      {
+       "title": "Is Eric Winter Leaving The Rookie ? Cast Switch-Up Revealed for Season 9",
+       "url": "https://www.eonline.com/news/1439035/the-rookies-eric-winters-character-tim-to-survive-kidnapping-for-wedding",
+       "source": "E! News"
+      },
+      {
+       "title": "What Happens to Tim Bradford After His Abduction in The Rookie Finale",
+       "url": "https://www.aol.com/articles/happens-tim-bradford-abduction-rookie-170859000.html",
+       "source": "AOL.com"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=tim%20bradford&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5uY7Aa6XOaIdLir7v7Tel7ui0B90HZS-0ou4P1Upp_vfcXjI3uOuKxzRJ_68",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "wwe",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "NXT star believed to be WWE main roster bound soon",
+       "url": "https://www.f4wonline.com/news/nxt/nxt-star-believed-to-be-wwe-main-roster-bound-soon/",
+       "source": "F4W/WON"
+      },
+      {
+       "title": "WWE Reportedly Has Major Plans for Tony D'Angelo in 2027",
+       "url": "https://sports.yahoo.com/wrestling/articles/wwe-reportedly-major-plans-tony-163956441.html",
+       "source": "Yahoo Sports"
+      },
+      {
+       "title": "WWE NXT Star Likely To Join Main Roster Soon – Reports",
+       "url": "https://tjrwrestling.net/report/wwe-nxt-star-join-main-roster-soon-reports/",
+       "source": "TJR Wrestling"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=wwe&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzMBa2gjHQEcuQztNUjadStMdbYAtX-D6HgluXzrlJdPKCRM0TqG53bhLqR5I",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "niederländische königsfamilie",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "Auf märchenhafter Weihnachtskarte sticht Máxima besonders hervor",
+       "url": "https://www.bunte.de/royals/niederlaendisches-koenigshaus/auf-maerchenhafter-weihnachtskarte-sticht-koenigin-maxima-besonders-hervor_957b3acc-42f6-427f-8095-684cc913e118.html",
+       "source": "BUNTE.de"
+      },
+      {
+       "title": "So verbringen sie die Weihnachtsfeiertage",
+       "url": "https://www.stern.de/lifestyle/leute/willem-alexander-und-m%C3%A1xima--so-verbringen-sie-ihre-weihnachten-38715168.html",
+       "source": "STERN.de"
+      },
+      {
+       "title": "Königin Maxima in Sorge um ihre Mutter nach Demenz und Sturz. Termin kurzfristig verschoben.",
+       "url": "https://www.brisant.de/royals/neiderlande-argentinien-mutter-sturz-demenz-familie-termine-abgesagt,koenigin-maxima-188.html",
+       "source": "brisant.de"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=niederl%C3%A4ndische%20k%C3%B6nigsfamilie&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhnZRsErC3z37TiYAQlSbyh4J_oEAATJ4lTcvYlxw4Qvwrkfmev2SVDrZdAjo",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "mathematiker",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "500 Unterschriften gegen Anthropic-Forscher: Er knackt Jahrhundertprobleme. Nun rufen Mathematiker zum Boykott auf",
+       "url": "https://www.spektrum.de/news/alpoege-knackt-jahrhundertprobleme-mathematiker-boykottieren-ihn/2360002",
+       "source": "Spektrum der Wissenschaft"
+      },
+      {
+       "title": "MIT-Mathematiker haben die 41 Beweise von Claude vollständig überprüft und weitere 62 Theoreme aufgedeckt.",
+       "url": "https://eu.36kr.com/de/p/4115974843549447",
+       "source": "36Kr"
+      },
+      {
+       "title": "Anthropic knackt mit KI einige der schwierigsten Mathe-Probleme der Welt – und verärgert damit die Wissenschaft",
+       "url": "https://www.businessinsider.de/wirtschaft/anthropic-knackt-mit-ki-mathe-raetsel-und-bringt-forscher-auf-die-palme/n6vs26y/",
+       "source": "Business Insider Deutschland"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=mathematiker&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdKKczb2HDFh4wvnGqQqz8IVO4CTrQptFM1RVTqg9mMz1_E1Fxqcg_TsV0iMI",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "james bond",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "„Bares für Rares“-Star Julian Schmitz-Avila: Seine Rolex trug schon James Bond",
+       "url": "https://www.derwesten.de/region/bares-fuer-rares-rolex-submariner-julian-schmitz-avila-james-bond-id302201065.html",
+       "source": "DerWesten"
+      },
+      {
+       "title": "Julian Schmitz-Avilas Rolex: Die Uhr des „Bares für Rares“-Stars trug schon James Bond",
+       "url": "https://www.derwesten.de/region/bares-fuer-rares-rolex-julian-james-bond-id302201065.html",
+       "source": "DerWesten"
+      },
+      {
+       "title": "Robert Pattinson als neuer James Bond – so hat ausgerechnet \"Dune 3\" hinter den Kulissen den Ausschlag gegeben",
+       "url": "https://www.filmstarts.de/nachrichten/1000237553.html",
+       "source": "Filmstarts"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=james%20bond&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlaZCBNJRbsX2tBA5Yz-TIXPcuryHof38ObFZKkf8NJ4-1nF9fDHVpVy-w7Qs",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "nauru",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "Warum die kleinste Republik der Welt ein schönes Reiseziel ist",
+       "url": "https://www.reisereporter.de/reiseziele/ozeanien/die-kleinste-republik-der-welt-ist-nur-so-gross-wie-der-frankfurter-flughafen-7E4ZODH2PNEODJPU5U6NCEMMEI.html",
+       "source": "Reisereporter"
+      },
+      {
+       "title": "Gesundes Altern weltweit: Studie zeigt große Unterschiede zwischen Singapur und Nauru",
+       "url": "https://de.euronews.com/2026/12/23/gesundes-altern-weltweit-studie-zeigt-grosse-unterschiede-zwischen-singapur-und-nauru",
+       "source": "Euronews.com"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=nauru&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvf4Hqrwtbst8eUOS3Iw7In1kidQboWB6w555LXV05nXQi_I9lm4Vm6tn2h5o",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "sissi im tv",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "Kaiserliche Weihnachten! RTL zeigt jetzt wieder alle „Sissi“-Filme",
+       "url": "https://www.rtl.de/unterhaltung/kaiserliche-weihnachten-rtl-zeigt-jetzt-wieder-alle-sissi-filme-id31642690.html",
+       "source": "RTL.de"
+      },
+      {
+       "title": "„Sissi“ im TV: Das sind die Sendetermine im Dezember 2026",
+       "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/sissi-im-tv-das-sind-die-sendetermine-im-dezember-2026-6928496facb910e1fd1641b4",
+       "source": "BILD"
+      },
+      {
+       "title": "„Sissi“-Quiz: Nur wer die Filme jedes Jahr sieht, bleibt ohne Fehler",
+       "url": "https://www.kino.de/film/sissi-quiz-nur-wer-die-filme-jedes-jahr-sieht-bleibt-ohne-fehler--01K2C61XSF9DRVHF95BRQYGHPB",
+       "source": "KINO.DE"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=sissi%20im%20tv&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQb-Arlshyup6lWWMqby1EPgR2-_3hp8Nj0i9EqhkSjVCi8ylQpgi626Jj32g4",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "united arab emirates",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
+       "url": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be",
+       "source": "WSJ"
+      },
+      {
+       "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
+       "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
+       "source": "The New York Times"
+      },
+      {
+       "title": "UAE Royal Donates Stake In Trump’s Crypto Venture To Charity After Value Plunges 74%, Report Says",
+       "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/uae-royal-donates-stake-in-trumps-crypto-venture-to-charity-after-value-plunges-74-report-says/",
+       "source": "Forbes"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=united%20arab%20emirates&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkohKceaNcqxYOGKX7aRKING4XNSCNUbzfCey2tYenCi-AmCnn-mFvGknEh-4",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "anne hathaway",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "What happened next: the Anne Hathaway baby bump conspiracy theory",
+       "url": "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
+       "source": "The Guardian"
+      },
+      {
+       "title": "Anne Hathaway Welcomes Third Child After Pregnancy Speculation",
+       "url": "https://www.suaralandak.co.id/en/anne-hathaway-third-child-pregnancy",
+       "source": "www.suaralandak.co.id"
+      },
+      {
+       "title": "How Anne Hathaway Is Spending Her First Holiday Season as a Mom of Three",
+       "url": "https://www.yahoo.com/entertainment/celebrity/articles/anne-hathaway-spending-her-first-033022909.html",
+       "source": "Yahoo"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=anne%20hathaway&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXfnJyo3XW6kkLACvmv8WCybvs9cBH0H07ZjeES4pniw7blnqoHzotvk25TJY",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "fortnite item shop",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "'Smiling Friends' Is Coming to 'Fortnite' on December 22",
+       "url": "https://hypebeast.com/2026/12/smiling-friends-fortnite-december-22-crossover-teaser",
+       "source": "Hypebeast"
+      },
+      {
+       "title": "Fortnite Item Shop gets Smiling Friends characters: Here's how to get the skins",
+       "url": "https://timesofindia.indiatimes.com/technology/gaming/fortnite-item-shop-adds-smiling-friends-characters-heres-how-to-get-the-skins/articleshow/136989856.cms",
+       "source": "The Times of India"
+      },
+      {
+       "title": "Fortnite x Smiling Friends - Official Trailer",
+       "url": "https://in.ign.com/smiling-friends/280210/fortnite-x-smiling-friends-official-trailer",
+       "source": "IGN India"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=fortnite%20item%20shop&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMi7qb4kgd4d7TGfQFgQ3hgGZOOnJA7j8Wd-NaZ72bXYc3ErwTvLnMEKLtoTc",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "wrestling",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "Class B/C boys wrestling rankings for Dec. 22",
+       "url": "https://www.montanasports.com/high-school-sports/wrestling/class-b-c-boys-wrestling-rankings-for-dec-22",
+       "source": "MontanaSports.com"
+      },
+      {
+       "title": "Eric Bischoff says ‘somebody’ at WWE decided to stop pushing Gunther",
+       "url": "https://www.cagesideseats.com/wwe/493331/eric-bischoff-gunther-wwe-curious-surprised-decision-not-push-retire-cena-styles-goldberg",
+       "source": "Cageside Seats"
+      },
+      {
+       "title": "Ask 411 Wrestling: Has WWE Dropped the Ball with Gunther?",
+       "url": "https://411mania.com/wrestling/ask-411-wrestling-has-wwe-dropped-the-ball-with-gunther/",
+       "source": "411Mania."
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=wrestling&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLnuBDN7TleN-p3ttn4j8_bECgvdXyykrQdjV3Z1AcQ5S7BQlh8Gp5EHAPVio",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "michel aus lönneberga wann im tv",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "Michel aus Lönneberga zu Weihnachten 2026: Das sind alle Sendetermine",
+       "url": "https://www.filmstarts.de/nachrichten/1000236258.html",
+       "source": "Filmstarts"
+      },
+      {
+       "title": "Immer dieser Michel - Michel in der Suppenschüssel am 24. Dezember 2026 um 11:50 Uhr auf ZDF",
+       "url": "https://www.tvmovie.de/tv/immer-dieser-michel-michel-in-der-suppenschuessel-epg-240125860",
+       "source": "TV Movie"
+      },
+      {
+       "title": "Michel in der Suppenschüssel (Kinderfilm): Donnerstag, 24.12., 08:20, ORF eins",
+       "url": "https://www.tele.at/tv-programm/sendungen/180664/michel-in-der-suppenschussel",
+       "source": "tele.at"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=michel%20aus%20l%C3%B6nneberga%20wann%20im%20tv&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMZZC5xk1Y3ms4BV-CQobIdQU0lodUfMBZXBom_w-AeDEDTJYx8zMeEtcmi5E",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "wetter mallorca",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "Wetter in Palma am 24. Dezember 2026: Überwiegend bewölkte Bedingungen mit gemäßigten Temperaturen",
+       "url": "https://www.mallorcamagazin.com/nachrichten/wetter/2026/12/23/161577/wetter-palma-dezember-2026-wettervorhersage-5.html",
+       "source": "Mallorca Magazin"
+      },
+      {
+       "title": "So wird das Wetter über die Weihnachtsfeiertage in der Provinz Málaga und Andalusien",
+       "url": "https://costadelsol-online.es/wetter-weihnachten-malaga-milde-andalusien/",
+       "source": "Costa del Sol ONline"
+      },
+      {
+       "title": "Wetteraussichten für Heiligabend 2026",
+       "url": "https://www.mallorca-services.es/wetteraussichten-fuer-heiligabend-2026/",
+       "source": "mallorca-services.es"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=wetter%20mallorca&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSj7FEeYPVlI6hyPuUuXIY1ZzxmrUSMGtwC9OhRWbaFrD78uGTGQfNbcwOh8lI",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "game of thrones",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "Game Of Thrones' Night King Returns In Legends: Child Of The Forest Gaming Event",
+       "url": "https://tech.yahoo.com/gaming/articles/game-thrones-night-king-returns-050018469.html",
+       "source": "Yahoo Tech"
+      },
+      {
+       "title": "Game of Thrones: Legends and Conquest Events: Here's list of favorite characters to be introduced in two m",
+       "url": "https://m.economictimes.com/world/us/game-of-thrones-legends-and-conquest-events-heres-list-of-favorite-characters-to-be-introduced-in-two-mobile-games/articleshow/136982283.cms",
+       "source": "The Economic Times"
+      },
+      {
+       "title": "Every Game of Thrones episode where multiple main characters die",
+       "url": "https://www.imdb.com/news/ni66162872/?ref_=ttnw_art_perm",
+       "source": "IMDb"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=game%20of%20thrones&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjlEW1CtvNr1PnHOioCAk2Vz-4pjIEQ008zYPTIdE-6C7fCAz8Odx9fRRrHpc",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "elizabeth debicki",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "Debicki says her 'Cliff Booth' character is the only grown-up in the room",
+       "url": "https://www.upi.com/Entertainment_News/Movies/2026/12/22/elizabeth-debicki-the-further-misadventures-cliff-booth-netflix-interview/4171797871800/",
+       "source": "upi"
+      },
+      {
+       "title": "Elizabeth Debicki Couldn’t Believe David Fincher Asked Her to Join His Brad Pitt Film. Then She Saw the First 25 Minutes",
+       "url": "https://graziamagazine.com/articles/elizabeth-debicki-couldnt-believe-david-fincher-asked-her-to-join-his-brad-pitt-film-then-she-saw-the-first-25-minutes/",
+       "source": "Grazia"
+      },
+      {
+       "title": "ALISON BOSHOFF: Geri does wannabe in Spice Girls special now",
+       "url": "https://www.dailymail.com/tvshowbiz/article-16378575/ALISON-BOSHOFF-Geri-does-wannabe-Spice-Girls.html",
+       "source": "Daily Mail"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=elizabeth%20debicki&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRukLq_0inSXT9XBNr05C-Q5ZSxdYnLVmM7UdUH13Uwk3XVVYvJwi0HCqilQfU",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "george clooney",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "32 Years Later, George Clooney Still Has The Best Opening Scene In Medical Drama History",
+       "url": "https://screenrant.com/er-pilot-george-clooney-best-medical-drama-opening-scene-all-time/",
+       "source": "ScreenRant"
+      },
+      {
+       "title": "ER Introduced George Clooney With an Unforgettable Opening Scene",
+       "url": "https://www.limapagi.id/en/er-george-clooney-opening-scene",
+       "source": "Limapagi"
+      },
+      {
+       "title": "ER Introduces George Clooney as Dr Doug Ross in Pilot",
+       "url": "https://demokratis.co.id/en/er-clooney-doug-ross-pilot",
+       "source": "Demokratis.co.id"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=george%20clooney&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQn7ZTctfsCaMUAdYYY7vJHzn2T0e82DPa7wiIg6km9SxjPgGIvcM7MEGswVsw",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "فيروس كورونا",
+     "geo": "DE",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "مع انتشار متحور بيريجوف طبيبة بريطانية تحذر المصابين بكورونا من الاختلاط قبل عيد الميلاد",
+       "url": "https://alarabinuk.com/news/%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D9%81%D9%8A-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7/%D9%85%D8%B9-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D9%85%D8%AA%D8%AD%D9%88%D8%B1-%D8%A8%D9%8A%D8%B1%D9%8A%D8%AC%D9%88%D9%81-%D8%B7%D8%A8%D9%8A%D8%A8%D8%A9-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7/",
+       "source": "العرب في بريطانيا"
+      },
+      {
+       "title": "وضعته الصحة العالمية تحت المراقبة.. معلومات عن متحور كورونا الجديد (PJ.2.1)",
+       "url": "https://www.emaratalyoum.com/politics/NQXDKWR24RCSROKKXZO4PNR3XM/",
+       "source": "الإمارات اليوم"
+      },
+      {
+       "title": "الإنفلونزا الموسمية: ما الفرق بين H1N1 وفيروس B؟",
+       "url": "https://www.tuniscope.com/ar/article/447431/arabe/sante/grippe-sante-361315",
+       "source": "Tuniscope"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%D9%81%D9%8A%D8%B1%D9%88%D8%B3%20%D9%83%D9%88%D8%B1%D9%88%D9%86%D8%A7&geo=DE&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ90OYRSTD5VzoH2ZdzXwBlYcTkDqwPBMx2_MlheLRZ8J928xe5IxHPD-a56xU",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  },
+  {
+   "geo": "TR",
+   "name": "Türkiye",
+   "flag": "🇹🇷",
+   "trends": [
+    {
+     "term": "van - afad",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "Van'da 5.4 büyüklüğündeki deprem anından yeni görüntüler ortaya çıktı",
+       "url": "https://www.hurriyet.com.tr/gundem/vanda-5-4-buyuklugundeki-deprem-anindan-yeni-goruntuler-ortaya-cikti-43424657",
+       "source": "Hürriyet"
+      },
+      {
+       "title": "AFAD: Van'daki depremlerin ardından 1601 personel müdahale ve iyileştirme çalışmaları yürütüyor",
+       "url": "https://www.aa.com.tr/tr/gundem/afad-vandaki-depremlerin-ardindan-1601-personel-mudahale-ve-iyilestirme-calismalari-yurutuyor/4169086",
+       "source": "Anadolu Ajansı"
+      },
+      {
+       "title": "Van’daki depremlerin ardından… 56 konteyner kuruldu",
+       "url": "https://www.cumhuriyet.com.tr/turkiye/van-daki-depremlerin-ardindan-56-konteyner-kuruldu-2567614",
+       "source": "Cumhuriyet"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=van%20-%20afad&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyTyk0x15qFuN3Rj15ZM9USbUECAKp76h4hilp5BvsFMjqyh5uIr1l77ekJz8",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "masterchef 3 ceketi kim kazandı",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 5000,
+     "traffic_label": "5000+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "MASTERCHEF 3. CEKETİ KAZANDI (23 Aralık 2026 Çarşamba) | Dün akşam MasterChef ceketi kim aldı, en yüksek puanı kim kazandı? İşte MasterChef son ceketi kazanan isim!",
+       "url": "https://www.hurriyet.com.tr/galeri-masterchef-3-ceketi-kazandi-23-aralik-2026-carsamba-dun-aksam-masterchef-ceketi-kim-aldi-en-yuksek-puani-kim-kazandi-43424851",
+       "source": "Hürriyet"
+      },
+      {
+       "title": "Final ekibi belli oluyor: MasterChef'te ikinci ceket sahibini buldu!",
+       "url": "https://www.cumhuriyet.com.tr/tv-rehberi/masterchef-turkiye-de-22-aralik-gunu-kim-kazandi-masterchef-te-ceketin-sahibi-kim-oldu-2567317",
+       "source": "Cumhuriyet"
+      },
+      {
+       "title": "MASTERCHEF MUHAMMED KİMDİR? Muhammed Yahya Haliloğlu kaç yaşında ve nereli? İşte biyografisi!",
+       "url": "https://www.cnnturk.com/magazin/masterchef-muhammed-kimdir-muhammed-yahya-haliloglu-kac-yasinda-ve-nereli-iste-biyografisi-3511519",
+       "source": "CNN Türk"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=masterchef%203%20ceketi%20kim%20kazand%C4%B1&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbeQROXWVKpz0Bv5lMK9vZrNNme87z5bAuxvm9tKXEIXpKZ-1RFm748PKWTjE",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "müge anlı canlı",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "Sevda Ayhan dosyasında yeni gelişme! Gözaltı sayısı 7'ye yükseldi: Küçük görümce de gözaltına alındı!",
+       "url": "https://www.atv.com.tr/muge-anli-ile-tatli-sert/galeri/sevda-ayhan-dosyasinda-flas-gelisme-gozalti-sayisi-7ye-yukseldi-kucuk-gorumce-de-gozaltina-alindi",
+       "source": "ATV"
+      },
+      {
+       "title": "15 yıldır kayıp olan kadın soruşturmasında gözaltı sayısı 7'ye çıktı Kayıp kadının görümcesi de gözaltına alındı",
+       "url": "https://yerel-haberler.haberturk.com/sakarya-haberleri/15-yildir-kayip-olan-kadin-sorusturmasinda-gozalti-sayisi-7ye-cikti-kayip-kadinin-119560082",
+       "source": "Habertürk"
+      },
+      {
+       "title": "15 yıllık kayıp dosyasında yeni gelişme. Evinin çevresinde 2 tabanca bulundu",
+       "url": "https://www.ntv.com.tr/gundem/15-yillik-kayip-dosyasinda-yeni-gelisme-evinin-cevresinde-2-tabanca-bulundu-1756738",
+       "source": "NTV Haber"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=m%C3%BCge%20anl%C4%B1%20canl%C4%B1&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDuAR8JcmGQ_SpMVvO9rT1bPHrsOtTY0tyToFpJ2LN64m7C-pYV7N731V_2RE",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "ebrar karakurt",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "Ebrar Karakurt'un yeni adresi belli oldu",
+       "url": "https://www.odatv.com/spor/ebrar-karakurtun-yeni-adresi-belli-oldu-120176645",
+       "source": "Odatv"
+      },
+      {
+       "title": "Karakurt’ta rota bir kez daha Eczacıbaşı",
+       "url": "https://voleybolunsesi.com/karakurtta-rota-bir-kez-daha-eczacibasi/",
+       "source": "Voleybolunsesi"
+      },
+      {
+       "title": "Ebrar Karakurt'tan transfer kararı: İmzayı attı",
+       "url": "https://halktv.com.tr/spor/ebrar-karakurttan-transfer-karari-imzayi-atti-1066378h",
+       "source": "Halk TV"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=ebrar%20karakurt&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIJf9FHdfxWx6j_0u9XL3Qn68Ge4tZjXG870l41xlte0p70a96leoR53p64Q4",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "tv8 canlı",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "TV YAYIN AKIŞI 23 ARALIK 2026 (GÜNCEL) || Bugün TV'de ne var? Star TV, Kanal D, ATV, TRT 1, TV8, NOW TV ve Show TV Yayın Akışı Listesi",
+       "url": "https://www.hurriyet.com.tr/galeri-tv-yayin-akisi-23-aralik-2026-guncel-bugun-tvde-ne-var-star-tv-kanal-d-atv-trt-1-tv8-now-tv-ve-show-tv-yayin-akisi-listesi-43424390",
+       "source": "Hürriyet"
+      },
+      {
+       "title": "TRT 2 22 Aralık 2026 tarihli Yayın Akışı - Canlı Yayın Akışı Dizi ve Programları",
+       "url": "https://www.trthaber.com/yayin-akisi/trt-2/22-12-2026",
+       "source": "TRT Haber"
+      },
+      {
+       "title": "Bu akşam hangi diziler var? 22 Aralık 2026 Salı TV Yayın Akışı",
+       "url": "https://www.birgun.net/haber/bu-aksam-hangi-diziler-var-22-aralik-2026-sali-tv-yayin-akisi-753475",
+       "source": "BirGün Gazetesi"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=tv8%20canl%C4%B1&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnnUNRZsZ40GKmXHpT7w1vRzH3D9Ouwe2AYxwx8z3XP6FHIJDdZrBbbW45HeQ",
+     "hours": 1,
+     "is_new": false,
+     "days_seen_7d": 3
+    },
+    {
+     "term": "76ers - rockets",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "Sixers host Rockets in final home game before annual West Coast trip",
+       "url": "https://www.libertyballers.com/76ers-game-previews/104220/philadelphia-76ers-sixers-host-houston-rockets-final-home-game-before-annual-west-coast-trip-nba",
+       "source": "Liberty Ballers"
+      },
+      {
+       "title": "Skip Bayless Says LeBron James Is Avoiding Kevin Durant Amid Nike Controversy After Latest 76ers Report",
+       "url": "https://sports.yahoo.com/nba/articles/skip-bayless-says-lebron-james-120056068.html",
+       "source": "Yahoo Sports"
+      },
+      {
+       "title": "Houston Rockets vs. Philadelphia 76ers Live NBA Updates, Scores and Highlights",
+       "url": "https://bleacherreport.com/liveblogs/25548561-houston-rockets-vs-philadelphia-76ers-live-nba-updates-scores-and-highlights",
+       "source": "Bleacher Report"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=76ers%20-%20rockets&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhst8GMUJVlIgWdK7cRp3tN8XlxEdpK6R3GOZq8OJlyGpCIqae-jKyLDrLSVw",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "mahinur özdemir göktaş",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "Resmi Gazete'de bugün (24.12.2026)",
+       "url": "https://www.bloomberght.com/resmi-gazete-de-bugun-24122026-3798686",
+       "source": "Bloomberght"
+      },
+      {
+       "title": "24 Aralık 2026 Tarihli Resmi Gazete’de Yayımlanan Mevzuat",
+       "url": "https://www.alomaliye.com/2026/12/24/24-aralik-2026-tarihli-resmi-gazetede-yayimlanan-mevzuat/",
+       "source": "Alomaliye"
+      },
+      {
+       "title": "Aralık ayı doğum yardımı ödemeleri hesaplara yatırıldı",
+       "url": "https://mobile.aa.com.tr/tr/gundem/aralik-ayi-dogum-yardimi-odemeleri-hesaplara-yatirildi/4169343",
+       "source": "Anadolu Ajansı"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=mahinur%20%C3%B6zdemir%20g%C3%B6kta%C5%9F&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSI7K-JEh3jmzNy9eIiGcNzBVNlkebe5rquJjH1Re33UeA5cjoyYHi7GFVlwc",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "tim spector",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "Tim Spector: 'Tracking Calories Is a Waste of Time – Why You Should Count Plants Instead'",
+       "url": "https://www.menshealth.com/uk/nutrition/a74769445/tim-spector-food-rules-mood/",
+       "source": "Men's Health"
+      },
+      {
+       "title": "Ünlü doktor kilo sırrını açıkladı: 4 alışkanlık hayatını değiştirdi",
+       "url": "https://www.hurriyet.com.tr/aile/galeri-unlu-doktor-kilo-sirrini-acikladi-4-aliskanlik-hayatini-degistirdi-43417134",
+       "source": "Hürriyet"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=tim%20spector&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThbqiPmnidH45CjHpa-hlrSQo3-uCxkHGcTXxINTjSFNVPTHeLSwewZ5jApQA",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "3 lig",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "TFF 3. Lig ekibini satın alıp katıldılar: 8 futbolcuyla birden ayrılık kararı alındı",
+       "url": "https://halktv.com.tr/spor/tff-3-lig-ekibini-satin-alip-katildilar-8-futbolcuyla-birden-ayrilik-karari-alindi-1066327h",
+       "source": "Halk TV"
+      },
+      {
+       "title": "Gaziemir FK'dan ayrılık açıklamaları",
+       "url": "https://yerel-haberler.haberturk.com/izmir-haberleri/gaziemir-fkdan-ayrilik-aciklamalari-119559870",
+       "source": "Habertürk"
+      },
+      {
+       "title": "İzmir Haberleri - Gaziemir Spor'dan iki yıldıza izin - Yerel Haberler",
+       "url": "https://www.hurriyet.com.tr/yerel-haberler/izmir/gaziemir-spordan-iki-yildiza-izin-43422776",
+       "source": "Hürriyet"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=3%20lig&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmJaJRUnmdB1rnHt57K2vqRc0FADI23bQPrnRXLThpQ2V0GqDV5G1ta8mPEzU",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "zorlu holding",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "Zorlu Holding dev tekstil fabrikasını satılığa çıkardı",
+       "url": "https://www.gazetepencere.com/ekonomi/zorlu-holding-dev-tekstil-fabrikasini-satiliga-cikardi-727715h",
+       "source": "Gazete Pencere"
+      },
+      {
+       "title": "Denizli’de Zorlu Tekstil fabrikası satışa çıkarıldı",
+       "url": "https://www.denizli24haber.com/ekonomi/denizlide-zorlu-tekstil-fabrikasi-satisa-cikarildi/79410",
+       "source": "DENİZLİ24HABER"
+      },
+      {
+       "title": "Zorlu Holding’in fabrikası satışa çıkarıldı!",
+       "url": "https://www.manisahaberleri.com/zorlu-holdingin-fabrikasi-satisa-cikarildi",
+       "source": "Manisa Haberleri"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=zorlu%20holding&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoxZyfl_tct338dEEXWrH2Sc5QskWKX7bNS8LIQ07Z9vGM2wbE93Q3s-7Un0k",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "erol özvar",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "YÖK Başkanı Özvar: Yüzde 70’i okulundan memnun",
+       "url": "https://www.hurriyet.com.tr/egitim/yok-baskani-ozvar-yuzde-70i-okulundan-memnun-43422994",
+       "source": "Hürriyet"
+      },
+      {
+       "title": "Yükseköğretim Kurulu Başkanı Özvar, 2026 Türkiye Üniversite Deneyim Araştırmasının sonuçlarını açıkladı:",
+       "url": "https://www.yok.gov.tr/tr/news/yuksekogretim-kurulu-baskani-ozvar-2026-turkiye-universite-deneyim-arastirmasinin-sonuclarini-acikladi-Atw7M",
+       "source": "YÖK"
+      },
+      {
+       "title": "Türkiye’de öğrencilerin çoğu okuduğu üniversiteden memnun",
+       "url": "https://www.yeniasir.com.tr/yasam/2026/12/24/turkiyede-ogrencilerin-cogu-okudugu-universiteden-memnun",
+       "source": "Yeni Asır"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=erol%20%C3%B6zvar&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZ2LhRZcC-dfjUNM3qSwR30MfdTe3azTcZTvvMI-ftiSXQDyjQTX-6zfoL8XE",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "o ses türkiye",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "O Ses Türkiye Yılbaşı Özel için 15 milyon TL istediği iddia edilen Manifest cephesinden ilk açıklama",
+       "url": "https://www.sozcu.com.tr/o-ses-turkiye-yilbasi-ozel-icin-15-milyon-tl-istedigi-iddia-edilen-manifest-cephesinden-ilk-aciklama-p393196",
+       "source": "Sözcü Gazetesi"
+      },
+      {
+       "title": "Tolga Akış, Manifest hakkındaki 15 milyon TL iddiasını yalanladı",
+       "url": "https://www.cumhuriyet.com.tr/magazin/tolga-akis-manifest-hakkindaki-15-milyon-tl-iddiasini-yalanladi-2567672",
+       "source": "Cumhuriyet"
+      },
+      {
+       "title": "Kızının isteği Acun Ilıcalı'ya pahalı geldi! Fiyatı duyunca hemen vazgeçti",
+       "url": "https://www.haberler.com/magazin/kizinin-istegi-acun-ilicaliya-pahali-geldi-fiyati-20552877-haberi/",
+       "source": "Haberler"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=o%20ses%20t%C3%BCrkiye&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoHYYJuK43ElUJE6PTEDu8FsENT3pLi6cyXXMSIGVVOVGotSDsuTfpbqtQMEM",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "h1n1",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "Gribin etkisi yoğun bakımlarda. İlk 48 saate dikkat",
+       "url": "https://www.ntv.com.tr/saglik/gribin-etkisi-yogun-bakimlarda-ilk-48-saate-dikkat-1756854",
+       "source": "NTV Haber"
+      },
+      {
+       "title": "Grip salgını: Yoğun bakımlarda yoğunluk arttı, uzmanlardan ilk 48 saat vurgusu",
+       "url": "https://haber.sol.org.tr/haber/grip-salgini-yogun-bakimlarda-yogunluk-artti-uzmanlardan-ilk-48-saat-vurgusu-417612",
+       "source": "soL Haber"
+      },
+      {
+       "title": "Kabus geri döndü, tehlike büyüyor! Ürküten açıklama: Yoğun bakımlar yüzde 100 dolu!",
+       "url": "https://www.haber7.com/guncel/haber/3687336-kabus-geri-dondu-tehlike-buyuyor-urkuten-aciklama-yogun-bakimlar-yuzde-100-dolu",
+       "source": "Haber 7"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=h1n1&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0ZWNj7aM6lAcdFzvEDsDHDszwrMKiOTiJIWQKMQ-8YrLi9uP1A09ktZYiXEI",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "h1n1 nedir",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 6,
+     "news": [],
+     "url": "https://trends.google.com/trends/explore?q=h1n1%20nedir&geo=TR&date=now%207-d",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "konut satışı",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "TOKİ'den üç ilde konut satışı: 298 bin lira peşinatla ev alma imkanı",
+       "url": "https://www.sozcu.com.tr/toki-den-uc-ilde-konut-satisi-298-bin-lira-pesinatla-ev-alma-imkani-p393157",
+       "source": "Sözcü Gazetesi"
+      },
+      {
+       "title": "TOKİ'den üç ilde konut satışı! 298 bin lira peşinatla ev alma imkanı",
+       "url": "https://www.sondakika.com/haber/haber-tokiden-uc-ilde-konut-satisi-298-bin-lira-20555890/",
+       "source": "Son Dakika"
+      },
+      {
+       "title": "TOKİ 3 ilde 70 konut satışı yapacak! 298 bin TL peşinatla ev sahibi olma fırsatı",
+       "url": "https://www.haberturk.com/bilgi/foto/toki-3-ilde-70-konut-satisi-yapacak-298-bin-tl-pesinatla-ev-sahibi-olma-firsati-3937389",
+       "source": "Habertürk"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=konut%20sat%C4%B1%C5%9F%C4%B1&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOqRSbh24q2DA6a6udbuzMukbjziocr8rdO3y6pJ0k_vu5g_hQZO-LLf94jD0",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "süheyl uygur",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "31 sene... Senin saçlar beyazladı, ben altı beden büyük kıyafet alıyorum",
+       "url": "https://www.hurriyet.com.tr/kelebek/hayat/31-sene-senin-saclar-beyazladi-ben-alti-beden-buyuk-kiyafet-aliyorum-43424001",
+       "source": "Hürriyet"
+      },
+      {
+       "title": "Burçin Orhon'dan Süheyl Uygur'a: Evlilik yıl dönümü falan anlamam, işbaşına",
+       "url": "https://www.haberturk.com/magazin/foto/burcin-orhon-dan-suheyl-uygur-a-evlilik-yil-donumu-falan-anlamam-isbasina-3937362",
+       "source": "Habertürk"
+      },
+      {
+       "title": "Süheyl Uygur'un eşi Burçin Orhon kimdir, sağlık durumu nasıl? Bambi lakaplı sanatçının kariyeri, özel hayatı ve sağlık açıklamaları",
+       "url": "https://www.afyonanahaber.com.tr/magazin/suheyl-uygurun-esi-burcin-orhon-kimdir-saglik-durumu-nasil-bambi-lakapli-sanatcinin-kariyeri-ozel-hayati-ve-saglik-aciklamalari/407762",
+       "source": "Afyon Ana Haber"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=s%C3%BCheyl%20uygur&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFZo2ugLJnnltwsziBB6ruhN2TM9UCmIlpIuz4_nLSaXXYHwnALHRwMgpALXA",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "poe2 patch notes",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "Path of Exile 2 Review: Action With Intent",
+       "url": "https://gameinformer.com/review/path-of-exile-2/action-with-intent",
+       "source": "Game Informer"
+      },
+      {
+       "title": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'",
+       "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/",
+       "source": "PC Gamer"
+      },
+      {
+       "title": "First big update for Path of Exile 2 1.0 makes the final boss even harder and mercifully fixes co-op",
+       "url": "https://www.gamesradar.com/games/action-rpg/first-big-update-for-path-of-exile-2-1-0-makes-the-final-boss-even-harder-and-mercifully-fixes-co-op/",
+       "source": "GamesRadar+"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=poe2%20patch%20notes&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTIMV33XJrdG4c3fhA4D1xUYWX33AjCUC_Dq0lao_DwGiXjxgB2pyT-kmMKBA",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "yenibelde neresi",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "Netflix'in Yeni Yerli Dizisi Listeleri Altüst Etti: Ekran Başından Ayrılamayacaksınız!",
+       "url": "https://www.beyazperde.com/haberler/filmler/haberler-1000238483/",
+       "source": "Beyazperde"
+      },
+      {
+       "title": "221B dergisinin 45. sayısı yayımlandı: 2026’nın en iyi polisiyeleri mercek altında",
+       "url": "https://www.evrensel.net/haber/6014837/221b-dergisinin-45-sayisi-yayimlandi-2026-nin-en-iyi-polisiyeleri-mercek-altinda",
+       "source": "Evrensel"
+      },
+      {
+       "title": "Sonra Gözler Görür Erdek çekim yerleri nereler? Çuğra, Cumhuriyet Meydanı ve Toronto Otel nerede?",
+       "url": "https://www.milligazete.com.tr/sonra-gozler-gorur-erdek-cekim-yerleri-nereler-cugra-cumhuriyet-meydani-ve-toronto-otel-nerede",
+       "source": "Milli Gazete"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=yenibelde%20neresi&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWRRv3nzahw1znAO1jQAeGEIa40Ci7TVFINB4KWKWnE4AR9yx3fUTQVvJHFjE",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "olimpia milano - paris",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "Olimpia Milano, Luca Banchi: Paris è una squadra con caratteristiche consolidate",
+       "url": "https://www.eurodevotion.com/news/278404697606/olimpia-milano-luca-banchi-presenta-cosi-la-sfida-contro-parigi",
+       "source": "Eurodevotion"
+      },
+      {
+       "title": "Eurolega: Milano insegue l’ottava vittoria di fila, Olimpia favorita su Parigi per Stake",
+       "url": "https://www.agimeg.it/eurolega-milano-favorita-parigi-ottava-vittoria-di-fila/",
+       "source": "www.agimeg.it"
+      },
+      {
+       "title": "EA7-Paris, Euroleague: padroni di casa favoriti sugli ospiti",
+       "url": "https://www.planetwin365.news/article/altri-sport/basket/ea7-paris-euroleague-padroni-di-casa-favoriti-sugli-ospiti/",
+       "source": "Planetwin365 news"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=olimpia%20milano%20-%20paris&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxPjTah9TywBB2Z06anVaQfTD_e66eKlzm5oLwLGrHvIgPY9t5k2v05Fdh1-M",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "sporting - esenler erokspor",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "Esenler Erokspor, FIBA Erkekler Avrupa Kupası'nda bugün Sporting'e konuk olacak",
+       "url": "https://aa.com.tr/tr/spor/esenler-erokspor-fiba-erkekler-avrupa-kupasinda-bugun-sportinge-konuk-olacak/4167113",
+       "source": "Anadolu Ajansı"
+      },
+      {
+       "title": "Esenler Erokspor, Lizbon'da namağlup serisinin peşinde",
+       "url": "https://www.sporx.com/esenler-erokspor-lizbon-da-namaglup-serisinin-pesinde-SXHBQ1187658SXQ",
+       "source": "Sporx.com"
+      },
+      {
+       "title": "Esenler Erokspor, yarın Portekiz'de Sporting ile Avrupa Kupası maçına çıkacak",
+       "url": "https://www.sondakika.com/spor/haber-esenler-erokspor-yarin-portekiz-de-sporting-ile-20550083/",
+       "source": "Son Dakika"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=sporting%20-%20esenler%20erokspor&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuj7y1jQlniuwVRethMv7cN9r7rkJwocHjDMU3Hk5wA_gCcC-0NTY8FNvhESM",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "apple",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "2026 was a big year for Apple. Here's what's in store for next year",
+       "url": "https://www.cnbc.com/video/2026/12/22/2026-was-a-big-year-for-apple-heres-whats-in-store-for-next-year.html",
+       "source": "CNBC"
+      },
+      {
+       "title": "Prediction: A $10,000 Investment in Apple Made Now Will Be Worth This Much by 2030",
+       "url": "https://www.fool.com/investing/2026/12/23/prediction-a-usd10-000-investment-in-apple-made-now-will-be-worth-this-much-by-2030/",
+       "source": "The Motley Fool"
+      },
+      {
+       "title": "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/1-000-more-12-000-215148836.html",
+       "source": "Yahoo Finance"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=apple&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNIv43YDRFrhvXf32nO7IlUg5IRf3YokLu4zjBIvgy5tYLrdPBbIx751KXJS4",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "kağıthane su kesintisi",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "İstanbul'un 7 ilçesinde su kesintisi! İşte mahalle mahalle kesinti saatleri",
+       "url": "https://gdhdijital.com/haber/istanbul-un-7-ilcesinde-su-kesintisi-iste-mahalle-mahalle-kesinti-saatleri-kli3f7yi8q",
+       "source": "gdh dijital"
+      },
+      {
+       "title": "İstanbul'da yarın 5 mahallede sular saatlerce akmayacak",
+       "url": "https://www.sozcu.com.tr/istanbul-da-yarin-5-mahallede-sular-saatlerce-akmayacak-p392402",
+       "source": "Sözcü Gazetesi"
+      },
+      {
+       "title": "İSKİ: Esenyurt'ta 6 mahallede yarın su kesintisi yapılacak",
+       "url": "https://www.sondakika.com/guncel/haber-iski-esenyurt-ta-6-mahallede-yarin-su-kesintisi-20550789/",
+       "source": "Son Dakika"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=ka%C4%9F%C4%B1thane%20su%20kesintisi&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0HF2Jb-wClB8AmUVrLUQTEfofgQ_i1DshVSiOOuGyPQSQuOdfBj5O_IRqU8U",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "severance",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "Apple TV Show 'Severance' Now Has Playing Cards",
+       "url": "https://www.macrumors.com/2026/12/23/severance-playing-cards/",
+       "source": "MacRumors"
+      },
+      {
+       "title": "Ben Stiller: Zoolander 2 fiyaskosundan Severance’a uzanan komedi oyuncusu",
+       "url": "https://tr.martincid.com/people/ben-stiller-zoolander-2-fiyaskosundan-severancea-uzanan-komedi-oyuncusu/",
+       "source": "Martin Cid Magazine"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=severance&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlM6IT7GOqOv25OGr3sCiXWq5QS3bAyteEV58G99M8sHmugjWYvTAr30OFzQk",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "bruce willis",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "Bruce Willis'in sağlık durumuna ilişkin yeni gelişme: Artık konuşamıyor",
+       "url": "https://www.cumhuriyet.com.tr/yasam/bruce-willis-in-saglik-durumuna-iliskin-yeni-gelisme-artik-konusamiyor-2567501",
+       "source": "Cumhuriyet"
+      },
+      {
+       "title": "Hastalığı, ünlü oyuncunun hayatını usul usul elinden aldı... Söyleyecek sözleri tükendi, dostları gitti... Artık bitmeyen uykulara dalıyor",
+       "url": "https://www.hurriyet.com.tr/kelebek/magazin/hastaligi-unlu-oyuncunun-hayatini-usul-usul-elinden-aldi-soyleyecek-sozleri-tukendi-dostlari-gitti-artik-bitmeyen-43424132",
+       "source": "Hürriyet"
+      },
+      {
+       "title": "Artık konuşamıyor",
+       "url": "https://radyodurak.net/haberler/artik-konusamiyor",
+       "source": "Radyo Durak 92.0"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=bruce%20willis&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIcTgyCBOsBG1z1HSV1fJcy3ijc8myKUhKcIF3ncBIbB1QAUfFvU4aOCfe1jo",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "ogeday girişken",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "Survivor 2027 ne zaman başlayacak? Survivor yarışmacıları kimler?",
+       "url": "https://www.cumhuriyet.com.tr/tv-rehberi/survivor-2027-ne-zaman-baslayacak-survivor-yarismacilari-kimler-2567610",
+       "source": "Cumhuriyet"
+      },
+      {
+       "title": "Ogeday Girişken, Survivor 2027 için Dominik'e uçtu! Eşinden aşk dolu veda paylaşımı",
+       "url": "https://www.milliyet.com.tr/magazin/galeri/ogeday-girisken-survivor-2027-icin-dominike-uctu-esinden-ask-dolu-veda-paylasimi-7727261",
+       "source": "Milliyet"
+      },
+      {
+       "title": "Survivor 2027’de büyük hesaplaşma şimdiden başladı: Turabi ve Ogeday birbirine meydan okudu",
+       "url": "https://www.odatv.com/medya/survivor-2027de-buyuk-hesaplasma-simdiden-basladi-turabi-ve-ogeday-birbirine-meydan-okudu-120176413",
+       "source": "Odatv"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=ogeday%20giri%C5%9Fken&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6Kb-Hw1PVR5PHMZEndajE_PCWWlJTq6dklCKSUEi7OwhcZVgK2eOtjXS4Z5s",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "erkan avcı",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "Kızılcık Şerbeti'nin 152. Bölümünde neler olacak?",
+       "url": "https://www.showtv.com.tr/dizi/haber/3937283-kizilcik-serbeti-nin-152-bolumunde-neler-olacak",
+       "source": "Show TV"
+      },
+      {
+       "title": "Kızılcık Şerbeti Asil diziden ayrılıyor mu? Erkan Avcı Kızılcık Şerbeti'nden ayrılıyor mu?",
+       "url": "https://www.cumhuriyet.com.tr/tv-rehberi/kizilcik-serbeti-asil-diziden-ayriliyor-mu-erkan-avci-kizilcik-serbeti-nden-ayriliyor-mu-2567573",
+       "source": "Cumhuriyet"
+      },
+      {
+       "title": "'Kızılcık Şerbeti'nden yeni tanıtım",
+       "url": "https://www.haberturk.com/magazin/kizilcik-serbeti-nden-yeni-tanitim-3936761",
+       "source": "Habertürk"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=erkan%20avc%C4%B1&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTk9CQWy1snInF80qzbnTHEh7PnsamzjQzvJdDzNdwKL1bEL0cuiBo8lySW7Oc",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "yunanistan süper ligi",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "Yunanistan'da Dev Derbi: Olympiakos ve AEK Atena Kozlarını Paylaşıyor",
+       "url": "https://dosyahaber.com/post/yunanistan-da-dev-derbi-olympiakos-ve-aek-atena-kozlarini-paylasiyor-1798047576",
+       "source": "Dosya Haber"
+      },
+      {
+       "title": "CANLI | Olympiakos AEK Maçı Ne Zaman, Saat Kaçta, İlk11'ler belli mi, Hangi Kanalda? Şifresiz İzle",
+       "url": "https://www.bolgegazetesivan.com/canli-olympiakos-aek-maci-ne-zaman-saat-kacta-ilk11ler-belli-mi-hangi-kanalda-sifresiz-izle",
+       "source": "Van Bölge Gazetesi"
+      },
+      {
+       "title": "Olympiakos – AEK Maçı Saat Kaçta, Hangi Kanalda?",
+       "url": "https://www.haberege.com.tr/olympiakos-aek-maci-saat-kacta-hangi-kanalda-8619754",
+       "source": "Haber Ege"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=yunanistan%20s%C3%BCper%20ligi&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR9YVW0bYC7w3ngqdI71MkHgejYDm7Fpe9_GUqt66v_8VYDWTPcS28cEz7eTo",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "pyramids fc",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "Mokwena Opens Up On Touchline Growth",
+       "url": "https://www.soccerladuma.co.za/international/african-football/rulani-mokwena-opens-up-on-touchline-growth",
+       "source": "Soccer Laduma"
+      },
+      {
+       "title": "Rulani Drops First Points",
+       "url": "https://www.idiskitimes.co.za/sa-stars-abroad/rulani-drops-first-points/",
+       "source": "iDiski Times"
+      },
+      {
+       "title": "Rulani Mokwena sets new Egyptian record with third Coach of the Month award for Pyramids",
+       "url": "https://blog.hollywoodbets.net/soccer/international-soccer/coach-rulani-named-coach-of-the-month-in-egyptian-premier-league-awards/",
+       "source": "Hollywoodbets Sports Blog"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=pyramids%20fc&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyPFpV9iyvfGFru09VrjdxtvP6XvzHNBAxcpLM5m5JVkeShoOsSBy0NiU6Z0w",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "korona",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "Covid geri mi geldi, korona salgını mı başlıyor?",
+       "url": "https://www.haberler.com/haber/covid-geri-mi-geldi-korona-salgini-mi-basliyor-20555729-haberi/",
+       "source": "Haberler"
+      },
+      {
+       "title": "Covid-19 Yeniden mi Başlıyor? Koronavirüs Yeni Varyantının Belirtileri Neler?",
+       "url": "https://www.bugunkocaeli.com.tr/covid-19-yeniden-mi-basliyor-koronavirus-yeni-varyantinin-belirtileri-neler",
+       "source": "Bugün Kocaeli Gazetesi"
+      },
+      {
+       "title": "Yeni Varyant Alarmı! Torbalı Acilinde Yoğunluk",
+       "url": "https://www.torbaliguncel.com/yeni-varyant-alarmi-torbali-acilinde-yogunluk",
+       "source": "Torbalı Güncel"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=korona&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYpmm_rOOVQyn3V9KSKURTNf4G4jPkpsdDeAQwZob1MjTUY94ev_YHeqxl-NY",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "24 aralık hangi burç",
+     "geo": "TR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "Günlük Burç Yorumları 24 Aralık 2026 (Dolunay Günü) | Bugün Hangi Burcu Neler Bekliyor? Yengeç, Aslan, Başak Ve Diğer Burç Yorumları",
+       "url": "http://mobil.hurriyet.com.tr/mahmure/gunluk-burc-yorumlari-24-aralik-2026-bugun-hangi-burcu-neler-bekliyor-yengec-aslan-basak-ve-diger-burc-yorumlari-43425161",
+       "source": "Hürriyet"
+      },
+      {
+       "title": "Günlük Burç Yorumları: 24 Aralık 2026",
+       "url": "https://vogue.com.tr/astroloji/gunluk-burc-yorumlari-24-aralik-2026",
+       "source": "Vogue"
+      },
+      {
+       "title": "Günlük burç yorumları: 24 Aralık 2026 Perşembe",
+       "url": "https://hthayat.haberturk.com/gunluk-burc-yorumlari-24-aralik-2026-persembe-1088548",
+       "source": "HTHayat"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=24%20aral%C4%B1k%20hangi%20bur%C3%A7&geo=TR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8extTUn8PjmdzHwq8tCshGQrBoWjul-H10tOg8PAJ3nl81troZTSniQxF6XM",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  },
+  {
+   "geo": "KR",
+   "name": "Güney Kore",
+   "flag": "🇰🇷",
+   "trends": [
+    {
+     "term": "005930",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 2000,
+     "traffic_label": "2000+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
+       "url": "https://www.fool.com/investing/2026/12/21/samsung-and-tsmc-just-shared-great-news-for-this-top-semiconductor-stock/",
+       "source": "The Motley Fool"
+      },
+      {
+       "title": "Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
+       "url": "https://finance.yahoo.com/technology/articles/elon-musk-said-d-buy-133011439.html",
+       "source": "Yahoo Finance"
+      },
+      {
+       "title": "Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion",
+       "url": "https://www.wsj.com/tech/samsung-raises-u-s-semiconductor-investment-plans-to-133-billion-30703090",
+       "source": "WSJ"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=005930&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2RnCHC9pN4iIqh1cTc-a9pzrIxbhS6bjM8bLVxJoLMI8_PCZk07yfvU-9nIA",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "알아흘리 사우디 대 알나스르",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "'호날두 통산 992골' 알나스르, 알아흘리 3-1 꺾고 사우디 슈퍼컵 우승…1000골까지 8골",
+       "url": "https://www.jemin.com/news/articleView.html?idxno=854694",
+       "source": "제민일보"
+      },
+      {
+       "title": "호날두 향한 충격 폭언! \"누가 42세 선수를 원해\"…알나스르 레전드 소신 발언 \"우리 팀 아니면 1000골 불가능\"",
+       "url": "https://www.sportschosun.com/football/2026-12-22/202612220100127990009612",
+       "source": "스포츠조선"
+      },
+      {
+       "title": "Cristiano Ronaldo, Al Nassr과 5번째 공식 결승행…앞선 4번 결승 모두 패배",
+       "url": "https://m.dongqiudi.com/ko/news/482709",
+       "source": "懂球帝"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94%20%EB%8C%80%20%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm9eWClczsc3rs7Qt5PKy9Kzmxo0y2qFybPtDSSazNsLNlFHg7IBLsOCeRV6Q",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "스파이더맨",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "일반관 1개·특별관 2개 ‘쿠키 차별’ 원성…어벤져스도 백기",
+       "url": "https://www.khan.co.kr/article/202612232019025",
+       "source": "경향신문"
+      },
+      {
+       "title": "'어벤져스: 둠스데이' 쿠키 차별? 일반관도 본다..\"팬 의견 경청\" 논란 일단락 [공식입장]",
+       "url": "https://biz.chosun.com/entertainment/movie/2026/12/24/MQZWCYRQMZQTKOBUMVTGCMLEGM/",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "성탄절까지 집어삼킨 닥터 둠…‘어벤져스’ 500만 넘본다",
+       "url": "https://www.donga.com/news/Culture/article/all/20261224/135260507/1",
+       "source": "동아일보"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJHe7h8_NM1Z-lh6tszRWGZuzoxMpeNMcEqXAcgcFqcwoirgLdV5ilf0ADFdg",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "제주대 학생회장",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 1000,
+     "traffic_label": "1000+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "[사설] 탄핵소추 '규탄' 놓고 제주대 학생총회 파행…'원칙' 어기면 민주주의는 없다",
+       "url": "https://www.weeklytoday.com/news/articleView.html?idxno=806777",
+       "source": "위클리오늘"
+      },
+      {
+       "title": "제주대 학생총회 후폭풍...총학생회장 사퇴 요구에 심야 대치",
+       "url": "https://www.jejusori.net/news/articleView.html?idxno=509604",
+       "source": "제주의소리"
+      },
+      {
+       "title": "제주대 학생총회 파행 후폭풍…총학생회 탄핵 추진",
+       "url": "https://www.news1.kr/local/jeju/6397275",
+       "source": "뉴스1"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%A0%9C%EC%A3%BC%EB%8C%80%20%ED%95%99%EC%83%9D%ED%9A%8C%EC%9E%A5&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8FiALx8ubmeFr0P9O0Ewcj8n7D0m_exEyYhOXeqPWoj46FyrCamegoMILk6E",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "al-ahli vs al-nassr",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "Al-Nassr Beat Al-Ahli 3-1 to Win Saudi Super Cup Title",
+       "url": "https://www.dawan.africa/news/al-nassr-beat-al-ahli-3-1-to-win-saudi-super-cup-title",
+       "source": "Dawan Africa"
+      },
+      {
+       "title": "Once a Madridista, always a legend! - Real Madrid pay special tribute to Cristiano Ronaldo after Saudi Super Cup triumph with Al-Nassr",
+       "url": "https://www.goal.com/en-sa/news/-madridista-legend-real-madrid-cristiano-ronaldo-saudi-super-cup-triumph-al-nassr/blt10a7d0dbfe424ec5",
+       "source": "Goal.com"
+      },
+      {
+       "title": "Cristiano Ronaldo Reaches 992 Goals as Al Nassr Wins Super Cup",
+       "url": "https://karlobag.eu/en/sports/cristiano-ronaldo-wins-saudi-super-cup-and-reaches-992-career-goals-before-injur-qsj6s/",
+       "source": "KarloBag.eu"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=al-ahli%20vs%20al-nassr&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbqTYaWZ3aKnIn5tBBezXvluKXQk-Hy3bSWoUk4NiH8yrvPrZCWkt_V_C6bzU",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "al nassr",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "Licensable picture: Logo of fashion house Dior in Paris",
+       "url": "https://www.reutersconnect.com/item/logo-of-fashion-house-dior-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJEUEFUWTk0Tg",
+       "source": "Reuters Connect"
+      },
+      {
+       "title": "Licensable picture: Saudi Super Cup - Final - Al Ahli v Al Nassr",
+       "url": "https://www.reutersconnect.com/item/saudi-super-cup-final-al-ahli-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ04xR1E4NVg",
+       "source": "Reuters Connect"
+      },
+      {
+       "title": "Licensable picture: The Cold Moon, which is December's full moon and this year's closest supermoon, rises near the Makkah Royal Clock Tower in the holy city of Mecca",
+       "url": "https://www.reutersconnect.com/item/the-cold-moon-which-is-decembers-full-moon-and-this-years-closest-supermoon-rises-near-the-makkah-royal-clock-tower-in-the-holy-city-of-mecca/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlVEUEE1WVdDVg",
+       "source": "Reuters Connect"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=al%20nassr&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8jh9_zmhJfDJk4U-_0867DmovcZaAQYjWMat4cdE9YEeJKRvkR3jOFWznCZo",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "인천국제공항",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "인천공항, 개항 이후 '무중단 운영'... 재난 대응 역량 국제인증 획득",
+       "url": "https://www.fnnews.com/news/202612240928528229",
+       "source": "파이낸셜뉴스"
+      },
+      {
+       "title": "'無중단 인천공항'…인천공항공사, 업무 연속성 국제표준 인증 획득",
+       "url": "https://www.newsis.com/view/NISX20261224_0003922414",
+       "source": "뉴시스"
+      },
+      {
+       "title": "인천공항공사, 업무 연속성 국제표준 ISO 22301 인증 획득",
+       "url": "https://www.hankyung.com/article/202612249798h",
+       "source": "한국경제"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB99kB7n0dAVk_k-qBTaZHNEIsXADAW7DYixE6jJEW4okIFvuz1tqamJbvvME",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "삼전닉스",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "\"AI가 칩까지 설계\"…삼전닉스 '장기계약' 흔들리나 [빈난새의 빈틈없이 마켓]",
+       "url": "https://www.hankyung.com/article/202612240098i",
+       "source": "한국경제"
+      },
+      {
+       "title": "[단독] “5년도 부족”…삼성·SK, 메모리 LTA 7년으로",
+       "url": "https://www.sedaily.com/article/20130367",
+       "source": "서울경제"
+      },
+      {
+       "title": "HBM 증산하는 韓美, D램·낸드 키우는 中…내년 지각변동 더 커지나",
+       "url": "https://www.news1.kr/industry/general-industry/6395538",
+       "source": "뉴스1"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCECznIn5zApQKotPNsX86JVt-ysTUGubRz6b4mmexJMk6xllHMxOTeWOUwXo",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "sbs",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 500,
+     "traffic_label": "500+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "So Ji-sub, Who Scored 23.1% With Agent Kim Reactivated, Targets SBS Drama Awards Grand Prize After APAN [Breakthrough]",
+       "url": "https://www.mk.co.kr/en/hot-issues/12242368",
+       "source": "매일경제"
+      },
+      {
+       "title": "Nominees for SBS Drama Awards Unveiled... Lim Ji-yeon, So Ji-sub, and More",
+       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008903856",
+       "source": "SBS 뉴스"
+      },
+      {
+       "title": "Jang Na-ra's Late Surge Is Formidable: 16% 'Good Partner 2' in Grand Prize Race With So Ji-sub, Kim Ji-won",
+       "url": "https://www.news1.kr/en/entertainment/1000023290",
+       "source": "뉴스1"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=sbs&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiekWIdt-FcpUXrJWSYU0w80TntfIhXYAnDvjHybPybg2BcG_O-8WepIbfXw0",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "김민석",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구",
+       "url": "https://www.donga.com/news/Politics/article/all/20261224/135259154/2",
+       "source": "동아일보"
+      },
+      {
+       "title": "‘집권당 오만’ 외치는 청년들, ‘탄핵 정당성’만 외치는 민주당…총궐기 전 만남도 불발",
+       "url": "https://www.khan.co.kr/article/202612231710001",
+       "source": "경향신문"
+      },
+      {
+       "title": "\"이 정도일 줄은\" 민주당 자성론 속 겸허한 자세로",
+       "url": "https://news.jtbc.co.kr/article/NB12334503",
+       "source": "JTBC"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EA%B9%80%EB%AF%BC%EC%84%9D&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXa7cmhLRf0gRzpdVFo4lN9UI-bh9oCpIhNUd0iDQmxA5wPdfFwRepyAUDaE0",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "하나은행",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "하나금융, 포용금융 조직 강화…미래사업 등 ‘3총괄 체계’로 재편",
+       "url": "https://www.donga.com/news/Economy/article/all/20261223/135258685/1",
+       "source": "동아일보"
+      },
+      {
+       "title": "[인사] 하나증권",
+       "url": "https://www.etoday.co.kr/news/view/2664988",
+       "source": "이투데이"
+      },
+      {
+       "title": "[the수다] 달라진 은행장 승계 공식, 차세대 금융 적임자 찾아 '혁신 vs 파격'",
+       "url": "https://contents.premium.naver.com/thebell/stock/contents/261222112508015mp",
+       "source": "네이버 프리미엄콘텐츠"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%ED%95%98%EB%82%98%EC%9D%80%ED%96%89&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoArlNwY1s5WyhBOymG-oQ94iFno5peToWXgpE_ve7ExtBsrue6B2kVdTUbOY",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "방화",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 2,
+     "news": [
+      {
+       "title": "\"담뱃불 실수\"라더니‥'서대문 빌라 화재' 20대 방화 혐의 구속 송치",
+       "url": "https://imnews.imbc.com/news/2026/society/article/10002939_36918.html",
+       "source": "MBC 뉴스"
+      },
+      {
+       "title": "헌재 재판소원 시행 9개월 만에 오늘 첫 선고…사법부 촉각",
+       "url": "https://www.yna.co.kr/view/IPT20261223000012365?section=gallery/index",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "[속보]“담배 피우다 실수로” 거짓말?…서대문구 빌라 화재 낸 20대 고의성 정황",
+       "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008139",
+       "source": "국제신문"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EB%B0%A9%ED%99%94&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaeD7hs7cCj3YZZrYhQiGbv9mgWzNIUGOZ2mUFjDjLwmmEcFADxnwsaChMY7s",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "김민수",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "'2경기 연속골' 레인저스 김민수 향한 사령탑의 극찬...\"노력에 대한 보상 받고 있다\"",
+       "url": "https://www.newspim.com/news/view/20261224000175",
+       "source": "뉴스핌"
+      },
+      {
+       "title": "'혈 뚫린' 김민수·황희찬‥나란히 2경기 연속골",
+       "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002178_37004.html",
+       "source": "MBC 뉴스"
+      },
+      {
+       "title": "모레노호 측면 신구 경쟁 '후끈'",
+       "url": "https://www.ajunews.com/view/20261222044327529",
+       "source": "아주경제"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EA%B9%80%EB%AF%BC%EC%88%98&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsmM8kSwyQdhxdiArQpFjPwBS1RIZjLRVFeDo3bPn6GzS6rHjG-sDzEblXFdU",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "이해욱",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 3,
+     "news": [
+      {
+       "title": "‘불금에 심야 소집 갑질 논란’ 이해욱 DL 회장, 25일 만에 이사회서 사과",
+       "url": "https://www.khan.co.kr/article/202612241444001",
+       "source": "경향신문"
+      },
+      {
+       "title": "DL이앤씨, 안전·플랜트 신규 임원 인사…안전감독원으로 격상",
+       "url": "https://www.yna.co.kr/view/AKR20261224071200003",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "’갑질 논란’ 이해욱 DL 회장, 25일 만에 사과…이사회 조치 수용키로",
+       "url": "https://www.yonhapnewstv.co.kr/news/AKR20261224153609CSQ",
+       "source": "연합뉴스TV"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%9D%B4%ED%95%B4%EC%9A%B1&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdhr_Ujay7VkjXZ180zKykooyDfryp_jA-qxowSEi9b8Cvgevzpx4xkaBInkU",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "국가보안법 폐지",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 4,
+     "news": [
+      {
+       "title": "국가보안법 제정 78년, 경남에서 울려퍼빈 '아듀! 국가보안법'",
+       "url": "https://www.tongilnews.com/news/articleView.html?idxno=218640",
+       "source": "통일뉴스"
+      },
+      {
+       "title": "[이슈] 안보공백 우려에도 국보법 폐지 추진하는 범여권",
+       "url": "https://www.sisafocus.co.kr/news/articleView.html?idxno=369429",
+       "source": "시사포커스"
+      },
+      {
+       "title": "[국민청원] \"국가보안법 전면 폐지 반대\"",
+       "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1325315",
+       "source": "전국매일신문"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EA%B5%AD%EA%B0%80%EB%B3%B4%EC%95%88%EB%B2%95%20%ED%8F%90%EC%A7%80&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDNtUcYyklfbb1Iys3XKJidTKbRvXrP754kC6P92qulPt-_I6nPeaaHmlQ5qo",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "루닛",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "루닛 경영진, 312억 규모 주식 매도 나서…3년 전 유증 후폭풍",
+       "url": "https://www.edaily.co.kr/News/Read?newsId=06051606645681472&mediaCodeNo=257",
+       "source": "이데일리"
+      },
+      {
+       "title": "[특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락",
+       "url": "https://biz.chosun.com/stock/stock_general/2026/12/24/NDM3ZGHUPZBR3PFPCUKESXX2TA/",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "[특징주] 루닛, 경영진 약 310억원 규모 지분 매각 추진…약세",
+       "url": "https://www.ekn.kr/web/view.php?key=20261224022337722",
+       "source": "에너지경제신문"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EB%A3%A8%EB%8B%9B&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRocfY4gbwMeOAhsxZRfrdxXhsJ4j1Ypjn1kqVPE3Cjqm8dto0DthpBbqNjeSk",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "울진군",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 5,
+     "news": [
+      {
+       "title": "울진군 청소년방과후아카데미, 겨울캠프 운영… 88명에 특별한 추억 선사",
+       "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318516",
+       "source": "스트레이트뉴스"
+      },
+      {
+       "title": "황이주 울진군수 \"청소년 건강한 성장 지원\"…겨울캠프 운영",
+       "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792341",
+       "source": "국제뉴스"
+      },
+      {
+       "title": "울진군, 청소년 88명과 겨울 체험캠프 운영",
+       "url": "http://www.inews24.com/view/9991754",
+       "source": "아이뉴스24"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%9A%B8%EC%A7%84%EA%B5%B0&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlpyDI3wypcy_CMULVrvQxRclWR_uwh9FEIL-mcNav6Q-llqM8Y4Ytr0gXUaE",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "심형탁",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "심형탁, ♥사야 쌍둥이 임신 발표 “5명 가족 완성”",
+       "url": "https://www.donga.com/news/Culture/article/all/20261224/135259692/1",
+       "source": "동아일보"
+      },
+      {
+       "title": "'최초 공개' 심형탁♥사야 \"쌍둥이 임신\"···하루 동생 생겼다('슈돌')",
+       "url": "https://www.chosun.com/entertainments/broadcast/2026/12/23/GJQTOZBRMEZGGOBRMYYDGNBZGQ/",
+       "source": "조선일보"
+      },
+      {
+       "title": "'심형탁♥' 사야, 쌍둥이 임신 직접 고백",
+       "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791651",
+       "source": "국제뉴스"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%8B%AC%ED%98%95%ED%83%81&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWhUA7Tl0kQKRQ4q1KXofspnhEHR1-jM2hWbthV6SwKD9gXdbDTN1JIZQE-mQ",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "중앙대",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "“이 대통령, 안녕하신가” 외친 중앙대 학생 징계 검토?…총학생회 “사실 아냐”",
+       "url": "https://www.mk.co.kr/news/society/12241545",
+       "source": "매일경제"
+      },
+      {
+       "title": "\"이재명 장남, 카리나에 무릎 꿇어\"...항의 빗발에 중앙대 총학, 결국",
+       "url": "https://www.edaily.co.kr/News/Read?newsId=05336566645681472&mediaCodeNo=257",
+       "source": "이데일리"
+      },
+      {
+       "title": "중앙대 학생총회서 이런 말 \"이재명 장남, 카리나에 무릎 꿇어\"…중앙대 항의전화",
+       "url": "https://news.jtbc.co.kr/article/NB12334430",
+       "source": "JTBC"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%A4%91%EC%95%99%EB%8C%80&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROJM0c8jb_Xmdejvy2hM07p2cBqkm-rQk74hVQnPvNBMfEOrhUKlIDShrkfIg",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "여수시",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 7,
+     "news": [
+      {
+       "title": "유족과 시민이 지켜온 여수 순국장병 묘역, 전남·광주 첫 국가관리묘역 됐다",
+       "url": "https://www.fnnews.com/news/202612241525159007",
+       "source": "파이낸셜뉴스"
+      },
+      {
+       "title": "6·25 전몰군경 잠든 여수 순국장병 공동묘지, 국가가 관리한다",
+       "url": "https://www.edaily.co.kr/News/Read?newsId=02906086645681800&mediaCodeNo=257",
+       "source": "이데일리"
+      },
+      {
+       "title": "여수 순국장병 묘역, 전남·광주 첫 국가관리묘역 됐다",
+       "url": "https://www.newspim.com/news/view/20261224000304",
+       "source": "뉴스핌"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%97%AC%EC%88%98%EC%8B%9C&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReAIkxTPyVoZ2FQLZzqSpvd3GM4V-aV5OtYmPn5Cy9via3pbST7j1doYITXDY",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "김희애",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "김희애 목에 밀착한 노상현, 단추 풀어내며 치명적 무드…'골드디거' 포스터 공개",
+       "url": "https://biz.chosun.com/entertainment/tv/2026/12/23/GUYDAM3CMRTDIOLGGVQTQNDDMQ/",
+       "source": "Chosunbiz"
+      },
+      {
+       "title": "김희애, 23세 연하와 아슬아슬 로맨스 끝 \"스태프들 고마워\"",
+       "url": "https://www.newsis.com/view/NISX20261222_0003919818",
+       "source": "뉴시스"
+      },
+      {
+       "title": "김희애, ♥노상현과 끈적 눈빛…다 줄 기세 (골드디거)",
+       "url": "https://sports.donga.com/ent/article/all/20261223/135253247/1",
+       "source": "스포츠동아"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EA%B9%80%ED%9D%AC%EC%95%A0&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6iA3QbSMEkoobPqrdVzCQfQYL2ivUlr2tIo7AFRMnbFVw3Wuy60B9ssSz3rI",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "크리스마스 캐롤",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "[김도훈의 엑스레이] [152] 지겹다, 머라이어 캐리",
+       "url": "https://www.chosun.com/opinion/specialist_column/2026/12/22/DUVHVP3Q2BBQFJYXHY5G3OUQJA/",
+       "source": "조선일보"
+      },
+      {
+       "title": "캐럴로 물든 美 빌보드…머라이어 캐리 등 1∼29위 휩쓸어",
+       "url": "https://www.yna.co.kr/view/AKR20261223055600005",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "[임진모의 대중음악 열전] 크리스마스이브와 캐럴",
+       "url": "https://www.kyeonggi.com/article/20261222580023",
+       "source": "경기일보"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%BA%90%EB%A1%A4&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLz704wYtgSae3a0plqHMu4PpRnUcAqLflJG7Tzb68fRh83XQBEtQsxT9jIlk",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "권고",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 200,
+     "traffic_label": "200+",
+     "best_rank": 8,
+     "news": [
+      {
+       "title": "\"1억8500만원 받고 나가실래요?\"…돈 잘 버는 이마트의 속내 [분석+]",
+       "url": "https://www.hankyung.com/article/202612240194g",
+       "source": "한국경제"
+      },
+      {
+       "title": "“회사 나가면 40개월치 월급 준다”…매출 최대 찍은 이마트에서 무슨 일이",
+       "url": "https://www.sedaily.com/article/20130888",
+       "source": "서울경제"
+      },
+      {
+       "title": "이마트, 사원·대리급 대상 권고사직…노조 \"사원에는 인색\" 반발",
+       "url": "https://www.yna.co.kr/view/AKR20261222148100030",
+       "source": "연합뉴스"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EA%B6%8C%EA%B3%A0&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMR2Mt5m8l_BRwEB1zZ3dWM9N0wiS-hl7zI3BQwraL5MYO688A8B9lh3Fx-4Y",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "제논",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 1,
+     "news": [
+      {
+       "title": "[특징주] 엠디에스코리아, 코스닥 상장 첫날 28% 상승(종합)",
+       "url": "https://www.yna.co.kr/view/AKR20261223079851008",
+       "source": "연합뉴스"
+      },
+      {
+       "title": "[특징주] 제논, 코스닥 상장 첫날 장 초반 170%대 상승",
+       "url": "https://www.ekn.kr/web/view.php?key=20261224020487690",
+       "source": "에너지경제신문"
+      },
+      {
+       "title": "'생성형 AI 솔루션 전문' 제논, 코스닥 데뷔",
+       "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01804006645681800",
+       "source": "마켓인"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%A0%9C%EB%85%BC&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_nYdE_TgBLmwL4RUIEflNIIZ-SI59tgA6N-JdbcshDJNovqPZssjKHQrog9c",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "연세대",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "[단독] 연세대 원주캠 학생들, ‘학력 누락’ 한준호에 사과 요구…학생총회 안건 상정",
+       "url": "https://www.segye.com/newsView/20261223516523",
+       "source": "세계일보"
+      },
+      {
+       "title": "연세대 미래캠 학생들, ‘학력 논란’ 한준호에 공식 사과 요구 추진",
+       "url": "https://www.edaily.co.kr/News/Read?newsId=05316886645681472&mediaCodeNo=257",
+       "source": "이데일리"
+      },
+      {
+       "title": "`연세대 출신` 우상호, 한준호 논란에 `다 같은 연세대…마음 아팠다`",
+       "url": "https://www.busan.com/view/busan/view.php?code=2026122209305955205",
+       "source": "부산일보"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%97%B0%EC%84%B8%EB%8C%80&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5ny-AxdJRI56VVQx6Nsd-LEBpavIh57v9BAR8nQ1JXdOz6Ugi-nt6iS8d5yk",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "배재대",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "배재대 앵커사업단, ‘스포츠 격차 해소를 통한 지역 상생 방안 모색’ 심포지움 개최",
+       "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242777",
+       "source": "충청투데이"
+      },
+      {
+       "title": "[교육소식]배재대, 성인학습자 대학생활 사진전 개막식 등",
+       "url": "https://www.newsis.com/view/NISX20261223_0003920754",
+       "source": "뉴시스"
+      },
+      {
+       "title": "배재대, 글로벌 캡스톤디자인 논문 경진대회 등 개최",
+       "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201388",
+       "source": "금강일보"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EB%B0%B0%EC%9E%AC%EB%8C%80&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjNXLL_h0eJ8Jrn5xs3U8WdkXKQzDw7wXcd4OCRRg9EkN9kgCrhdbI1yZXwqw",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "전국노래자랑",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 6,
+     "news": [
+      {
+       "title": "영탁·이찬원·박서진 한자리에…‘전국노래자랑’ 연말결선 특집",
+       "url": "https://sports.donga.com/ent/article/all/20261224/135260483/1",
+       "source": "스포츠동아"
+      },
+      {
+       "title": "‘전국노래자랑’ 2026 연말결선, 이찬원·박서진·영탁 등 9팀 총출동",
+       "url": "https://www.newscj.com/news/articleView.html?idxno=3460194",
+       "source": "천지일보"
+      },
+      {
+       "title": "이찬원·영탁·박서진 출격...‘전국노래자랑’ 연말결선 130분 특별 편성",
+       "url": "https://www.slist.kr/news/articleView.html?idxno=792113",
+       "source": "싱글리스트"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%A0%84%EA%B5%AD%EB%85%B8%EB%9E%98%EC%9E%90%EB%9E%91&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXTfGoNdPxyYHuvOfhAjittxsO15HF6H5ZPEarRq-NKW87dQ8sPwpVV0uT8j4",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "신유빈",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "신유빈·임종훈, 종합탁구선수권 출격…혼합복식 2연패 도전",
+       "url": "https://www.etoday.co.kr/news/view/2664449",
+       "source": "이투데이"
+      },
+      {
+       "title": "전국남녀종합탁구선수권대회 제천서 23일 개막",
+       "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119158",
+       "source": "충청매일"
+      },
+      {
+       "title": "탁구 종합선수권 23일 제천서 개막… 오준성·신유빈-임종훈 2연패 도전",
+       "url": "https://www.newscj.com/news/articleView.html?idxno=3459140",
+       "source": "천지일보"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%8B%A0%EC%9C%A0%EB%B9%88&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJtrOxcQaGxLZvRjYYQi_IYS_Q6IhK36wdkAlLX-G07nv1IQBKgrst2zn6c6Y",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "netflix",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 9,
+     "news": [
+      {
+       "title": "Netflix's Nemesis: Four Cast Members To Exit Ahead Of Season 2 — Find Out Who",
+       "url": "https://www.tvline.com/2355970/nemesis-domenick-lombardozzi-gabrielle-dennis-ariana-guerra-cedric-joe-leaving-season-2-netflix/",
+       "source": "TVLine"
+      },
+      {
+       "title": "Netflix's Hit Crime Drama Loses 4 Stars Following Season 2 Budget Cuts",
+       "url": "https://www.cbr.com/netflix-crime-drama-nemesis-loses-4-stars-following-season-2-budget-cuts/",
+       "source": "Comic Book Resources"
+      },
+      {
+       "title": "Netflix Drama ‘Nemesis' Hit With Cast Shakeup Ahead of Season 2",
+       "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/netflix-drama-nemesis-hit-cast-224030996.html",
+       "source": "Yahoo"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=netflix&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqhqR0aN4i55vGUWphPW23b8lB04eZoLJLq-HaNoFxSL3QciiW0yRNWemx7qc",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "웨이브",
+     "geo": "KR",
+     "source": "google",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": 100,
+     "traffic_label": "100+",
+     "best_rank": 10,
+     "news": [
+      {
+       "title": "‘연애남매2’부터 ‘무한상사’까지…웨이브, 크리스마스·연말 추천작 공개",
+       "url": "https://www.mk.co.kr/news/hot-issues/12240739",
+       "source": "매일경제"
+      },
+      {
+       "title": "크리스마스 연휴, 이불 밖은 '진짜 위험해!'…안방에서 뭐볼까?",
+       "url": "https://www.nocutnews.co.kr/news/6626298",
+       "source": "노컷뉴스"
+      },
+      {
+       "title": "단 10회 분량으로 전체 시청시간 3위…저력 보여준 한국 예능",
+       "url": "https://www.wikitree.co.kr/articles/1184414",
+       "source": "위키트리"
+      }
+     ],
+     "url": "https://trends.google.com/trends/explore?q=%EC%9B%A8%EC%9D%B4%EB%B8%8C&geo=KR&date=now%207-d",
+     "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjof2_GXEI78MfZkv7ZQ3oUnJ4cbwMbZFSo3ddkk3jCfg0DQJz0U8kdDrQhmc",
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  },
+  {
+   "geo": "CN",
+   "name": "Çin (Baidu)",
+   "flag": "🇨🇳",
+   "trends": [
+    {
+     "term": "多地延长职工医保最低缴费年限",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 1,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%9C%B0%E5%BB%B6%E9%95%BF%E8%81%8C%E5%B7%A5%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90&sa=fyb_news",
+     "picture": null,
+     "hours": 2,
+     "is_new": false,
+     "days_seen_7d": 2
+    },
+    {
+     "term": "山西化工厂爆炸致5人失联、1人轻伤",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 1,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%B1%B1%E8%A5%BF%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E8%87%B45%E4%BA%BA%E5%A4%B1%E8%81%94%E3%80%811%E4%BA%BA%E8%BD%BB%E4%BC%A4&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "外交部：对日方判决强烈不满",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": null,
+     "traffic_label": "新",
+     "best_rank": 1,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E5%AF%B9%E6%97%A5%E6%96%B9%E5%88%A4%E5%86%B3%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "国家级都市圈再+1",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 2,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%9B%BD%E5%AE%B6%E7%BA%A7%E9%83%BD%E5%B8%82%E5%9C%88%E5%86%8D%2B1&sa=fyb_news",
+     "picture": null,
+     "hours": 2,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "居民类养老金中位数125元",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 2,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%B1%85%E6%B0%91%E7%B1%BB%E5%85%BB%E8%80%81%E9%87%91%E4%B8%AD%E4%BD%8D%E6%95%B0125%E5%85%83&sa=fyb_news",
+     "picture": null,
+     "hours": 2,
+     "is_new": false,
+     "days_seen_7d": 2
+    },
+    {
+     "term": "今晚油价下调",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 2,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E4%BB%8A%E6%99%9A%E6%B2%B9%E4%BB%B7%E4%B8%8B%E8%B0%83&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "高能同步辐射光源通过国家验收",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 3,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E9%AB%98%E8%83%BD%E5%90%8C%E6%AD%A5%E8%BE%90%E5%B0%84%E5%85%89%E6%BA%90%E9%80%9A%E8%BF%87%E5%9B%BD%E5%AE%B6%E9%AA%8C%E6%94%B6&sa=fyb_news",
+     "picture": null,
+     "hours": 2,
+     "is_new": false,
+     "days_seen_7d": 2
+    },
+    {
+     "term": "中国经济向新而行的“园区”答卷",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 3,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%90%91%E6%96%B0%E8%80%8C%E8%A1%8C%E7%9A%84%E2%80%9C%E5%9B%AD%E5%8C%BA%E2%80%9D%E7%AD%94%E5%8D%B7&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "沈阳保洁大叔和高伟光合体拍广告",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 4,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%92%8C%E9%AB%98%E4%BC%9F%E5%85%89%E5%90%88%E4%BD%93%E6%8B%8D%E5%B9%BF%E5%91%8A&sa=fyb_news",
+     "picture": null,
+     "hours": 2,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "行车记录仪录下山西化工厂爆炸瞬间",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": "热",
+     "best_rank": 4,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E8%A1%8C%E8%BD%A6%E8%AE%B0%E5%BD%95%E4%BB%AA%E5%BD%95%E4%B8%8B%E5%B1%B1%E8%A5%BF%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E7%9E%AC%E9%97%B4&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "山西新绛已撤离2000余人",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": null,
+     "traffic_label": "热",
+     "best_rank": 4,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%B1%B1%E8%A5%BF%E6%96%B0%E7%BB%9B%E5%B7%B2%E6%92%A4%E7%A6%BB2000%E4%BD%99%E4%BA%BA&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "9岁男孩得知邻居爷爷去世：惊讶后哭了",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 5,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=9%E5%B2%81%E7%94%B7%E5%AD%A9%E5%BE%97%E7%9F%A5%E9%82%BB%E5%B1%85%E7%88%B7%E7%88%B7%E5%8E%BB%E4%B8%96%EF%BC%9A%E6%83%8A%E8%AE%B6%E5%90%8E%E5%93%AD%E4%BA%86&sa=fyb_news",
+     "picture": null,
+     "hours": 2,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "“结婚22年两儿子非亲生”最新进展",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 5,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%BB%93%E5%A9%9A22%E5%B9%B4%E4%B8%A4%E5%84%BF%E5%AD%90%E9%9D%9E%E4%BA%B2%E7%94%9F%E2%80%9D%E6%9C%80%E6%96%B0%E8%BF%9B%E5%B1%95&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "一级演员赵丽颖：乌龙没影响到自己",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 5,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E4%B8%80%E7%BA%A7%E6%BC%94%E5%91%98%E8%B5%B5%E4%B8%BD%E9%A2%96%EF%BC%9A%E4%B9%8C%E9%BE%99%E6%B2%A1%E5%BD%B1%E5%93%8D%E5%88%B0%E8%87%AA%E5%B7%B1&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "山西运城一厂区发生爆炸",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": null,
+     "traffic_label": "热",
+     "best_rank": 6,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "事关你的钱袋子！年底这些事抓紧做",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 6,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E4%BA%8B%E5%85%B3%E4%BD%A0%E7%9A%84%E9%92%B1%E8%A2%8B%E5%AD%90%EF%BC%81%E5%B9%B4%E5%BA%95%E8%BF%99%E4%BA%9B%E4%BA%8B%E6%8A%93%E7%B4%A7%E5%81%9A&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "哈尔滨齐天大圣雪雕归来 细节超震撼",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 6,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%93%88%E5%B0%94%E6%BB%A8%E9%BD%90%E5%A4%A9%E5%A4%A7%E5%9C%A3%E9%9B%AA%E9%9B%95%E5%BD%92%E6%9D%A5+%E7%BB%86%E8%8A%82%E8%B6%85%E9%9C%87%E6%92%BC&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "北京音乐博主把中美网友都唱懵了",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 7,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%8C%97%E4%BA%AC%E9%9F%B3%E4%B9%90%E5%8D%9A%E4%B8%BB%E6%8A%8A%E4%B8%AD%E7%BE%8E%E7%BD%91%E5%8F%8B%E9%83%BD%E5%94%B1%E6%87%B5%E4%BA%86&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "二手车商：燃油车客户都去买新能源了",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 7,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E4%BA%8C%E6%89%8B%E8%BD%A6%E5%95%86%EF%BC%9A%E7%87%83%E6%B2%B9%E8%BD%A6%E5%AE%A2%E6%88%B7%E9%83%BD%E5%8E%BB%E4%B9%B0%E6%96%B0%E8%83%BD%E6%BA%90%E4%BA%86&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "赵丽颖工作室：名字重叠是美好的误会",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 7,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E8%B5%B5%E4%B8%BD%E9%A2%96%E5%B7%A5%E4%BD%9C%E5%AE%A4%EF%BC%9A%E5%90%8D%E5%AD%97%E9%87%8D%E5%8F%A0%E6%98%AF%E7%BE%8E%E5%A5%BD%E7%9A%84%E8%AF%AF%E4%BC%9A&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "中国明星侧颜火到海外",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-23T20:39:18+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 8,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E6%98%8E%E6%98%9F%E4%BE%A7%E9%A2%9C%E7%81%AB%E5%88%B0%E6%B5%B7%E5%A4%96&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": false,
+     "days_seen_7d": 2
+    },
+    {
+     "term": "女子11年前农村结婚照走红",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 8,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%9011%E5%B9%B4%E5%89%8D%E5%86%9C%E6%9D%91%E7%BB%93%E5%A9%9A%E7%85%A7%E8%B5%B0%E7%BA%A2&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "漠河零下41℃",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 8,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E6%BC%A0%E6%B2%B3%E9%9B%B6%E4%B8%8B41%E2%84%83&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "哭哭马已被羊羊羊包围",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 9,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E5%93%AD%E5%93%AD%E9%A9%AC%E5%B7%B2%E8%A2%AB%E7%BE%8A%E7%BE%8A%E7%BE%8A%E5%8C%85%E5%9B%B4&sa=fyb_news",
+     "picture": null,
+     "hours": 2,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "航拍山西运城爆炸化工厂现场画面",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 9,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E8%88%AA%E6%8B%8D%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E7%8E%B0%E5%9C%BA%E7%94%BB%E9%9D%A2&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "98年大学老师辞职手搓“白菜”小洋裙",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": null,
+     "traffic_label": "新",
+     "best_rank": 9,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=98%E5%B9%B4%E5%A4%A7%E5%AD%A6%E8%80%81%E5%B8%88%E8%BE%9E%E8%81%8C%E6%89%8B%E6%90%93%E2%80%9C%E7%99%BD%E8%8F%9C%E2%80%9D%E5%B0%8F%E6%B4%8B%E8%A3%99&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "4架无人机抬棺上山 当地：不违反规定",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-23T20:39:18+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": "热",
+     "best_rank": 10,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=4%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA%E4%B8%8A%E5%B1%B1+%E5%BD%93%E5%9C%B0%EF%BC%9A%E4%B8%8D%E8%BF%9D%E5%8F%8D%E8%A7%84%E5%AE%9A&sa=fyb_news",
+     "picture": null,
+     "hours": 2,
+     "is_new": false,
+     "days_seen_7d": 2
+    },
+    {
+     "term": "今天是长津湖战役胜利76周年纪念日",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T01:26:23+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 10,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E4%BB%8A%E5%A4%A9%E6%98%AF%E9%95%BF%E6%B4%A5%E6%B9%96%E6%88%98%E5%BD%B9%E8%83%9C%E5%88%A976%E5%91%A8%E5%B9%B4%E7%BA%AA%E5%BF%B5%E6%97%A5&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "“duanju”在海外闯出自己的名字",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T08:48:49+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": null,
+     "traffic_label": null,
+     "best_rank": 10,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E2%80%9Cduanju%E2%80%9D%E5%9C%A8%E6%B5%B7%E5%A4%96%E9%97%AF%E5%87%BA%E8%87%AA%E5%B7%B1%E7%9A%84%E5%90%8D%E5%AD%97&sa=fyb_news",
+     "picture": null,
+     "hours": 1,
+     "is_new": true,
+     "days_seen_7d": 1
+    },
+    {
+     "term": "江苏一车辆高架飙车189km/h系谣言",
+     "geo": "CN",
+     "source": "baidu",
+     "first_seen": "2026-12-24T01:26:23+00:00",
+     "last_seen": "2026-12-24T08:48:49+00:00",
+     "traffic": null,
+     "traffic_label": "辟谣",
+     "best_rank": 11,
+     "news": [],
+     "url": "https://m.baidu.com/s?word=%E6%B1%9F%E8%8B%8F%E4%B8%80%E8%BD%A6%E8%BE%86%E9%AB%98%E6%9E%B6%E9%A3%99%E8%BD%A6189km%2Fh%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news",
+     "picture": null,
+     "hours": 2,
+     "is_new": true,
+     "days_seen_7d": 1
+    }
+   ]
+  }
+ ],
+ "ai": null,
+ "ai_error": "Claude API hatası 401: invalid x-api-key"
+}
